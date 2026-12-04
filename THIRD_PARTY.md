@@ -8,6 +8,8 @@
 
 未引入 Core 的任务框架、耳塞、视距、坠机、天气或全局弹药修改。内置 addon 仍提供 `tsp_core` 补丁类及原函数名，不能与另一份 TSP Core 同时加载。
 
+可选的 `optionals/core_light` 改编自同一 Core 提交的 `scripts/light.sqf`，并包含 `data/sounds/pop.ogg`、`data/sounds/burn.ogg`。独立注册 CBA 设置、增加总开关，修正 Animate 枪口灯光的调用参数；使用本地光源，关闭时清理扩展光源，不删除游戏原有弹体。默认参数位于根目录 `core_light_settings.hpp`。
+
 `addons/core/compat.sqf` 同样取自上述固定提交的 `scripts/common.sqf`，补充 Melee / Breach 使用的公共函数 `tsp_fnc_targets`、`tsp_fnc_look`、`tsp_fnc_outsideness`、`tsp_fnc_glass`。它们随 Core 在所有机器上初始化，不自动加载 Melee、Breach 或额外玩法逻辑。
 
 ## CBA_A3

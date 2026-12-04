@@ -20,3 +20,7 @@ parameters = ["-world=empty", "-showScriptErrors"]
 extends = "default"
 workshop = ["463939057"]
 optionals = ["animate_ace"]
+
+[hemtt.launch.light]
+extends = "default"
+optionals = ["core_light"]

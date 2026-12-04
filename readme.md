@@ -46,6 +46,9 @@ hemtt release
 | `@tsp_animate_dutch` | Dutch 手势集。 |
 | `@tsp_animate_viper` | Viper 手势集。 |
 | `@tsp_animate_stiff` | 替换基础 Ready 动画，按需启用。 |
+| `@tsp_core_light` | Core 灯光扩展：夜间补光、光束、枪口闪光、曳光弹与照明弹照明。 |
+
+灯光包默认不加载，可通过 `hemtt launch light` 启用。在 CBA 的 TSP Light 设置中使用 Enable Light 总开关，各项亮度可分别调节；默认值位于根目录 `core_light_settings.hpp`。关闭光束调整时恢复上游基准参数与原启用状态，避免与其他修改同一后处理效果的模组叠加。
 
 开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版启动配置没有 Workshop 依赖。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
 
