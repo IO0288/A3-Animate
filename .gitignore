@@ -1,0 +1,8 @@
+.hemttout/
+releases/
+*.rpt
+*.bidmp
+*.mdmp
+.hemttout-*.log
+.hemttprivatekey
+*.biprivatekey

@@ -1,0 +1,21 @@
+# 第三方组件与来源
+
+## TSP Animate / A3-Core
+
+原作者：[TheSpeshalPlatoon](https://github.com/TheSpeshalPlatoon)。原项目：[A3-Animate](https://github.com/TheSpeshalPlatoon/A3-Animate)。许可原文见 [TSP 页面](https://github.com/TheSpeshalPlatoon#-license) 与本仓库 `LICENSE`。
+
+`addons/core` 从 [A3-Core](https://github.com/TheSpeshalPlatoon/A3-Core/tree/9bb904661d2b455064b182b9988989e8cb548524) 固定提交 `9bb904661d2b455064b182b9988989e8cb548524` 提取 Animate 所需组件：`scripts/common.sqf` 的函数及其传递依赖、四项 CBA 设置、公共手势配置和蒙版、`data/holder.p3d`。初始化入口针对独立 addon 调整，服务器标记及玩家切换支持保留。
+
+未引入 Core 的任务框架、耳塞、视距、坠机、天气或全局弹药修改。内置 addon 仍提供 `tsp_core` 补丁类及原函数名，不能与另一份 TSP Core 同时加载。
+
+`addons/core/compat.sqf` 同样取自上述固定提交的 `scripts/common.sqf`，补充 Melee / Breach 使用的公共函数 `tsp_fnc_targets`、`tsp_fnc_look`、`tsp_fnc_outsideness`、`tsp_fnc_glass`。它们随 Core 在所有机器上初始化，不自动加载 Melee、Breach 或额外玩法逻辑。
+
+## CBA_A3
+
+固定版本：**3.20.0**，官方发布包：[CBA_A3_v3.20.0.zip](https://github.com/CBATeam/CBA_A3/releases/download/v3.20.0/CBA_A3_v3.20.0.zip)。发布包原样收录于 `third_party/@CBA_A3`，包含原签名、公钥和许可。构建不下载依赖、不读取本机 Workshop。
+
+构建钩子将必需的 `addons`、`keys`、`userconfig` 及许可说明复制到产物；CBA 的 `optionals` 为上游可选功能，不自动启用。CBA 使用其自有许可，详见 `third_party/@CBA_A3/LICENSE.md`。更新时完整替换该目录并同步本文件版本，不混用不同发布版的 PBO 与签名。
+
+## 可选兼容模组
+
+ACE3、ACRE2、TFR/TFAR、RHS、JLTS、Breach 等仅在用户启用对应兼容功能时需要，不属于基础版依赖，不随本项目复制。尤其无线电动画只在已加载 ACRE/TFAR 时响应通话事件；本项目不提供语音通信插件。

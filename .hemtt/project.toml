@@ -1,0 +1,22 @@
+name = "TSP Animate Standalone"
+prefix = "tsp"
+mainprefix = "z"
+
+[version]
+major = 1
+minor = 0
+patch = 0
+git_hash = 0
+
+[files]
+include = ["mod.cpp", "readme.md", "LICENSE", "THIRD_PARTY.md"]
+exclude = ["**/*.c4d", "**/*.psd", "**/*.xcf", "**/*.png", "**/*.jpg", "**/*.tga"]
+
+[hemtt.launch.default]
+file_patching = false
+parameters = ["-world=empty", "-showScriptErrors"]
+
+[hemtt.launch.ace]
+extends = "default"
+workshop = ["463939057"]
+optionals = ["animate_ace"]

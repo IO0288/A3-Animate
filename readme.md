@@ -1,6 +1,73 @@
+# TSP Animate Standalone — HEMTT 独立工程
+
+本仓库可直接构建为独立 Arma 3 模组。基础运行所需的 TSP Core 组件与 CBA_A3 3.20.0 已收录，构建和运行均无需另外克隆 A3-Core、订阅 CBA 或引用其他本地工程。依然需要安装 Arma 3 本体；ACE 和无线电通信扩展按需安装。
+
+## 构建
+
+安装 [HEMTT](https://hemtt.dev/)；本工程最低声明 Arma 3 **2.20**，已使用 **HEMTT 1.23.1** 验证。资源中的模型、贴图和动画已经是游戏可读取格式，各 addon 显式关闭 BI binarize，保留 HEMTT 的配置二进制化与 SQF 编译，因此不需要安装 Arma 3 Tools 或配置 P 盘。
+
+在仓库根目录执行：
+
+```powershell
+hemtt check
+hemtt build
+hemtt release
+```
+
+`check` 检查所有基础及可选 addon；`build` 输出 `.hemttout/build`；`release` 输出 `.hemttout/release` 与 `releases/tsp-1.0.0.zip`、`releases/tsp-latest.zip`，并生成基础版及可选包签名、公钥。版本在 `.hemtt/project.toml` 的 `[version]` 中维护。
+
+源码组织为 `addons/`（默认加载）、`optionals/`（按需加载）、`third_party/@CBA_A3/`（固定的官方运行包）。所有 addon 的 `$PBOPREFIX$` 保留原来的 `tsp_*` 虚拟路径，迁移目录不改变脚本、动画、模型内部引用。`addon.toml` 的 `ignore_pboprefix` 是为兼容这些原始路径而显式启用的。
+
+首次运行 HEMTT 可能尝试刷新其 Wiki 数据；无法联网时使用 HEMTT 随附数据。这不影响本仓库依赖的完整性，构建钩子不下载任何内容。
+
+## 安装与运行
+
+将 `.hemttout/release` 整个目录复制为 `@TSP_Animate`，或解压发布 ZIP。使用 Arma 3 启动器“本地模组”添加该目录，然后启用它。基础版只需加载这一份模组；请停用另一份 CBA、TSP Core、旧版 Animate，避免重复加载同名补丁与函数。
+
+开发启动可在仓库根目录执行 `hemtt launch`。HEMTT 自动发现 Steam 中的 Arma 3，使用默认配置启动基础版；默认关闭 file patching，直接加载打包资源，避免原始 `tsp_*` 路径与 HEMTT 链接目录不一致。单独执行开发构建请使用 `hemtt dev`，手动启动时不要额外打开 file patching。也可手动使用 `-mod="完整路径\@TSP_Animate"` 启动客户端或专用服务器。
+
+基础版内置默认战术姿势及 Loose / Butt / Retro 风格、梯子与 Radio 动画。Radio 插件在没有 ACRE/TFAR 时不会注册对应通话事件；要播放通话动画，仍需安装一种兼容的无线电模组及其语音插件。
+
+游戏内打开“配置 → 附加组件选项”和“配置 → 控制 → 配置附加组件”，选择 TSP Animate / TSP Core，调整功能与键位。基础动作通过 CBA 键位操作；ACE 交互菜单仅在启用 ACE 兼容包后提供。
+
+## 可选包
+
+发布产物的 `optionals/` 下，每个 `@tsp_animate_*` 是独立可选模组，需要与基础版一起启用，不会自动加载。全部可选源码都会构建，但不要将它们不加区分地全部加载。
+
+| 可选模组 | 用途与额外要求 |
+| --- | --- |
+| `@tsp_animate_ace` | ACE 交互、俘虏、搬运、投掷等集成；需要另装 ACE3。 |
+| `@tsp_animate_walk` | 单手持枪行走动画。 |
+| `@tsp_animate_limit` | 限制放低武器时的移动。 |
+| `@tsp_animate_aim` | 允许手势中瞄准。 |
+| `@tsp_animate_swim` | 加快游泳。 |
+| `@tsp_animate_map` | 替换基础地图处理逻辑；会强制关闭原来的地图设置。 |
+| `@tsp_animate_attention` | 立正及行进动作。 |
+| `@tsp_animate_dutch` | Dutch 手势集。 |
+| `@tsp_animate_viper` | Viper 手势集。 |
+| `@tsp_animate_stiff` | 替换基础 Ready 动画，按需启用。 |
+
+开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版启动配置没有 Workshop 依赖。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
+
+## 迁移说明与验证
+
+仅内置 Animate 实际调用的 Core 函数及其依赖、四项公共设置、公共手势/蒙版与武器挂载模型，没有引入 Core 的其他任务与玩法功能。专用服务器保留公共函数及服务器标记，跳过客户端动画初始化。
+
+迁移修复了阻塞 HEMTT 的配置布尔值、重复 `CfgPatches`、缺分号、父类大小写与缺失最低版本声明；移除了两处未使用的原版 DIK 头文件引用。Stiff 指向已有的 `readyCombat_*` 文件；上游缺失的 `knock.rtm` 显式改为复用已有 `bang.rtm`。上游完整功能说明保留在下方。
+
+验证命令为 `hemtt check`、`hemtt build`、`hemtt release`。语法与写法建议直接修正，不通过关闭检查隐藏。游戏内动作、多人同步及 ACE/无线电组合需要在实际任务中分别验收：切换战术姿势、挂枪/取枪、查看地图、死亡重生，以及按需验证ACE 交互和无线电通话。
+
+原作者、固定依赖版本和许可见 [THIRD_PARTY.md](THIRD_PARTY.md) 与 [LICENSE](LICENSE)。
+
+已在本机 Arma 3 **2.22.154089** 专用服务器上，只加载发布目录完成启动至 Steam 服务器初始化阶段。未出现缺失 TSP/CBA addon 提示；日志仍包含上游旧动画的骨骼警告。另有 `a3_characters_f` 提示，经不加载任何模组的同机对照启动确认也会出现。此检查验证服务器配置加载，不代表已完成任务内动作或多人同步验收。
+
+---
+
+## 上游说明
+
 [Licensing, bug reporting and contact information.](https://github.com/TheSpeshalPlatoon) 
 
-This addon relies on components from tsp_core which can be found in the [Core Repository](https://github.com/TheSpeshalPlatoon/A3-Core).
+Upstream relies on components from tsp_core in the [Core Repository](https://github.com/TheSpeshalPlatoon/A3-Core). This standalone edition includes the required components.
 
 [<img src="https://core.thespeshalplatoon.com/img/steam_small.png"> Animate](https://steamcommunity.com/sharedfiles/filedetails/?id=3283612524)  
 [<img src="https://core.thespeshalplatoon.com/img/steam_small.png"> Animate - Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3283635033)
