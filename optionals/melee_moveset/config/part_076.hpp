@@ -1,0 +1,480 @@
+			speed=0.83332998;
+			headBobStrength=0.23;
+			soundEdge[]={0.27026999,0.702703};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSlowWrflDnon",
+				0.60000002,
+				"tsp_AmovPercMlmpSlowWrflDbr",
+				0.5,
+				"tsp_AmovPercMlmpSlowWrflDfr",
+				0.5,
+				"tsp_AmovPercMlmpSrasWrflDr",
+				0.5,
+				"tsp_AmovPknlMlmpSlowWrflDr",
+				0.5
+			};
+		};
+		class tsp_AmovPercMlmpSlowWrflDbl: tsp_AmovPercMwlkSlowWrflDbl
+		{
+			actions="tsp_RifleLowStandActionsLimpLB";
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\lmp\low\rfl\amovpercmlmpslowwrfldbl.rtm";
+			showHandGun = 1;
+			speed=0.46875;
+			headBobStrength=0.23;
+			soundEdge[]={0.111111,0.39682499,0.619048,0.88888901};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSlowWrflDnon",
+				0.60000002,
+				"tsp_AmovPercMlmpSlowWrflDl",
+				0.5,
+				"tsp_AmovPercMlmpSlowWrflDb",
+				0.5,
+				"tsp_AmovPercMlmpSrasWrflDbl",
+				0.5,
+				"tsp_AmovPknlMlmpSlowWrflDbl",
+				0.5
+			};
+		};
+		class tsp_AmovPercMlmpSlowWrflDbr: tsp_AmovPercMwlkSlowWrflDbr
+		{
+			actions="tsp_RifleLowStandActionsLimpRB";
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\lmp\low\rfl\amovpercmlmpslowwrfldbr.rtm";
+			showHandGun = 1;
+			speed=0.46875;
+			headBobStrength=0.23;
+			soundEdge[]={0.111111,0.39682499,0.619048,0.88888901};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSlowWrflDnon",
+				0.60000002,
+				"tsp_AmovPercMlmpSlowWrflDb",
+				0.5,
+				"tsp_AmovPercMlmpSlowWrflDr",
+				0.5,
+				"tsp_AmovPercMlmpSrasWrflDbr",
+				0.5,
+				"tsp_AmovPknlMlmpSlowWrflDbr",
+				0.5
+			};
+		};
+		class tsp_AmovPercMlmpSlowWrflDb: tsp_AmovPercMwlkSlowWrflDb
+		{
+			actions="tsp_RifleLowStandActionsLimpB";
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\lmp\low\rfl\amovpercmlmpslowwrfldb.rtm";
+			showHandGun = 1;
+			speed=0.46875;
+			headBobStrength=0.23;
+			soundEdge[]={0.111111,0.39682499,0.619048,0.88888901};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSlowWrflDnon",
+				0.60000002,
+				"tsp_AmovPercMlmpSlowWrflDbl",
+				0.5,
+				"tsp_AmovPercMlmpSlowWrflDbr",
+				0.5,
+				"tsp_AmovPercMlmpSrasWrflDb",
+				0.5,
+				"tsp_AmovPknlMlmpSlowWrflDb",
+				0.5
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDf: tsp_AmovPercMstpSrasWrflDnon
+		{
+			stamina=-0.1;
+			static=1;
+			relSpeedMin=0.5;
+			relSpeedMax=1.1;
+			variantsPlayer[]={};
+			variantsAI[]={};
+			visibleSize=0.89999998;
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldf.rtm";
+			showHandGun = 1;
+			soundEdge[]={0.25,0.5,0.75,1};
+			speed=0.68454099;
+			collisionShape="A3\anims_f\Data\Geom\Sdr\Perc_Wrfl_offset.p3d";
+			soundOverride="run";
+			duty=0.30000001;
+			aimPrecision=4;
+			soundEnabled=1;
+			limitGunMovement=0.69999999;
+			actions="tsp_RifleStandActionsRunF";
+			Walkcycles=2;
+			headBobStrength=0.323383;
+			interpolationSpeed=3.05;
+			disableWeaponsLong=1;
+			disableWeapons=1;
+			ConnectTo[]=
+			{
+				"tsp_AovrPercMrunSrasWrflDf",
+				0.20200001
+			};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AovrPercMstpSrasWrflDf",
+				0.22,
+				"tsp_AmovPercMrunSlowWrflDf",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDf",
+				0.025,
+				"tsp_AmovPknlMrunSrasWrflDf",
+				0.029999999,
+				"tsp_AmovPercMrunSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDf",
+				0.025,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr_ldst",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPknlMstpSlowWrflDnon_relax",
+				0.1,
+				"tsp_AmovPercMrunSrasWrflDf_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf",
+				0.02
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDfl: tsp_AmovPercMrunSrasWrflDf
+		{
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldfl.rtm";
+			showHandGun = 1;
+			collisionShape="A3\anims_f\Data\Geom\Sdr\Perc_Wrfl.p3d";
+			actions="tsp_RifleStandActionsRunFL";
+			ConnectTo[]={};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDfl",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDfl",
+				0.025,
+				"tsp_AmovPercMrunSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl_ldst",
+				0.02,
+				"tsp_AmovPknlMrunSrasWrflDfl",
+				0.029999999,
+				"tsp_AmovPercMrunSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDfl",
+				0.025,
+				"tsp_AmovPercMevaSlowWrflDfl",
+				0.025,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr_ldst",
+				0.02,
+				"tsp_AmovPknlMstpSlowWrflDnon_relax",
+				0.1,
+				"tsp_AmovPercMrunSrasWrflDfl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl",
+				0.02
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDl: tsp_AmovPercMrunSrasWrflDfl
+		{
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldl.rtm";
+			showHandGun = 1;
+			speed=0.71676803;
+			actions="tsp_RifleStandActionsRunL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDl",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDl",
+				0.025,
+				"tsp_AmovPercMrunSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl_ldst",
+				0.02,
+				"tsp_AmovPknlMrunSrasWrflDl",
+				0.029999999,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr_ldst",
+				0.02,
+				"tsp_AmovPknlMstpSlowWrflDnon_relax",
+				0.1,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMevaSrasWrflDl",
+				0.02
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDb: tsp_AmovPercMrunSrasWrflDfl
+		{
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldb.rtm";
+			showHandGun = 1;
+			speed=0.76833999;
+			actions="tsp_RifleStandActionsRunB";
+			collisionShape="A3\anims_f\Data\Geom\Sdr\Perc_Wrfl_Db.p3d";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDb",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDb",
+				0.025,
+				"tsp_AmovPercMrunSrasWrflDbl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr_ldst",
+				0.02,
+				"tsp_AmovPknlMrunSrasWrflDb",
+				0.029999999,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDb",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr_ldst",
+				0.02,
+				"tsp_AmovPknlMstpSlowWrflDnon_relax",
+				0.1,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb",
+				0.02
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDbl: tsp_AmovPercMrunSrasWrflDb
+		{
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldbl.rtm";
+			showHandGun = 1;
+			actions="tsp_RifleStandActionsRunBL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDbl",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDbl",
+				0.025,
+				"tsp_AmovPercMrunSrasWrflDl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb_ldst",
+				0.02,
+				"tsp_AmovPknlMrunSrasWrflDbl",
+				0.025,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDbl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDf_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDfr_ldst",
+				0.02,
+				"tsp_AmovPknlMstpSlowWrflDnon_relax",
+				0.1,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDbl",
+				0.02
+			};
+		};
+		class tsp_AmovPercMrunSrasWrflDbr: tsp_AmovPercMrunSrasWrflDb
+		{
+			moveset = "custom";
+			file="A3\anims_f\data\anim\sdr\mov\erc\run\ras\rfl\amovpercmrunsraswrfldbr.rtm";
+			showHandGun = 1;
+			actions="tsp_RifleStandActionsRunBR";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AmovPercMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDbr",
+				0.025,
+				"tsp_AmovPercMwlkSrasWrflDbr",
+				0.025,
+				"tsp_AmovPercMrunSrasWrflDb",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDb_ldst",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr",
+				0.02,
+				"tsp_AmovPercMrunSrasWrflDr_ldst",
+				0.02,
+				"tsp_AmovPknlMrunSrasWrflDbr",
+				0.025,
+				"Unconscious",
+				0.02,
+				"tsp_AmovPercMtacSrasWrflDbr",
+				0.02,

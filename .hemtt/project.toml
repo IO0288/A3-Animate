@@ -24,3 +24,12 @@ optionals = ["animate_ace"]
 [hemtt.launch.light]
 extends = "default"
 optionals = ["core_light"]
+
+[hemtt.launch.melee]
+extends = "default"
+optionals = [
+    "melee", "melee_moveset", "melee_ak", "melee_crowbar", "melee_fireaxe",
+    "melee_gavel", "melee_halligan", "melee_kabar", "melee_kitchen", "melee_m9",
+    "melee_mpl50", "melee_okc", "melee_saber", "melee_sledge", "melee_socp",
+    "melee_sog", "melee_splittingaxe", "melee_training",
+]

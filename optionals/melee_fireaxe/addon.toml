@@ -1,0 +1,4 @@
+ignore_pboprefix = true
+
+[binarize]
+enabled = false

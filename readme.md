@@ -22,7 +22,7 @@ hemtt release
 
 ## 安装与运行
 
-将 `.hemttout/release` 整个目录复制为 `@TSP_Animate`，或解压发布 ZIP。使用 Arma 3 启动器“本地模组”添加该目录，然后启用它。基础版只需加载这一份模组；请停用另一份 CBA、TSP Core、旧版 Animate，避免重复加载同名补丁与函数。
+将 `.hemttout/release` 整个目录复制为 `@TSP_Animate`，或解压发布 ZIP。使用 Arma 3 启动器“本地模组”添加该目录，然后启用它。基础版只需加载这一份模组；请停用另一份 CBA、TSP Core、旧版 Animate。使用本仓库的可选 Melee 时也应停用另一份 TSP Melee，避免重复加载同名补丁与函数。
 
 开发启动可在仓库根目录执行 `hemtt launch`。HEMTT 自动发现 Steam 中的 Arma 3，使用默认配置启动基础版；默认关闭 file patching，直接加载打包资源，避免原始 `tsp_*` 路径与 HEMTT 链接目录不一致。单独执行开发构建请使用 `hemtt dev`，手动启动时不要额外打开 file patching。也可手动使用 `-mod="完整路径\@TSP_Animate"` 启动客户端或专用服务器。
 
@@ -46,9 +46,14 @@ hemtt release
 | `@tsp_animate_dutch` | Dutch 手势集。 |
 | `@tsp_animate_viper` | Viper 手势集。 |
 | `@tsp_animate_stiff` | 替换基础 Ready 动画，按需启用。 |
-| `@tsp_core_light` | Core 灯光扩展：夜间补光、光束、枪口闪光、曳光弹与照明弹照明。 |
+| `@tsp_core_light` | Core 灯光扩展：夜间补光、光束、枪口闪光、曳光弹与照明弹照明；不依赖 Melee。 |
+| `@tsp_melee` | 发布包中的完整独立近战武器与动作集，包含 18 个上游 PBO；不依赖灯光、ACE 或 RHS。 |
 
-灯光包默认不加载，可通过 `hemtt launch light` 启用。在 CBA 的 TSP Light 设置中使用 Enable Light 总开关，各项亮度可分别调节；默认值位于根目录 `core_light_settings.hpp`。关闭光束调整时恢复上游基准参数与原启用状态，避免与其他修改同一后处理效果的模组叠加。
+两套新功能均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留 Melee 各 PBO 的独立文件夹，`release` 会在签名后将独立近战集整理到一个 `optionals/@tsp_melee` 目录，用户无需逐个启用武器包。
+
+游戏内可通过 CBA 的 **TSP Light → Enable Light** 和 **TSP Melee → Enable Melee** 分别关闭功能。灯光总开关会停止新效果并清理扩展光源；枪口、曳光和夜间补光也可分别设为 0，照明弹亮度设为 0 可关闭其增强。光束复用游戏内置 LightShafts，关闭扩展时恢复上游基准参数与进入前启用状态，不适合与其他修改同一后处理效果的模组叠加。近战开关停止新近战动作和 AI 近战循环；武器与动画配置仍然已加载，彻底卸载需停用可选包。默认设置分别位于项目根目录 `core_light_settings.hpp`、`melee_settings.hpp`。
+
+RHS 挂载、3CB、SOG 和 Spearhead 的兼容补丁单独保留为可选模组，需要对应外部模组，未加入 `melee` 启动配置。RHS 补丁为 `@tsp_melee_rhs_ak`（AFRF）、`@tsp_melee_rhs_m9` / `@tsp_melee_rhs_okc`（USAF）。两份上游缺模型补丁的说明见 `third_party/melee_unbuilt/README.md`；它们不影响独立近战集。
 
 开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版启动配置没有 Workshop 依赖。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
 
@@ -58,11 +63,13 @@ hemtt release
 
 迁移修复了阻塞 HEMTT 的配置布尔值、重复 `CfgPatches`、缺分号、父类大小写与缺失最低版本声明；移除了两处未使用的原版 DIK 头文件引用。Stiff 指向已有的 `readyCombat_*` 文件；上游缺失的 `knock.rtm` 显式改为复用已有 `bang.rtm`。上游完整功能说明保留在下方。
 
-验证命令为 `hemtt check`、`hemtt build`、`hemtt release`。语法与写法建议直接修正，不通过关闭检查隐藏。游戏内动作、多人同步及 ACE/无线电组合需要在实际任务中分别验收：切换战术姿势、挂枪/取枪、查看地图、死亡重生，以及按需验证ACE 交互和无线电通话。
+验证命令为 `hemtt check`、`hemtt build`、`hemtt release`。语法与写法建议直接修正，不通过关闭检查隐藏。游戏内动作、多人同步及 ACE/无线电组合需要在实际任务中分别验收：切换战术姿势、挂枪/取枪、查看地图、死亡重生，以及按需验证近战总开关、灯光开关、ACE 交互和无线电通话。
 
 原作者、固定依赖版本和许可见 [THIRD_PARTY.md](THIRD_PARTY.md) 与 [LICENSE](LICENSE)。
 
 已在本机 Arma 3 **2.22.154089** 专用服务器上，只加载发布目录完成启动至 Steam 服务器初始化阶段。未出现缺失 TSP/CBA addon 提示；日志仍包含上游旧动画的骨骼警告。另有 `a3_characters_f` 提示，经不加载任何模组的同机对照启动确认也会出现。此检查验证服务器配置加载，不代表已完成任务内动作或多人同步验收。
+
+可选包整合后，`hemtt check -e` 与基础版 `hemtt dev` 均通过，无代码错误、警告或建议；专用服务器同时加载基础版、完整 Melee 和 Core Light 已完成配置启动。近战操作、灯光视觉效果及多人同步尚未进行客户端任务内联调。
 
 ---
 

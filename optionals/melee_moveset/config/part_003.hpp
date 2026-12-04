@@ -1,0 +1,480 @@
+		{
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDfr";
+			Up="tsp_AmovPknlMtacSrasWrflDfr";
+			ThrowPrepare="tsp_AmovPercMTacSrasWrflDfr";
+			Stand="tsp_AmovPercMtacSlowWrflDfr_ver2";
+		};
+		class tsp_RifleStandActionsTacLnr: tsp_RifleStandActionsTacF
+		{
+			upDegree="ManPosWeapon";
+			PlayerWalkF="tsp_AmovPercMtacSrasWlnrDf";
+			PlayerWalkLF="tsp_AmovPercMtacSrasWlnrDfl";
+			PlayerWalkRF="tsp_AmovPercMtacSrasWlnrDfr";
+			PlayerTactF="tsp_AmovPercMtacSrasWlnrDf";
+			PlayerTactLF="tsp_AmovPercMtacSrasWlnrDfl";
+			PlayerTactRF="tsp_AmovPercMtacSrasWlnrDfr";
+			PlayerSlowF="tsp_AmovPercMtacSrasWlnrDf";
+			PlayerSlowLF="tsp_AmovPercMtacSrasWlnrDfl";
+			PlayerSlowRF="tsp_AmovPercMtacSrasWlnrDfr";
+			WalkF="tsp_AmovPercMtacSrasWlnrDf";
+			WalkLF="tsp_AmovPercMtacSrasWlnrDfl";
+			WalkRF="tsp_AmovPercMtacSrasWlnrDfr";
+			TactF="tsp_AmovPercMtacSrasWlnrDf";
+			TactLF="tsp_AmovPercMtacSrasWlnrDfl";
+			TactLR="tsp_AmovPercMtacSrasWlnrDfr";
+			SlowF="tsp_AmovPercMtacSrasWlnrDf";
+			SlowLF="tsp_AmovPercMtacSrasWlnrDfl";
+			SlowLR="tsp_AmovPercMtacSrasWlnrDfr";
+		};
+		class tsp_RifleStandEvasiveActionsF: tsp_RifleStandActionsNoAdjust
+		{
+			turnSpeed=4;
+			salute="";
+			Up="tsp_AmovPknlMevaSrasWrflDf";
+			PlayerCrouch="tsp_AmovPknlMevaSrasWrflDf";
+			sitDown="";
+			AdjustF="tsp_AmovPercMrunSrasWrflDf";
+		};
+		class tsp_RifleStandEvasiveActionsFL: tsp_RifleStandActionsNoAdjust
+		{
+			turnSpeed=4;
+			salute="";
+			sitDown="";
+			Up="tsp_AmovPknlMevaSrasWrflDfl";
+			PlayerCrouch="tsp_AmovPknlMevaSrasWrflDfl";
+			AdjustLF="tsp_AmovPercMrunSrasWrflDfl";
+		};
+		class tsp_RifleStandEvasiveActionsFR: tsp_RifleStandActionsNoAdjust
+		{
+			turnSpeed=4;
+			salute="";
+			sitDown="";
+			Up="tsp_AmovPknlMevaSrasWrflDfr";
+			PlayerCrouch="tsp_AmovPknlMevaSrasWrflDfr";
+			AdjustRF="tsp_AmovPercMrunSrasWrflDfr";
+		};
+		class tsp_RifleStandEvasiveActionsR: tsp_RifleStandActionsRunR
+		{
+			turnSpeed=4;
+			PlayerProne="tsp_AadjPpneMstpSrasWrflDright";
+			Down="tsp_AadjPpneMstpSrasWrflDright";
+			Up="tsp_AmovPknlMevaSrasWrflDr";
+			PlayerCrouch="tsp_AmovPknlMevaSrasWrflDr";
+		};
+		class tsp_RifleStandEvasiveActionsL: tsp_RifleStandActionsRunL
+		{
+			turnSpeed=4;
+			PlayerProne="tsp_AadjPpneMstpSrasWrflDleft";
+			Down="tsp_AadjPpneMstpSrasWrflDleft";
+			Up="tsp_AmovPknlMevaSrasWrflDl";
+			PlayerCrouch="tsp_AmovPknlMevaSrasWrflDl";
+		};
+		class tsp_RifleLowStandSaluteActions: tsp_RifleBaseLowStandActions
+		{
+			stop="tsp_AmovPercMstpSlowWrflDnon_Salute";
+			StopRelaxed="tsp_AmovPercMstpSlowWrflDnon_Salute";
+			default="tsp_AmovPercMstpSlowWrflDnon_Salute";
+			salute="tsp_AmovPercMstpSlowWrflDnon";
+			sitDown="";
+		};
+		class tsp_RifleStandSaluteActions: tsp_RifleBaseStandActions
+		{
+			stop="tsp_AmovPercMstpSrasWrflDnon_Salute";
+			StopRelaxed="tsp_AmovPercMstpSrasWrflDnon_Salute";
+			default="tsp_AmovPercMstpSrasWrflDnon_Salute";
+			salute="tsp_AmovPercMstpSrasWrflDnon";
+			sitDown="";
+		};
+		class tsp_RifleLowSitActions: tsp_RifleBaseLowStandActions
+		{
+			turnL="";
+			turnR="";
+			stop="tsp_AmovPsitMstpSlowWrflDnon";
+			StopRelaxed="tsp_AmovPsitMstpSlowWrflDnon";
+			default="tsp_AmovPsitMstpSlowWrflDnon";
+			sitDown="tsp_AmovPercMstpSlowWrflDnon";
+			Gear="";
+			Diary="";
+			GetOver="";
+			stance="ManStanceCrouch";
+		};
+		class tsp_RifleSitActions: tsp_RifleBaseStandActions
+		{
+			turnSpeed=0;
+			turnL="";
+			turnR="";
+			stop="tsp_AmovPsitMstpSrasWrflDnon";
+			StopRelaxed="tsp_AmovPsitMstpSrasWrflDnon";
+			default="tsp_AmovPsitMstpSrasWrflDnon";
+			sitDown="tsp_AmovPercMstpSrasWrflDnon";
+			Gear="";
+			Diary="";
+			GetOver="";
+			stance="ManStanceCrouch";
+		};
+		class tsp_RifleSitactionTest: tsp_RifleSitActions
+		{
+			Stop="tsp_sitRfl_R_BidleLoopTest";
+			StopRelaxed="tsp_sitRfl_R_BidleLoopTest";
+			Default="tsp_sitRfl_R_BidleLoopTest";
+		};
+		class tsp_RifleStandTakeActions: tsp_RifleBaseLowStandActions
+		{
+			stop="tsp_AmovPercMstpSrasWrflDnon_gear";
+			StopRelaxed="tsp_AmovPercMstpSrasWrflDnon_gear";
+			default="";
+			salute="";
+			sitDown="";
+			PutDown="tsp_AmovPercMstpSrasWrflDnon";
+		};
+		class tsp_RifleKneelActions: tsp_RifleBaseStandActions
+		{
+			LimpF="tsp_AmovPknlMlmpSrasWrflDf";
+			LimpLF="tsp_AmovPknlMlmpSrasWrflDfl";
+			LimpRF="tsp_AmovPknlMlmpSrasWrflDfr";
+			LimpL="tsp_AmovPknlMlmpSrasWrflDl";
+			LimpR="tsp_AmovPknlMlmpSrasWrflDr";
+			LimpB="tsp_AmovPknlMlmpSrasWrflDb";
+			LimpLB="tsp_AmovPknlMlmpSrasWrflDbl";
+			LimpRB="tsp_AmovPknlMlmpSrasWrflDbr";
+			AdjustF="tsp_AadjPknlMstpSrasWrflDup";
+			AdjustLF="tsp_AadjPknlMstpSrasWrflDup";
+			AdjustRF="tsp_AadjPknlMstpSrasWrflDup";
+			AdjustB="tsp_AadjPknlMstpSrasWrflDdown";
+			AdjustLB="tsp_AadjPknlMstpSrasWrflDdown";
+			AdjustRB="tsp_AadjPknlMstpSrasWrflDdown";
+			AdjustL="tsp_AadjPknlMstpSrasWrflDleft";
+			AdjustR="tsp_AadjPknlMstpSrasWrflDright";
+			stop="tsp_AmovPknlMstpSrasWrflDnon";
+			default="tsp_AmovPknlMstpSrasWrflDnon";
+			stopRelaxed="tsp_AidlPknlMstpSrasWrflDnon_AI";
+			turnL="tsp_AmovPknlMstpSrasWrflDnon_turnL";
+			turnR="tsp_AmovPknlMstpSrasWrflDnon_turnR";
+			turnLRelaxed="tsp_AmovPknlMstpSrasWrflDnon_turnL";
+			turnRRelaxed="tsp_AmovPknlMstpSrasWrflDnon_turnR";
+			putDown="tsp_AmovPknlMstpSrasWrflDnon_AinvPknlMstpSrasWrflDnon_Putdown";
+			reloadMGun="tsp_AmovPknlMstpSrasWrflDnon";
+			reloadMortar="tsp_AmovPknlMstpSrasWrflDnon";
+			throwPrepare="tsp_AwopPknlMstpSgthWrflDnon_Start";
+			WalkF="tsp_AmovPknlMwlkSrasWrflDf";
+			WalkLF="tsp_AmovPknlMwlkSrasWrflDfl";
+			WalkRF="tsp_AmovPknlMwlkSrasWrflDfr";
+			WalkL="tsp_AmovPknlMwlkSrasWrflDl";
+			WalkR="tsp_AmovPknlMwlkSrasWrflDr";
+			WalkLB="tsp_AmovPknlMwlkSrasWrflDbl";
+			WalkRB="tsp_AmovPknlMwlkSrasWrflDbr";
+			WalkB="tsp_AmovPknlMwlkSrasWrflDb";
+			PlayerWalkF="tsp_AmovPknlMwlkSrasWrflDf";
+			PlayerWalkLF="tsp_AmovPknlMwlkSrasWrflDfl";
+			PlayerWalkRF="tsp_AmovPknlMwlkSrasWrflDfr";
+			PlayerWalkL="tsp_AmovPknlMwlkSrasWrflDl";
+			PlayerWalkR="tsp_AmovPknlMwlkSrasWrflDr";
+			PlayerWalkLB="tsp_AmovPknlMwlkSrasWrflDbl";
+			PlayerWalkRB="tsp_AmovPknlMwlkSrasWrflDbr";
+			PlayerWalkB="tsp_AmovPknlMwlkSrasWrflDb";
+			SlowF="tsp_AmovPknlMrunSrasWrflDf";
+			SlowLF="tsp_AmovPknlMrunSrasWrflDfl";
+			SlowRF="tsp_AmovPknlMrunSrasWrflDfr";
+			SlowL="tsp_AmovPknlMrunSrasWrflDl";
+			SlowR="tsp_AmovPknlMrunSrasWrflDr";
+			SlowLB="tsp_AmovPknlMrunSrasWrflDbl";
+			SlowRB="tsp_AmovPknlMrunSrasWrflDbr";
+			SlowB="tsp_AmovPknlMrunSrasWrflDb";
+			PlayerSlowF="tsp_AmovPknlMrunSrasWrflDf";
+			PlayerSlowLF="tsp_AmovPknlMrunSrasWrflDfl";
+			PlayerSlowRF="tsp_AmovPknlMrunSrasWrflDfr";
+			PlayerSlowL="tsp_AmovPknlMrunSrasWrflDl";
+			PlayerSlowR="tsp_AmovPknlMrunSrasWrflDr";
+			PlayerSlowLB="tsp_AmovPknlMrunSrasWrflDbl";
+			PlayerSlowRB="tsp_AmovPknlMrunSrasWrflDbr";
+			PlayerSlowB="tsp_AmovPknlMrunSrasWrflDb";
+			FastF="tsp_AmovPknlMevaSrasWrflDf";
+			FastLF="tsp_AmovPknlMevaSrasWrflDfl";
+			FastRF="tsp_AmovPknlMevaSrasWrflDfr";
+			FastL="tsp_AmovPknlMevaSrasWrflDl";
+			FastR="tsp_AmovPknlMevaSrasWrflDr";
+			FastLB="tsp_AmovPknlMrunSrasWrflDbl";
+			FastRB="tsp_AmovPknlMrunSrasWrflDbr";
+			FastB="tsp_AmovPknlMrunSrasWrflDb";
+			TactF="tsp_AmovPknlMtacSrasWrflDf";
+			TactLF="tsp_AmovPknlMtacSrasWrflDfl";
+			TactRF="tsp_AmovPknlMtacSrasWrflDfr";
+			TactL="tsp_AmovPknlMtacSrasWrflDl";
+			TactR="tsp_AmovPknlMtacSrasWrflDr";
+			TactLB="tsp_AmovPknlMtacSrasWrflDbl";
+			TactRB="tsp_AmovPknlMtacSrasWrflDbr";
+			TactB="tsp_AmovPknlMtacSrasWrflDb";
+			PlayerTactF="tsp_AmovPknlMtacSrasWrflDf";
+			PlayerTactLF="tsp_AmovPknlMtacSrasWrflDfl";
+			PlayerTactRF="tsp_AmovPknlMtacSrasWrflDfr";
+			PlayerTactL="tsp_AmovPknlMtacSrasWrflDl";
+			PlayerTactR="tsp_AmovPknlMtacSrasWrflDr";
+			PlayerTactLB="tsp_AmovPknlMtacSrasWrflDbl";
+			PlayerTactRB="tsp_AmovPknlMtacSrasWrflDbr";
+			PlayerTactB="tsp_AmovPknlMtacSrasWrflDb";
+			EvasiveLeft="tsp_AmovPknlMevaSrasWrflDfl";
+			EvasiveRight="tsp_AmovPknlMevaSrasWrflDfr";
+			up="tsp_AmovPercMstpSrasWrflDnon";
+			//weaponOn="tsp_AmovPknlMstpSrasWlnrDnon";
+			//weaponOff="tsp_AmovPknlMstpSrasWrflDnon";
+			//binocOn="tsp_AwopPknlMstpSoptWbinDnon_rfl";
+			//binocOff="tsp_AmovPknlMstpSrasWrflDnon";
+			//handGunOn="tsp_AmovPknlMstpSrasWpstDnon";
+			takeFlag="tsp_AinvPknlMstpSlayWrflDnon_1";
+			Stand="tsp_AmovPknlMstpSlowWrflDnon";
+			CanNotMove="tsp_AmovPknlMstpSrasWrflDnon";
+			FireNotPossible="tsp_AmovPknlMstpSrasWrflDnon";
+			strokeGun="tsp_AmovPknlMstpSrasWrflDnon";
+			salute="";
+			turnSpeed=4.5;
+			upDegree="ManPosCrouch";
+			stance="ManStanceCrouch";
+			PlayerCrouch="";
+			Diary="";
+			Gear="tsp_AinvPknlMstpSrasWrflDnon";
+			medicStop="tsp_AmovPknlMstpSrasWrflDnon";
+			StartFreefall="tsp_AfalPknlMstpSrasWrflDnon";
+			//PrimaryWeapon="tsp_AmovPknlMstpSrasWrflDnon";
+			//SecondaryWeapon="tsp_AmovPknlMstpSrasWlnrDnon";
+			//Binoculars="tsp_AmovPknlMstpSoptWbinDnon";
+		};
+		class tsp_RifleKneelActionsNoAdjust: tsp_RifleKneelActions
+		{
+			AdjustF="";
+			AdjustLF="";
+			AdjustRF="";
+			AdjustB="";
+			AdjustLB="";
+			AdjustRB="";
+			AdjustL="";
+			AdjustR="";
+		};
+		class tsp_RifleCrouchActions: tsp_RifleKneelActions
+		{
+			Stop="tsp_AmovPcrhMstpSrasWrflDnon";
+			Crouch="tsp_AmovPcrhMstpSrasWrflDnon";
+			PlayerCrouch="tsp_AmovPknlMstpSrasWrflDnon";
+			AdjustF="tsp_AadjPcrhMstpSrasWrflDup";
+			AdjustLF="tsp_AadjPcrhMstpSrasWrflDup";
+			AdjustRF="tsp_AadjPcrhMstpSrasWrflDup";
+			AdjustB="tsp_AadjPcrhMstpSrasWrflDdown";
+			AdjustLB="tsp_AadjPcrhMstpSrasWrflDdown";
+			AdjustRB="tsp_AadjPcrhMstpSrasWrflDdown";
+			AdjustL="tsp_AadjPcrhMstpSrasWrflDleft";
+			AdjustR="tsp_AadjPcrhMstpSrasWrflDright";
+		};
+		class tsp_RifleKneelActions_gear: tsp_RifleKneelActions
+		{
+			Stop="tsp_AmovPknlMstpSrasWrflDnon_gear";
+			StopRelaxed="tsp_AmovPknlMstpSrasWrflDnon_gear";
+			Default="tsp_AmovPknlMstpSrasWrflDnon_gear";
+			PlayerCrouch="tsp_AmovPknlMstpSrasWrflDnon";
+			Civil="tsp_AmovPknlMstpSnonWnonDnon_gear";
+			//handGunOn="tsp_AmovPknlMstpSrasWpstDnon_gear";
+		};
+		class tsp_RifleKneelActions_explo: tsp_RifleKneelActions_gear
+		{
+			Stop="tsp_AmovPknlMstpSrasWrflDnon";
+			StopRelaxed="tsp_AmovPknlMstpSrasWrflDnon";
+		};
+		class tsp_RifleKneelActions_diary: tsp_RifleKneelActions_gear
+		{
+			Stop="tsp_AmovPknlMstpSrasWrflDnon_diary";
+			StopRelaxed="tsp_AmovPknlMstpSrasWrflDnon_diary";
+			Default="tsp_AmovPknlMstpSrasWrflDnon_diary";
+		};
+		class tsp_RifleKneelActionsRunF: tsp_RifleKneelActions
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDf";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDf";
+			Up="tsp_AmovPercMrunSrasWrflDf";
+			AdjustF="";
+			Stand="tsp_AmovPknlMrunSlowWrflDf";
+		};
+		class tsp_RifleKneelActionsWlkF: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDf";
+			Up="tsp_AmovPercMwlkSrasWrflDf";
+			AdjustF="";
+			Stand="tsp_AmovPknlMwlkSlowWrflDf";
+		};
+		class tsp_RifleKneelActionsRunFL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDfl";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDfl";
+			Up="tsp_AmovPercMrunSrasWrflDfl";
+			Stand="tsp_AmovPknlMrunSlowWrflDfl";
+		};
+		class tsp_RifleKneelActionsWlkFL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDfl";
+			Up="tsp_AmovPercMwlkSrasWrflDfl";
+			Stand="tsp_AmovPknlMwlkSlowWrflDfl";
+		};
+		class tsp_RifleKneelActionsRunL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDl";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDl";
+			Up="tsp_AmovPercMrunSrasWrflDl";
+			AdjustL="";
+			Stand="tsp_AmovPknlMrunSlowWrflDl";
+		};
+		class tsp_RifleKneelActionsWlkL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDl";
+			Up="tsp_AmovPercMwlkSrasWrflDl";
+			AdjustL="";
+			Stand="tsp_AmovPknlMwlkSlowWrflDl";
+		};
+		class tsp_RifleKneelActionsRunBL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrfldbl";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDbl";
+			Up="tsp_AmovPercMrunSrasWrfldbl";
+			Stand="tsp_AmovPknlMrunSlowWrflDbl";
+		};
+		class tsp_RifleKneelActionsWlkBL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrfldbl";
+			Up="tsp_AmovPercMwlkSrasWrfldbl";
+			Stand="tsp_AmovPknlMwlkSlowWrflDbl";
+		};
+		class tsp_RifleKneelActionsRunB: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDb";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDb";
+			Up="tsp_AmovPercMrunSrasWrflDb";
+			AdjustB="";
+			Stand="tsp_AmovPknlMrunSlowWrflDb";
+		};
+		class tsp_RifleKneelActionsWlkB: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDb";
+			Up="tsp_AmovPercMwlkSrasWrflDb";
+			AdjustB="";
+			Stand="tsp_AmovPknlMwlkSlowWrflDb";
+		};
+		class tsp_RifleKneelActionsRunBR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDbr";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDbr";
+			Up="tsp_AmovPercMrunSrasWrflDbr";
+			Stand="tsp_AmovPknlMrunSlowWrflDbr";
+		};
+		class tsp_RifleKneelActionsWlkBR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDbr";
+			Up="tsp_AmovPercMwlkSrasWrflDbr";
+			Stand="tsp_AmovPknlMwlkSlowWrflDbr";
+		};
+		class tsp_RifleKneelActionsRunR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDr";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDr";
+			Up="tsp_AmovPercMrunSrasWrflDr";
+			AdjustR="";
+			Stand="tsp_AmovPknlMrunSlowWrflDr";
+		};
+		class tsp_RifleKneelActionsWlkR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDr";
+			Up="tsp_AmovPercMwlkSrasWrflDr";
+			AdjustR="";
+			Stand="tsp_AmovPknlMwlkSlowWrflDr";
+		};
+		class tsp_RifleKneelActionsRunFR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMrunSrasWrflDfr";
+			PlayerCrouch="tsp_AmovPknlMtacSrasWrflDfr";
+			Up="tsp_AmovPercMrunSrasWrflDfr";
+			Stand="tsp_AmovPknlMrunSlowWrflDfr";
+		};
+		class tsp_RifleKneelActionsWlkFR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMwlkSrasWrflDfr";
+			Up="tsp_AmovPercMwlkSrasWrflDfr";
+			Stand="tsp_AmovPknlMwlkSlowWrflDfr";
+		};
+		class tsp_RifleKneelActionsTacF: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDf";
+			Up="tsp_AmovPercMTacSrasWrflDf";
+			AdjustF="";
+			Stand="tsp_AmovPknlMtacSlowWrflDf";
+		};
+		class tsp_RifleKneelActionsTacFL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDfl";
+			Up="tsp_AmovPercMTacSrasWrflDfl";
+			Stand="tsp_AmovPknlMtacSlowWrflDfl";
+		};
+		class tsp_RifleKneelActionsTacL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDl";
+			Up="tsp_AmovPercMTacSrasWrflDl";
+			AdjustL="";
+			Stand="tsp_AmovPknlMtacSlowWrflDl";
+		};
+		class tsp_RifleKneelActionsTacBL: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrfldbl";
+			Up="tsp_AmovPercMTacSrasWrfldbl";
+			Stand="tsp_AmovPknlMtacSlowWrflDbl";
+		};
+		class tsp_RifleKneelActionsTacB: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDb";
+			Up="tsp_AmovPercMTacSrasWrflDb";
+			AdjustB="";
+			Stand="tsp_AmovPknlMtacSlowWrflDb";
+		};
+		class tsp_RifleKneelActionsTacBR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDbr";
+			Up="tsp_AmovPercMTacSrasWrflDbr";
+			Stand="tsp_AmovPknlMtacSlowWrflDbr";
+		};
+		class tsp_RifleKneelActionsTacR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDr";
+			Up="tsp_AmovPercMTacSrasWrflDr";
+			AdjustR="";
+			Stand="tsp_AmovPknlMtacSlowWrflDr";
+		};
+		class tsp_RifleKneelActionsTacFR: tsp_RifleKneelActionsNoAdjust
+		{
+			PlayerStand="tsp_AmovPercMTacSrasWrflDfr";
+			Up="tsp_AmovPercMTacSrasWrflDfr";
+			Stand="tsp_AmovPknlMtacSlowWrflDfr";
+		};
+		class tsp_RifleKneelEvasiveActionsF: tsp_RifleKneelActionsNoAdjust
+		{
+			Up="tsp_AmovPercMevaSrasWrflDf";
+			PlayerStand="tsp_AmovPercMevaSrasWrflDf";
+			AdjustF="tsp_AmovPknlMrunSrasWrflDf";
+		};
+		class tsp_RifleKneelEvasiveActionsFR: tsp_RifleKneelEvasiveActionsF
+		{
+			Up="tsp_AmovPercMevaSrasWrflDfr";
+			PlayerStand="tsp_AmovPercMevaSrasWrflDfr";
+			AdjustRF="tsp_AmovPknlMrunSrasWrflDfr";
+		};
+		class tsp_RifleKneelEvasiveActionsFL: tsp_RifleKneelEvasiveActionsF
+		{
+			Up="tsp_AmovPercMevaSrasWrflDfl";
+			PlayerStand="tsp_AmovPercMevaSrasWrflDfl";
+			AdjustLF="tsp_AmovPknlMrunSrasWrflDfl";
+		};
+		class tsp_RifleKneelEvasiveActionsR: tsp_RifleKneelActionsRunR
+		{
+			turnSpeed=4;
+			PlayerProne="tsp_AadjPpneMstpSrasWrflDright";
+			Down="tsp_AadjPpneMstpSrasWrflDright";
+			Up="tsp_AmovPercMevaSrasWrflDr";
+			PlayerStand="tsp_AmovPercMevaSrasWrflDr";
+		};
+		class tsp_RifleKneelEvasiveActionsL: tsp_RifleKneelActionsRunL
+		{
+			turnSpeed=4;
+			PlayerProne="tsp_AadjPpneMstpSrasWrflDleft";
+			Down="tsp_AadjPpneMstpSrasWrflDleft";

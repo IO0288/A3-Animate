@@ -1,0 +1,480 @@
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMwlkSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMwlkSrasWpstDr_right: tsp_AmovPknlMwlkSrasWpstDr
+		{
+			actions="tsp_PistolAdjustRKneelActionsWlkR";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMwlkSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMwlkSrasWpstDfr_right: tsp_AmovPknlMwlkSrasWpstDfr
+		{
+			actions="tsp_PistolAdjustRKneelActionsWlkFr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMwlkSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDfr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDf_right: tsp_AmovPknlMtacSrasWpstDf
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacF";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDf_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDfl_right: tsp_AmovPknlMtacSrasWpstDfl
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacFl";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDfl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDl_right: tsp_AmovPknlMtacSrasWpstDl
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDbl_right: tsp_AmovPknlMtacSrasWpstDbl
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacBL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDb_right: tsp_AmovPknlMtacSrasWpstDb
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacB";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDb_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDbr_right: tsp_AmovPknlMtacSrasWpstDbr
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacBr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDr_right: tsp_AmovPknlMtacSrasWpstDr
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacR";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMtacSrasWpstDfr_right: tsp_AmovPknlMtacSrasWpstDfr
+		{
+			actions="tsp_PistolAdjustRKneelActionsTacFr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMtacSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDfr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDf_right: tsp_AmovPknlMrunSrasWpstDf
+		{
+			actions="tsp_PistolAdjustRKneelActionsRunF";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AadjPercMrunSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfr_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDf_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDfl_right: tsp_AmovPknlMrunSrasWpstDfl
+		{
+			actions="tsp_PistolAdjustRKneelActionsRunFl";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AadjPercMrunSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDf_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMevaSrasWpstDfl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDl_right: tsp_AmovPknlMrunSrasWpstDl
+		{
+			actions="tsp_PistolAdjustRKneelActionsRunL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMrunSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDfl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDbl_right: tsp_AmovPknlMrunSrasWpstDbl
+		{
+			actions="tsp_PistolAdjustRKneelActionsRunBL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMrunSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDbl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDb_right: tsp_AmovPknlMrunSrasWpstDb
+		{
+			actions="tsp_PistolAdjustRKneelActionsRunB";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPknlMstpSrasWpstDright",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPpneMstpSrasWpstDnon",
+				0.02,
+				"tsp_AmovPknlMstpSrasWpstDnon_AmovPknlMstpSlowWpstDnon",
+				0.02,
+				"tsp_AadjPercMrunSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbl_right",
+				0.02,
+				"tsp_AadjPknlMrunSrasWpstDbr_right",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWpstDb_right",
+				0.02,
+				"tsp_AadjPknlMtacSrasWpstDb_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPknlMrunSrasWpstDbr_right: tsp_AmovPknlMrunSrasWpstDbr
+		{

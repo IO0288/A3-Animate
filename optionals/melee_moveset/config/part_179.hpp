@@ -1,0 +1,480 @@
+				0.02
+			};
+		};
+		class tsp_AadjPercMrunSrasWrflDr_right: tsp_AmovPercMrunSrasWrflDr
+		{
+			actions="tsp_RifleAdjustRStandActionsRunR";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDright",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMrunSrasWrflDr_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDbr_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDr_right",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMrunSrasWrflDfr_right: tsp_AmovPercMrunSrasWrflDfr
+		{
+			actions="tsp_RifleAdjustRStandActionsRunFr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDright",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMrunSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDr_right",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMevaSrasWrflDf_right: tsp_AmovPercMevaSrasWrflDf
+		{
+			actions="tsp_RifleAdjustRStandEvasiveActionsf";
+			ConnectTo[]={};
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDright",
+				0.02,
+				"tsp_AmovPercMsprSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMevaSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfl_right",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDf_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMevaSrasWrflDfl_right: tsp_AmovPercMevaSrasWrflDfl
+		{
+			actions="tsp_RifleAdjustRStandEvasiveActionsfl";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDright",
+				0.02,
+				"tsp_AmovPercMsprSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMevaSrasWrflDfl_right",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfl_right",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfl_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfl_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMevaSrasWrflDfr_right: tsp_AmovPercMevaSrasWrflDfr
+		{
+			actions="tsp_RifleAdjustRStandEvasiveActionsfr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDright",
+				0.02,
+				"tsp_AmovPercMsprSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMevaSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDf_right",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfr_right",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfr_right",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDf_down: tsp_AmovPercMwlkSrasWrflDf
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkF";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDf_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDfl_down: tsp_AmovPercMwlkSrasWrflDfl
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkFl";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfl_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDl_down: tsp_AmovPercMwlkSrasWrflDl
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDbl_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDl_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDl_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDbl_down: tsp_AmovPercMwlkSrasWrflDbl
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkBL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDbl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDb_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDbl_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDbl_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDb_down: tsp_AmovPercMwlkSrasWrflDb
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkB";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDb_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDbl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDbr_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDb_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDb_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDbr_down: tsp_AmovPercMwlkSrasWrflDbr
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkBr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDbr_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDb_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDr_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDbr_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDbr_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDr_down: tsp_AmovPercMwlkSrasWrflDr
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkR";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDr_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDbr_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDr_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDr_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMwlkSrasWrflDfr_down: tsp_AmovPercMwlkSrasWrflDfr
+		{
+			actions="tsp_RifleAdjustBStandActionsWlkFr";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMwlkSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDr_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfr_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMtacSrasWrflDf_down: tsp_AmovPercMtacSrasWrflDf
+		{
+			actions="tsp_RifleAdjustBStandActionsTacF";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AmovPercMrunSlowWrflDf_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMtacSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfr_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDf_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMtacSrasWrflDfl_down: tsp_AmovPercMtacSrasWrflDfl
+		{
+			actions="tsp_RifleAdjustBStandActionsTacFl";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
+				#include "\tsp_melee_moveset\customInterp.hpp"
+				,
+				"tsp_AadjPercMstpSrasWrflDdown",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPpneMstpSrasWrflDnon",
+				0.02,
+				"tsp_AmovPercMstpSrasWrflDnon_AmovPercMstpSlowWrflDnon",
+				0.02,
+				"tsp_AadjPknlMtacSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDl_down",
+				0.02,
+				"tsp_AadjPercMtacSrasWrflDf_down",
+				0.02,
+				"tsp_AadjPercMwlkSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMrunSrasWrflDfl_down",
+				0.02,
+				"tsp_AadjPercMevaSrasWrflDfl_down",
+				0.02,
+				"Unconscious",
+				0.02
+			};
+		};
+		class tsp_AadjPercMtacSrasWrflDl_down: tsp_AmovPercMtacSrasWrflDl
+		{
+			actions="tsp_RifleAdjustBStandActionsTacL";
+			InterpolateFrom[]={
+				#include "\tsp_melee_moveset\customInterp.hpp"
+			};
+			InterpolateTo[]=
+			{
