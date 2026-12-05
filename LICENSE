@@ -12,4 +12,4 @@ This license applies to all TSP addons unless stated otherwise.
 Original addon and included A3-Core components: TheSpeshalPlatoon.
 https://github.com/TheSpeshalPlatoon
 
-CBA_A3 retains its separate license in third_party/@CBA_A3/LICENSE.md.
+CBA_A3 is an external runtime dependency and is not distributed with this project.

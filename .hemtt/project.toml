@@ -13,6 +13,7 @@ include = ["mod.cpp", "readme.md", "LICENSE", "THIRD_PARTY.md"]
 exclude = ["**/*.c4d", "**/*.psd", "**/*.xcf", "**/*.png", "**/*.jpg", "**/*.tga"]
 
 [hemtt.launch.default]
+workshop = ["450814997"] # CBA_A3, installed separately through Steam Workshop.
 file_patching = false
 parameters = ["-world=empty", "-showScriptErrors"]
 

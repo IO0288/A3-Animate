@@ -20,9 +20,9 @@
 
 ## CBA_A3
 
-固定版本：**3.20.0**，官方发布包：[CBA_A3_v3.20.0.zip](https://github.com/CBATeam/CBA_A3/releases/download/v3.20.0/CBA_A3_v3.20.0.zip)。发布包原样收录于 `third_party/@CBA_A3`，包含原签名、公钥和许可。构建不下载依赖、不读取本机 Workshop。
+CBA_A3 为外部必需运行依赖，不随源码仓库或构建产物分发。通过 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997) 或 [官方发布页](https://github.com/CBATeam/CBA_A3/releases) 单独安装；其许可由 CBA 官方项目提供。此前内置版本为 3.20.0，现已移除。
 
-构建钩子将必需的 `addons`、`keys`、`userconfig` 及许可说明复制到产物；CBA 的 `optionals` 为上游可选功能，不自动启用。CBA 使用其自有许可，详见 `third_party/@CBA_A3/LICENSE.md`。更新时完整替换该目录并同步本文件版本，不混用不同发布版的 PBO 与签名。
+HEMTT 构建不下载依赖、不读取本机 Workshop；`hemtt launch` 的默认配置使用 Workshop ID `450814997` 加载本机已安装的 CBA。各 addon 的 `requiredAddons` 继续保留 CBA 补丁依赖声明。
 
 ## 可选兼容模组
 

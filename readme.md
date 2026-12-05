@@ -1,6 +1,6 @@
 # TSP Animate Standalone — HEMTT 独立工程
 
-本仓库可直接构建为独立 Arma 3 模组。基础运行所需的 TSP Core 组件与 CBA_A3 3.20.0 已收录，构建和运行均无需另外克隆 A3-Core、订阅 CBA 或引用其他本地工程。依然需要安装 Arma 3 本体；ACE 和无线电通信扩展按需安装。
+本仓库可独立构建为 Arma 3 模组，所需的 TSP Core 组件已收录，无需另外克隆 A3-Core 或引用其他本地工程。构建不需要安装 CBA；运行需要 Arma 3 本体及单独安装的 [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)。CBA 不随本仓库及构建产物分发；ACE 和无线电通信扩展按需安装。
 
 ## 构建
 
@@ -16,15 +16,15 @@ hemtt release
 
 `check` 检查所有基础及可选 addon；`build` 输出 `.hemttout/build`；`release` 输出 `.hemttout/release` 与 `releases/tsp-1.0.0.zip`、`releases/tsp-latest.zip`，并生成基础版及可选包签名、公钥。版本在 `.hemtt/project.toml` 的 `[version]` 中维护。
 
-源码组织为 `addons/`（默认加载）、`optionals/`（按需加载）、`third_party/@CBA_A3/`（固定的官方运行包）。所有 addon 的 `$PBOPREFIX$` 保留原来的 `tsp_*` 虚拟路径，迁移目录不改变脚本、动画、模型内部引用。`addon.toml` 的 `ignore_pboprefix` 是为兼容这些原始路径而显式启用的。
+源码组织为 `addons/`（默认加载）、`optionals/`（按需加载）、`third_party/`（上游说明及未构建的兼容源码）。所有 addon 的 `$PBOPREFIX$` 保留原来的 `tsp_*` 虚拟路径，迁移目录不改变脚本、动画、模型内部引用。`addon.toml` 的 `ignore_pboprefix` 是为兼容这些原始路径而显式启用的。
 
 首次运行 HEMTT 可能尝试刷新其 Wiki 数据；无法联网时使用 HEMTT 随附数据。这不影响本仓库依赖的完整性，构建钩子不下载任何内容。
 
 ## 安装与运行
 
-将 `.hemttout/release` 整个目录复制为 `@TSP_Animate`，或解压发布 ZIP。使用 Arma 3 启动器“本地模组”添加该目录，然后启用它。基础版只需加载这一份模组；请停用另一份 CBA、TSP Core、旧版 Animate。使用本仓库的可选 Melee 时也应停用另一份 TSP Melee，避免重复加载同名补丁与函数。
+将 `.hemttout/release` 整个目录复制为 `@TSP_Animate`，或解压发布 ZIP。使用 Arma 3 启动器“本地模组”添加该目录，订阅并同时启用 CBA_A3。服务器也需要单独安装并加载 CBA，签名验证所需的 CBA 公钥由 CBA 官方包提供。请停用另一份 TSP Core、旧版 Animate；使用本仓库的可选 Melee 时也应停用另一份 TSP Melee，避免重复加载同名补丁与函数。从旧内置 CBA 版本升级时，替换整个旧模组目录，避免残留 `cba_*.pbo` 和旧公钥。
 
-开发启动可在仓库根目录执行 `hemtt launch`。HEMTT 自动发现 Steam 中的 Arma 3，使用默认配置启动基础版；默认关闭 file patching，直接加载打包资源，避免原始 `tsp_*` 路径与 HEMTT 链接目录不一致。单独执行开发构建请使用 `hemtt dev`，手动启动时不要额外打开 file patching。也可手动使用 `-mod="完整路径\@TSP_Animate"` 启动客户端或专用服务器。
+开发启动可在仓库根目录执行 `hemtt launch`。HEMTT 自动发现 Steam 中的 Arma 3，默认配置及其派生配置加载已订阅安装的 CBA_A3，不会自动订阅或下载；默认关闭 file patching，直接加载打包资源，避免原始 `tsp_*` 路径与 HEMTT 链接目录不一致。单独执行开发构建请使用 `hemtt dev`，手动启动时不要额外打开 file patching。也可手动使用 `-mod="完整路径\@CBA_A3;完整路径\@TSP_Animate"` 启动客户端或专用服务器。
 
 基础版内置默认战术姿势及 Loose / Butt / Retro 风格、梯子与 Radio 动画。Radio 插件在没有 ACRE/TFAR 时不会注册对应通话事件；要播放通话动画，仍需安装一种兼容的无线电模组及其语音插件。
 
@@ -55,7 +55,7 @@ hemtt release
 
 RHS 挂载、3CB、SOG 和 Spearhead 的兼容补丁单独保留为可选模组，需要对应外部模组，未加入 `melee` 启动配置。RHS 补丁为 `@tsp_melee_rhs_ak`（AFRF）、`@tsp_melee_rhs_m9` / `@tsp_melee_rhs_okc`（USAF）。两份上游缺模型补丁的说明见 `third_party/melee_unbuilt/README.md`；它们不影响独立近战集。
 
-开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版启动配置没有 Workshop 依赖。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
+开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版及派生启动配置均加载 CBA_A3 Workshop 项目。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
 
 ## 迁移说明与验证
 
