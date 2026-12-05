@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_gavel">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_GAVEL_JUDGE_GAVEL">
+                <Original>Judge Gavel</Original>
+                <English>Judge Gavel</English>
+                <Chinesesimp>法槌</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_GAVEL_TSP_COURT_STANDARD_ISSUE_JUDGE_GAVEL">
+                <Original>TSP court standard issue judge gavel</Original>
+                <English>TSP court standard issue judge gavel</English>
+                <Chinesesimp>TSP 法庭制式法槌。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

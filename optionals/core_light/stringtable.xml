@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="core_light">
+        <Container name="UI">
+            <Key ID="STR_TSP_CORE_LIGHT_BRIGHTER_NIGHT">
+                <Original>Brighter Night</Original>
+                <English>Brighter Night</English>
+                <Chinesesimp>夜间补光</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_BRIGHTNESS">
+                <Original>Brightness</Original>
+                <English>Brightness</English>
+                <Chinesesimp>亮度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_CUTOFF_ALTITUDE">
+                <Original>Cutoff Altitude</Original>
+                <English>Cutoff Altitude</English>
+                <Chinesesimp>停止照明高度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_DESCENT_SPEED">
+                <Original>Descent Speed</Original>
+                <English>Descent Speed</English>
+                <Chinesesimp>下降速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_DRIFT">
+                <Original>Drift</Original>
+                <English>Drift</English>
+                <Chinesesimp>漂移</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_DURATION">
+                <Original>Duration</Original>
+                <English>Duration</English>
+                <Chinesesimp>持续时间</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_ENABLE_LIGHT">
+                <Original>Enable Light</Original>
+                <English>Enable Light</English>
+                <Chinesesimp>启用灯光</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_ENABLE_OR_DISABLE_ALL_TSP_LIGHT_EFFECTS">
+                <Original>Enable or disable all TSP light effects.</Original>
+                <English>Enable or disable all TSP light effects.</English>
+                <Chinesesimp>启用或禁用所有 TSP 灯光效果。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_FLARE">
+                <Original>Flare</Original>
+                <English>Flare</English>
+                <Chinesesimp>照明弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_FLARE_SOUND">
+                <Original>Flare Sound</Original>
+                <English>Flare Sound</English>
+                <Chinesesimp>照明弹音效</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_FLUCTUATION">
+                <Original>Fluctuation</Original>
+                <English>Fluctuation</English>
+                <Chinesesimp>亮度波动</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_LENS_FLARE_DISTANCE">
+                <Original>Lens Flare Distance</Original>
+                <English>Lens Flare Distance</English>
+                <Chinesesimp>镜头光晕距离</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_LENS_FLARE_SIZE">
+                <Original>Lens Flare Size</Original>
+                <English>Lens Flare Size</English>
+                <Chinesesimp>镜头光晕大小</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_LIGHT_SHAFTS">
+                <Original>Light Shafts</Original>
+                <English>Light Shafts</English>
+                <Chinesesimp>光束</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_MULTIPLIER_FOR_THE_BUILT_IN_LIGHT_SHAFTS_EFFECT">
+                <Original>Multiplier for the built-in light shafts effect.</Original>
+                <English>Multiplier for the built-in light shafts effect.</English>
+                <Chinesesimp>游戏内置光束效果的强度倍率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_MUZZLE_FLASH_BRIGHTNESS">
+                <Original>Muzzle Flash Brightness</Original>
+                <English>Muzzle Flash Brightness</English>
+                <Chinesesimp>枪口闪光亮度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_SET_TO_ZERO_TO_DISABLE_NIGHT_LIGHTING">
+                <Original>Set to zero to disable night lighting.</Original>
+                <English>Set to zero to disable night lighting.</English>
+                <Chinesesimp>设为 0 禁用夜间补光。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_SET_TO_ZERO_TO_DISABLE_THIS_EFFECT">
+                <Original>Set to zero to disable this effect.</Original>
+                <English>Set to zero to disable this effect.</English>
+                <Chinesesimp>设为 0 禁用此效果。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_LIGHT_TRACER_BRIGHTNESS">
+                <Original>Tracer Brightness</Original>
+                <English>Tracer Brightness</English>
+                <Chinesesimp>曳光弹亮度</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

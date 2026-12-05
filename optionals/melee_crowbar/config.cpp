@@ -16,7 +16,7 @@ class CfgWeapons {
 		meleeType = "sledge";
 		model = "a3\Props_F_Orange\Items\Tools\Crowbar_01_F.p3d";
 		picture = "\tsp_melee_crowbar\gui\ui.paa";
-		displayname = "Crowbar";
-		descriptionShort = "Gordon's crowbar.";
+		displayname = "$STR_TSP_MELEE_CROWBAR_CROWBAR";
+		descriptionShort = "$STR_TSP_MELEE_CROWBAR_GORDON_S_CROWBAR";
 	};
 };

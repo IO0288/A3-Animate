@@ -1,4 +1,5 @@
 // Load shared functions on every machine; client initialization follows CBA.
+[] call compileScript ["\tsp_core\localization.sqf"];
 [] call compileScript ["\tsp_core\common.sqf"];
 [] call compileScript ["\tsp_core\compat.sqf"];
 if (isServer) then {

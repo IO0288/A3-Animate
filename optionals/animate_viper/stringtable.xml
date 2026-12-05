@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate_viper">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_VIPER_BALLISTIC">
+                <Original>Ballistic</Original>
+                <English>Ballistic</English>
+                <Chinesesimp>霰弹破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_COLUMN">
+                <Original>Column</Original>
+                <English>Column</English>
+                <Chinesesimp>纵队</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_DANGER">
+                <Original>Danger</Original>
+                <English>Danger</English>
+                <Chinesesimp>危险</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_FRAG">
+                <Original>Frag</Original>
+                <English>Frag</English>
+                <Chinesesimp>破片手榴弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_HALT">
+                <Original>Halt</Original>
+                <English>Halt</English>
+                <Chinesesimp>停止前进</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_LINE">
+                <Original>Line</Original>
+                <English>Line</English>
+                <Chinesesimp>横队</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_PEEK">
+                <Original>Peek</Original>
+                <English>Peek</English>
+                <Chinesesimp>探看</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_READY">
+                <Original>Ready</Original>
+                <English>Ready</English>
+                <Chinesesimp>就绪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_VIPER_WEDGE">
+                <Original>Wedge</Original>
+                <English>Wedge</English>
+                <Chinesesimp>楔形队形</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

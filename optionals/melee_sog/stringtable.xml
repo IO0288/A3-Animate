@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_sog">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SOG_SIMPLE_THROWING_KNIFE_WITH_PARACORD_CAN_ALSO_BE_USED_AS_A_BACKUP_FIELD_KNIFE">
+                <Original>Simple throwing knife with paracord, can also be used as a backup field knife.</Original>
+                <English>Simple throwing knife with paracord, can also be used as a backup field knife.</English>
+                <Chinesesimp>缠绕伞绳的简易飞刀，也可用作备用野外刀具。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SOG_SOG_THROWING_KNIFE">
+                <Original>SOG Throwing Knife</Original>
+                <English>SOG Throwing Knife</English>
+                <Chinesesimp>SOG 飞刀</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

@@ -13,7 +13,7 @@ class Extended_PostInit_EventHandlers {class tsp_animate_radio_init {init = "['C
 //-- HANDSET MODEL
 class CfgVehicles {
 	class House_F;
-	class tsp_h189: House_F {displayName = "H189 Handset"; model = "tsp_animate_radio\h189.p3d";};
+	class tsp_h189: House_F {displayName = "$STR_TSP_ANIMATE_RADIO_H189_HANDSET"; model = "tsp_animate_radio\h189.p3d";};
 };
 
 //-- ANIMATIONS

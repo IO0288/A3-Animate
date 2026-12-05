@@ -15,7 +15,7 @@ class CfgWeapons {
 		scopeCurator = 2;
 		model = "tsp_melee_splittingaxe\splittingaxe.p3d";
 		picture = "\tsp_melee_splittingaxe\gui\ui.paa";
-		displayname = "Splitting Axe";
-		descriptionShort = "Basic splitting axe with a wooden handle.";
+		displayname = "$STR_TSP_MELEE_SPLITTINGAXE_SPLITTING_AXE";
+		descriptionShort = "$STR_TSP_MELEE_SPLITTINGAXE_BASIC_SPLITTING_AXE_WITH_A_WOODEN_HANDLE";
 	};
 };

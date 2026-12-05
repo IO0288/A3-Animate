@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_fireaxe">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_FIREAXE_FIREAXE">
+                <Original>Fireaxe</Original>
+                <English>Fireaxe</English>
+                <Chinesesimp>消防斧</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_FIREAXE_SPECIAL_AXE_USED_BY_FIRE_DEPARTMENTS_FOR_VARIOUS_PURPOSES">
+                <Original>Special axe used by fire departments for various purposes.</Original>
+                <English>Special axe used by fire departments for various purposes.</English>
+                <Chinesesimp>消防部门用于多种作业的专用斧。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

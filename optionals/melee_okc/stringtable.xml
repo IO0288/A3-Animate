@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_okc">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_OKC_CONVERT_OKC_3S_TO_BAYONET">
+                <Original>Convert OKC-3S to Bayonet</Original>
+                <English>Convert OKC-3S to Bayonet</English>
+                <Chinesesimp>将 OKC-3S 安装为枪上刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_OKC_CONVERT_OKC_3S_TO_KNIFE">
+                <Original>Convert OKC-3S to Knife</Original>
+                <English>Convert OKC-3S to Knife</English>
+                <Chinesesimp>将 OKC-3S 转换为手持刀具</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_OKC_OKC_3S_BAYONET">
+                <Original>OKC-3S Bayonet</Original>
+                <English>OKC-3S Bayonet</English>
+                <Chinesesimp>OKC-3S 刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_OKC_OKC_3S_BAYONET_M27_IAR">
+                <Original>OKC-3S Bayonet (M27 IAR)</Original>
+                <English>OKC-3S Bayonet (M27 IAR)</English>
+                <Chinesesimp>OKC-3S 刺刀（M27 IAR）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_OKC_USMC_STANDARD_ISSUE_BAYONET">
+                <Original>USMC standard issue bayonet</Original>
+                <English>USMC standard issue bayonet</English>
+                <Chinesesimp>美国海军陆战队制式刺刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

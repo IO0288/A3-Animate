@@ -8,7 +8,7 @@ class CfgPatches {
 };
 
 
-class Extended_PreInit_EventHandlers {class tsp_melee_spe44_cba {init = "['tsp_cba_melee_spe44', 'CHECKBOX', ['Disable SPE44 Melee', 'Disable SPE44 melee.'], 'TSP Melee', true, true, {SPE_ACE_AllowBayonet = !tsp_cba_melee_spe44}] call CBA_fnc_addSetting";};};
+class Extended_PreInit_EventHandlers {class tsp_melee_spe44_cba {init = "[] call compileScript ['\tsp_melee_spe44\cba.sqf']";};};
 class Extended_PostInit_EventHandlers {class tsp_melee_spe44_init {init = "[] spawn {waitUntil {sleep 1; !isNil 'SPE_ACE_AllowBayonet'}; SPE_ACE_AllowBayonet = !tsp_cba_melee_spe44}";};};
 class CfgFunctions {class SPE {class melee {class bayonet_actionCondition {file = "tsp_melee_spe44\action.sqf";};};};};
 

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_m9">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_M9_CONVERT_M9_TO_BAYONET">
+                <Original>Convert M9 to Bayonet</Original>
+                <English>Convert M9 to Bayonet</English>
+                <Chinesesimp>将 M9 安装为枪上刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_M9_CONVERT_M9_TO_KNIFE">
+                <Original>Convert M9 to Knife</Original>
+                <English>Convert M9 to Knife</English>
+                <Chinesesimp>将 M9 转换为手持刀具</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_M9_M9_BAYONET">
+                <Original>M9 Bayonet</Original>
+                <English>M9 Bayonet</English>
+                <Chinesesimp>M9 刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_M9_M9_BAYONET_M27_IAR">
+                <Original>M9 Bayonet (M27 IAR)</Original>
+                <English>M9 Bayonet (M27 IAR)</English>
+                <Chinesesimp>M9 刺刀（M27 IAR）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_M9_US_ARMY_STANDARD_ISSUE_BAYONET">
+                <Original>US Army standard issue bayonet</Original>
+                <English>US Army standard issue bayonet</English>
+                <Chinesesimp>美国陆军制式刺刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

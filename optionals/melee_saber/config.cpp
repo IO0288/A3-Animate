@@ -15,8 +15,8 @@ class CfgWeapons {
 		scope = 2;
 		model = "tsp_melee_saber\saber.p3d";  //https://sketchfab.com/3d-models/cavalry-saber-ww1-sabre-sword-94ba67d2f393457e8ee9d2d1fb2d7178
 		picture = "\tsp_melee_saber\gui\ui.paa";
-		displayname = "Cavalry Saber";
-		descriptionShort = "WW1 Cavalry Saber Saber";
+		displayname = "$STR_TSP_MELEE_SABER_CAVALRY_SABER";
+		descriptionShort = "$STR_TSP_MELEE_SABER_WW1_CAVALRY_SABER_SABER";
 		meleeType = "saber";
 		hiddenSelections[] = {"camo"};
 		hiddenSelectionsTextures[] = {"\tsp_melee_saber\tex\saber_co.paa"};

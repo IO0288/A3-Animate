@@ -16,7 +16,7 @@ class CfgWeapons {
 		meleeType = "sledge";
 		model = "tsp_melee_halligan\halligan.p3d";
 		picture = "\tsp_melee_halligan\gui\ui.paa";
-		displayname = "Halligan Bar";
-		descriptionShort = "A Halligan bar is a forcible entry tool commonly used by firefighters.";
+		displayname = "$STR_TSP_MELEE_HALLIGAN_HALLIGAN_BAR";
+		descriptionShort = "$STR_TSP_MELEE_HALLIGAN_A_HALLIGAN_BAR_IS_A_FORCIBLE_ENTRY_TOOL_COMMONLY_USED_BY_FIREFIGHTERS";
 	};
 };

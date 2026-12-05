@@ -13,8 +13,8 @@ class CfgWeapons {
 		scope = 2;
 		model = "tsp_melee_sog\sog.p3d";
 		picture = "\tsp_melee_sog\gui\ui.paa";
-		displayname = "SOG Throwing Knife";
-		descriptionShort = "Simple throwing knife with paracord, can also be used as a backup field knife.";
+		displayname = "$STR_TSP_MELEE_SOG_SOG_THROWING_KNIFE";
+		descriptionShort = "$STR_TSP_MELEE_SOG_SIMPLE_THROWING_KNIFE_WITH_PARACORD_CAN_ALSO_BE_USED_AS_A_BACKUP_FIELD_KNIFE";
 		class WeaponSlotsInfo {mass = 1; holsterScale = 0;};
 	};
 };

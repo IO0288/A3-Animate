@@ -162,6 +162,7 @@ tsp_fnc_throw = {  //-- Throw/drop a weapon
 
 tsp_fnc_hint = {
 		params ["_name", "_text", ["_style", if (isNil "tsp_cba_hint") then {(["ACE", "Hint"] select (isNil "ace_common_fnc_displayTextStructured"))} else {tsp_cba_hint}]]; if (_style == "None") exitWith {};
+		_text = _text call tsp_fnc_localizeText;
 		if (_style == "Subtitle") exitWith {[_name, _text] spawn BIS_fnc_showSubtitle};
 		if (_style == "SystemChat") exitWith {systemChat ((if (_name != "") then {_name + ": "} else {""}) + _text)};
 		if (_style == "Hint") exitWith {hint parseText ((if (_name != "") then {"<t size='1.2'>" + _name + ":</t><br/>"} else {""}) + _text)};
@@ -184,7 +185,7 @@ tsp_fnc_hint = {
 tsp_fnc_notify = {  //-- Targeted hint in radius
 		params ["_unit", "_text", ["_distance", tsp_cba_hint_distance]]; if (tsp_cba_hint_distance == 0) exitWith {};
 		_units = allPlayers select {[side _x, side _unit] call BIS_fnc_sideIsFriendly && _x distance2D _unit < _distance && count lineIntersectsSurfaces [eyePos _x, eyePos _unit, _x, _unit, true, -1] == 0};
-		{[name _unit, (_text regexReplace ["_x", name _x]) regexReplace ["_unit", name _unit]] remoteExec ["tsp_fnc_hint", _x]} forEach _units;
+		{[name _unit, _text, name _x] remoteExec ["tsp_fnc_notify_local", _x]} forEach _units;
 	};
 
 tsp_fnc_vision = {  //-- Gets vision modes from current optic/weapon with integrated optic
@@ -234,7 +235,7 @@ tsp_fnc_setting = {  //-- _variable, _type, _name, description, _category, _sett
 		if (isServer && !isNil "CBA_settings_fnc_set") then {[_variable, call compile _variable, 1, "server"] call CBA_settings_fnc_set};
 	};
 
-["tsp_cba_compat", "CHECKBOX", "Gesture Compatibility Mode", "Makes gesture system compatible with other gesture mods.", "TSP Core", false] call tsp_fnc_setting;
-["tsp_cba_angle", "SLIDER", "Gesture Angle", "Used to determine high/low ready.", "TSP Core", [-1, 1, -0.1], {}, false] call tsp_fnc_setting;
-["tsp_cba_hint", "LIST", "Hint Style", "Type of hint to use.", "TSP Core", [["None","Subtitle","Subtitle (Top)","SystemChat","Hint","ACE"], ["None","Subtitle","Subtitle (Top)","SystemChat","Hint","ACE"], 2], {}, false] call tsp_fnc_setting;
-["tsp_cba_hint_distance", "SLIDER", "Hint Distance", "How close you have to be to see hints.", "TSP Core", [0, 50, 20]] call tsp_fnc_setting;
+["tsp_cba_compat", "CHECKBOX", (localize "STR_TSP_CORE_GESTURE_COMPATIBILITY_MODE"), (localize "STR_TSP_CORE_MAKES_GESTURE_SYSTEM_COMPATIBLE_WITH_OTHER_GESTURE_MODS"), (localize "STR_TSP_CORE_TSP_CORE"), false] call tsp_fnc_setting;
+["tsp_cba_angle", "SLIDER", (localize "STR_TSP_CORE_GESTURE_ANGLE"), (localize "STR_TSP_CORE_USED_TO_DETERMINE_HIGH_LOW_READY"), (localize "STR_TSP_CORE_TSP_CORE"), [-1, 1, -0.1], {}, false] call tsp_fnc_setting;
+["tsp_cba_hint", "LIST", (localize "STR_TSP_CORE_HINT_STYLE"), (localize "STR_TSP_CORE_TYPE_OF_HINT_TO_USE"), (localize "STR_TSP_CORE_TSP_CORE"), [["None","Subtitle","Subtitle (Top)","SystemChat","Hint","ACE"], [(localize "STR_TSP_CORE_NONE"),(localize "STR_TSP_CORE_SUBTITLE"),(localize "STR_TSP_CORE_SUBTITLE_TOP"),(localize "STR_TSP_CORE_SYSTEMCHAT"),(localize "STR_TSP_CORE_HINT"),(localize "STR_TSP_CORE_ACE")], 2], {}, false] call tsp_fnc_setting;
+["tsp_cba_hint_distance", "SLIDER", (localize "STR_TSP_CORE_HINT_DISTANCE"), (localize "STR_TSP_CORE_HOW_CLOSE_YOU_HAVE_TO_BE_TO_SEE_HINTS"), (localize "STR_TSP_CORE_TSP_CORE"), [0, 50, 20]] call tsp_fnc_setting;

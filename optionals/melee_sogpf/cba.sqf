@@ -1,4 +1,4 @@
-["tsp_cba_melee_sogpf", "CHECKBOX", ["Disable SOGPF Melee", "Disable SOGPF melee."], "TSP Melee", true, true] call CBA_fnc_addSetting;
+["tsp_cba_melee_sogpf", "CHECKBOX", [(localize "STR_TSP_MELEE_SOGPF_DISABLE_SOGPF_MELEE"), (localize "STR_TSP_MELEE_SOGPF_DISABLE_SOGPF_MELEE_2")], (localize "STR_TSP_CORE_TSP_MELEE"), true, true] call CBA_fnc_addSetting;
 
 /*
 wpnclasses = [];

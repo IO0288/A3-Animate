@@ -13,8 +13,8 @@ class CfgWeapons {
 		scope = 2;
 		model = "tsp_melee_kabar\kabar.p3d";
 		picture = "\tsp_melee_kabar\gui\ui.paa";
-		displayname = "KA-BAR";
-		descriptionShort = "USMC standard issue comabt knife";
+		displayname = "$STR_TSP_MELEE_KABAR_KA_BAR";
+		descriptionShort = "$STR_TSP_MELEE_KABAR_USMC_STANDARD_ISSUE_COMABT_KNIFE";
 		class WeaponSlotsInfo {mass = 1; holsterScale = 0;};
 	};
 };

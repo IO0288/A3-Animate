@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_ak">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_AK_AK_74_BAYONET">
+                <Original>AK-74 Bayonet</Original>
+                <English>AK-74 Bayonet</English>
+                <Chinesesimp>AK-74 刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_AK_CONVERT_AK_74_BAYONET_TO_BAYONET">
+                <Original>Convert AK-74 Bayonet to Bayonet</Original>
+                <English>Convert AK-74 Bayonet to Bayonet</English>
+                <Chinesesimp>将 AK-74 刺刀安装为枪上刺刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_AK_CONVERT_AK_74_BAYONET_TO_KNIFE">
+                <Original>Convert AK-74 Bayonet to Knife</Original>
+                <English>Convert AK-74 Bayonet to Knife</English>
+                <Chinesesimp>将 AK-74 刺刀转换为手持刀具</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_AK_RUSSIAN_STANDARD_ISSUE_AK_74_BAYONET">
+                <Original>Russian standard issue AK-74 bayonet</Original>
+                <English>Russian standard issue AK-74 bayonet</English>
+                <Chinesesimp>俄军制式 AK-74 刺刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

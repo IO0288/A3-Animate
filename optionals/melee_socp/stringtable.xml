@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_socp">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SOCP_SOCP_DAGGER">
+                <Original>SOCP Dagger</Original>
+                <English>SOCP Dagger</English>
+                <Chinesesimp>SOCP 匕首</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SOCP_SPECIAL_OPERATIONS_COMBATIVES_PROGRAM_KNIFE">
+                <Original>Special Operations Combatives Program knife.</Original>
+                <English>Special Operations Combatives Program knife.</English>
+                <Chinesesimp>特种作战格斗计划用刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

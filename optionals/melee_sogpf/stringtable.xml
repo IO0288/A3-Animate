@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_sogpf">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SOGPF_DISABLE_SOGPF_MELEE">
+                <Original>Disable SOGPF Melee</Original>
+                <English>Disable SOGPF Melee</English>
+                <Chinesesimp>禁用 SOGPF 近战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SOGPF_DISABLE_SOGPF_MELEE_2">
+                <Original>Disable SOGPF melee.</Original>
+                <English>Disable SOGPF melee.</English>
+                <Chinesesimp>禁用 SOGPF 自带的近战功能。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

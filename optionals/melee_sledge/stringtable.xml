@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_sledge">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SLEDGE_BIG_HITTER">
+                <Original>Big hitter.</Original>
+                <English>Big hitter.</English>
+                <Chinesesimp>重型打击工具。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SLEDGE_SLEDGE_HAMMER_BLACK">
+                <Original>Sledge Hammer (Black)</Original>
+                <English>Sledge Hammer (Black)</English>
+                <Chinesesimp>大锤（黑色）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SLEDGE_SLEDGE_HAMMER_RED">
+                <Original>Sledge Hammer (Red)</Original>
+                <English>Sledge Hammer (Red)</English>
+                <Chinesesimp>大锤（红色）</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

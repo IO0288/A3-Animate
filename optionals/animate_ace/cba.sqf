@@ -1,16 +1,17 @@
 disableSerialization;
 
-["tsp_cba_animate_clacker", "CHECKBOX", ["Clacker", "Enable/disable animation when using ACE clacker."], ["TSP Animate", "ACE"], true] call CBA_fnc_addSetting;
-["tsp_cba_animate_captive", "CHECKBOX", ["Captive", "Enable/disable animation when using escorting ACE Captive."], ["TSP Animate", "ACE"], true] call CBA_fnc_addSetting;
-["tsp_cba_animate_grenade", "CHECKBOX", ["Grenade", "Enable/disable grenade throw animation."], ["TSP Animate", "ACE"], true] call CBA_fnc_addSetting;
-["tsp_cba_animate_lift", "CHECKBOX", ["Lift", "Enable/disable ACE object lifting animation."], ["TSP Animate", "ACE"], true] call CBA_fnc_addSetting;
-["tsp_cba_animate_carry", "SLIDER", ["Carry Duration", "How long it takes to carry someone."], ["TSP Animate", "ACE"], [0, 10, 5]] call CBA_fnc_addSetting;
-["tsp_cba_animate_drop_ace", "CHECKBOX", ["Droppable ACE actions", "Show droppable ACE actions."], ["TSP Animate", "ACE"], false] call CBA_fnc_addSetting;
+["tsp_cba_animate_clacker", "CHECKBOX", [(localize "STR_TSP_ANIMATE_ACE_CLACKER"), (localize "STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ANIMATION_WHEN_USING_ACE_CLACKER")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], true] call CBA_fnc_addSetting;
+["tsp_cba_animate_captive", "CHECKBOX", [(localize "STR_TSP_ANIMATE_ACE_CAPTIVE"), (localize "STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ANIMATION_WHEN_USING_ESCORTING_ACE_CAPTIVE")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], true] call CBA_fnc_addSetting;
+["tsp_cba_animate_grenade", "CHECKBOX", [(localize "STR_TSP_ANIMATE_ACE_GRENADE"), (localize "STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_GRENADE_THROW_ANIMATION")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], true] call CBA_fnc_addSetting;
+["tsp_cba_animate_lift", "CHECKBOX", [(localize "STR_TSP_ANIMATE_ACE_LIFT"), (localize "STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ACE_OBJECT_LIFTING_ANIMATION")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], true] call CBA_fnc_addSetting;
+["tsp_cba_animate_carry", "SLIDER", [(localize "STR_TSP_ANIMATE_ACE_CARRY_DURATION"), (localize "STR_TSP_ANIMATE_ACE_HOW_LONG_IT_TAKES_TO_CARRY_SOMEONE")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], [0, 10, 5]] call CBA_fnc_addSetting;
+["tsp_cba_animate_drop_ace", "CHECKBOX", [(localize "STR_TSP_ANIMATE_ACE_DROPPABLE_ACE_ACTIONS"), (localize "STR_TSP_ANIMATE_ACE_SHOW_DROPPABLE_ACE_ACTIONS")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ACE")], false] call CBA_fnc_addSetting;
 
 {
     _x params ["_name", "_path", ["_key", 0]]; [getText (call compile (_path + " >> 'condition'")), getText (call compile (_path + " >> 'statement'"))] params ["_condition", "_statement"];
-    ["tsp_cba_animate_" + _name, "CHECKBOX", [_name, "Enable/disable this animation."], ["TSP Animate", "Animations"], true] call CBA_fnc_addSetting;
-    [["TSP Animate", "Animations (ACE)"], "tsp_" + _name, _name, compile ("if (" + _condition + ") then {" + _statement + "}"), {}, [_key, [false, false, false]]] call CBA_fnc_addKeybind;
+    private _label = getText (call compile (_path + " >> 'displayName'"));
+    ["tsp_cba_animate_" + _name, "CHECKBOX", [_label, (localize "STR_TSP_CORE_ENABLE_DISABLE_THIS_ANIMATION")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_CORE_ANIMATIONS")], true] call CBA_fnc_addSetting;
+    [[(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_ANIMATE_ACE_ANIMATIONS_ACE")], "tsp_" + _name, _label, compile ("if (" + _condition + ") then {" + _statement + "}"), {}, [_key, [false, false, false]]] call CBA_fnc_addKeybind;
 } forEach [
     ["Advance", "configFile>>'CfgVehicles'>>'CAManBase'>>'ACE_SelfActions'>>'ACE_Animations'>>'ace_gestures_cat_gestures'>>'ace_gestures_Advance'"], 
     ["Go", "configFile>>'CfgVehicles'>>'CAManBase'>>'ACE_SelfActions'>>'ACE_Animations'>>'ace_gestures_cat_gestures'>>'ace_gestures_Go'"], 
@@ -30,7 +31,7 @@ disableSerialization;
 
 {
     _x params ["_name", "_class"];
-    _drop = [_class, "Drop " + _name, getText (configFile >> "CfgMagazines" >> _class >> "picture"), 
+    _drop = [_class, format [localize "STR_TSP_ANIMATE_DROP_1", [_name, _class] call tsp_fnc_animate_drop_name], getText (configFile >> "CfgMagazines" >> _class >> "picture"),
         {params ["_source", "_player", "_params"]; _params params ["_class"]; [_player, _class] spawn tsp_fnc_animate_drop}, 
         {params ["_source", "_player", "_params"]; _params params ["_class"]; (_class in magazines _player || tsp_cba_animate_drop_infinite) && tsp_cba_animate_drop_ace},
     {},[_class],[0,0,0],5] call ace_interact_menu_fnc_createAction; 

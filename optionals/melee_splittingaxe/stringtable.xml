@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_splittingaxe">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SPLITTINGAXE_BASIC_SPLITTING_AXE_WITH_A_WOODEN_HANDLE">
+                <Original>Basic splitting axe with a wooden handle.</Original>
+                <English>Basic splitting axe with a wooden handle.</English>
+                <Chinesesimp>普通木柄劈柴斧。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SPLITTINGAXE_SPLITTING_AXE">
+                <Original>Splitting Axe</Original>
+                <English>Splitting Axe</English>
+                <Chinesesimp>劈柴斧</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

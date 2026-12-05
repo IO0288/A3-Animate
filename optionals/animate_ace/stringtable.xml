@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate_ace">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_ACE_ACE">
+                <Original>ACE</Original>
+                <English>ACE</English>
+                <Chinesesimp>ACE</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ANIMATIONS_ACE">
+                <Original>Animations (ACE)</Original>
+                <English>Animations (ACE)</English>
+                <Chinesesimp>动画（ACE）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_CAPTIVE">
+                <Original>Captive</Original>
+                <English>Captive</English>
+                <Chinesesimp>俘虏</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_CARRY_DURATION">
+                <Original>Carry Duration</Original>
+                <English>Carry Duration</English>
+                <Chinesesimp>搬运耗时</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_CLACKER">
+                <Original>Clacker</Original>
+                <English>Clacker</English>
+                <Chinesesimp>起爆器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_DROPPABLE_ACE_ACTIONS">
+                <Original>Droppable ACE actions</Original>
+                <English>Droppable ACE actions</English>
+                <Chinesesimp>ACE 丢下物品操作</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ACE_OBJECT_LIFTING_ANIMATION">
+                <Original>Enable/disable ACE object lifting animation.</Original>
+                <English>Enable/disable ACE object lifting animation.</English>
+                <Chinesesimp>启用或禁用 ACE 搬举物品动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ANIMATION_WHEN_USING_ACE_CLACKER">
+                <Original>Enable/disable animation when using ACE clacker.</Original>
+                <English>Enable/disable animation when using ACE clacker.</English>
+                <Chinesesimp>启用或禁用使用 ACE 起爆器时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_ANIMATION_WHEN_USING_ESCORTING_ACE_CAPTIVE">
+                <Original>Enable/disable animation when using escorting ACE Captive.</Original>
+                <English>Enable/disable animation when using escorting ACE Captive.</English>
+                <Chinesesimp>启用或禁用押送 ACE 俘虏时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ENABLE_DISABLE_GRENADE_THROW_ANIMATION">
+                <Original>Enable/disable grenade throw animation.</Original>
+                <English>Enable/disable grenade throw animation.</English>
+                <Chinesesimp>启用或禁用投掷手榴弹动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_ESCORT_CAPTIVE">
+                <Original>Escort Captive</Original>
+                <English>Escort Captive</English>
+                <Chinesesimp>押送俘虏</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_GRENADE">
+                <Original>Grenade</Original>
+                <English>Grenade</English>
+                <Chinesesimp>手榴弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_HOW_LONG_IT_TAKES_TO_CARRY_SOMEONE">
+                <Original>How long it takes to carry someone.</Original>
+                <English>How long it takes to carry someone.</English>
+                <Chinesesimp>开始搬运人员所需的时间。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_LIFT">
+                <Original>Lift</Original>
+                <English>Lift</English>
+                <Chinesesimp>搬举物品</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_PREPARE">
+                <Original>Prepare</Original>
+                <English>Prepare</English>
+                <Chinesesimp>准备</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_SHOW_DROPPABLE_ACE_ACTIONS">
+                <Original>Show droppable ACE actions.</Original>
+                <English>Show droppable ACE actions.</English>
+                <Chinesesimp>显示 ACE 丢下物品操作。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_SQUEEZE_LEG">
+                <Original>Squeeze Leg</Original>
+                <English>Squeeze Leg</English>
+                <Chinesesimp>捏腿</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ACE_TAP_SHOULDER">
+                <Original>Tap Shoulder</Original>
+                <English>Tap Shoulder</English>
+                <Chinesesimp>拍肩</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

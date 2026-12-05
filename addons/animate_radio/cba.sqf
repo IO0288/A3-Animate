@@ -36,27 +36,28 @@ tsp_animate_radio_library = [  //-- Library containing all info required to crea
 	["Others", "tsp_h189", [0.03,0.05,0], [0,260,180], 3, "Radio"]
 ];  //tsp_object attachto [player, [0.03,0.05,0], "leftHand", true]; [tsp_object, [0,260,180]] remoteExec ["tsp_fnc_rotate", 0];
 
-["tsp_cba_radio", "CHECKBOX", ["Radio Animations", "Enables radio animation."], "TSP Animate - Radio", true] call CBA_fnc_addSetting;  //-- Main
-["tsp_cba_radio_aiming", "CHECKBOX", ["Aiming", "If enabled, players will be able to aim while using a radio."], "TSP Animate - Radio", true] call CBA_fnc_addSetting;  //-- Aiming Down Sights
-["tsp_cba_radio_vehicle", "CHECKBOX", ["Allow in Vehicles", "Enables radio animation in vehicles."], "TSP Animate - Radio", true] call CBA_fnc_addSetting;
-["tsp_cba_radio_helmets", "EDITBOX", ["Helmet List", "Array of helmets/goggles that use helmet animation."], "TSP Animate - Radio", '["NCR_Helmet15th","NCR_Helmet15thBlack","NCR_Helmet15thWhite","NCR_CVCHelmet15th","NCR_CVCHelmet15thBlack","NCR_CVCHelmet15thGogglesBlack","NCR_CVCHelmet15thGoggles","NCR_CVCHelmet15thWhite","NCR_CVCHelmet15thGogglesWhite","NCR_CVCHelmet15th_Allfather","NCR_CVCHelmet15th_Foxo","NCR_CVCHelmet15th_Lance","NCR_CVCHelmet15th_Roe","NCR_CVCHelmet15th_Sunny","NCR_CVCHelmet15th_Tato","NCR_CVCHelmet15th_Tex","NCR_ReconHelmet","NCR_ReconHelmetBrown","NCR_ReconHelmetGray","RA_Slater_helmet","RA_Marine_helmet","RA_Ranger_helmet","power_armor_helmet_t45d_dow"]', false, {tsp_cba_radio_helmets = call compile tsp_cba_radio_helmets}] call CBA_fnc_addSetting;  //-- Helmets
-["tsp_cba_radio_headsets", "EDITBOX", ["Headset List", "Array of helmets/goggles that use ear animation."], "TSP Animate - Radio", '["G_WirelessEarpiece_F"]', false, {tsp_cba_radio_headsets = call compile tsp_cba_radio_headsets}] call CBA_fnc_addSetting;  //-- Headsets
-["tsp_cba_radio_vests", "EDITBOX", ["Vest List", "Array of vests that should be considered for vest animation."], "TSP Animate - Radio", '[]', false, {tsp_cba_radio_vests = call compile tsp_cba_radio_vests}] call CBA_fnc_addSetting;  //-- Vests
-["tsp_cba_radio_vest_armor", "CHECKBOX", ["Vest Armor", "If enabled, all vests that have armor values will be added to the vest list."], "TSP Animate - Radio", true] call CBA_fnc_addSetting;  //-- Vest Armor
+["tsp_cba_radio", "CHECKBOX", [(localize "STR_TSP_ANIMATE_RADIO_RADIO_ANIMATIONS"), (localize "STR_TSP_ANIMATE_RADIO_ENABLES_RADIO_ANIMATION")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), true] call CBA_fnc_addSetting;  //-- Main
+["tsp_cba_radio_aiming", "CHECKBOX", [(localize "STR_TSP_ANIMATE_RADIO_AIMING"), (localize "STR_TSP_ANIMATE_RADIO_IF_ENABLED_PLAYERS_WILL_BE_ABLE_TO_AIM_WHILE_USING_A_RADIO")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), true] call CBA_fnc_addSetting;  //-- Aiming Down Sights
+["tsp_cba_radio_vehicle", "CHECKBOX", [(localize "STR_TSP_ANIMATE_RADIO_ALLOW_IN_VEHICLES"), (localize "STR_TSP_ANIMATE_RADIO_ENABLES_RADIO_ANIMATION_IN_VEHICLES")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), true] call CBA_fnc_addSetting;
+["tsp_cba_radio_helmets", "EDITBOX", [(localize "STR_TSP_ANIMATE_RADIO_HELMET_LIST"), (localize "STR_TSP_ANIMATE_RADIO_ARRAY_OF_HELMETS_GOGGLES_THAT_USE_HELMET_ANIMATION")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), '["NCR_Helmet15th","NCR_Helmet15thBlack","NCR_Helmet15thWhite","NCR_CVCHelmet15th","NCR_CVCHelmet15thBlack","NCR_CVCHelmet15thGogglesBlack","NCR_CVCHelmet15thGoggles","NCR_CVCHelmet15thWhite","NCR_CVCHelmet15thGogglesWhite","NCR_CVCHelmet15th_Allfather","NCR_CVCHelmet15th_Foxo","NCR_CVCHelmet15th_Lance","NCR_CVCHelmet15th_Roe","NCR_CVCHelmet15th_Sunny","NCR_CVCHelmet15th_Tato","NCR_CVCHelmet15th_Tex","NCR_ReconHelmet","NCR_ReconHelmetBrown","NCR_ReconHelmetGray","RA_Slater_helmet","RA_Marine_helmet","RA_Ranger_helmet","power_armor_helmet_t45d_dow"]', false, {tsp_cba_radio_helmets = call compile tsp_cba_radio_helmets}] call CBA_fnc_addSetting;  //-- Helmets
+["tsp_cba_radio_headsets", "EDITBOX", [(localize "STR_TSP_ANIMATE_RADIO_HEADSET_LIST"), (localize "STR_TSP_ANIMATE_RADIO_ARRAY_OF_HELMETS_GOGGLES_THAT_USE_EAR_ANIMATION")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), '["G_WirelessEarpiece_F"]', false, {tsp_cba_radio_headsets = call compile tsp_cba_radio_headsets}] call CBA_fnc_addSetting;  //-- Headsets
+["tsp_cba_radio_vests", "EDITBOX", [(localize "STR_TSP_ANIMATE_RADIO_VEST_LIST"), (localize "STR_TSP_ANIMATE_RADIO_ARRAY_OF_VESTS_THAT_SHOULD_BE_CONSIDERED_FOR_VEST_ANIMATION")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), '[]', false, {tsp_cba_radio_vests = call compile tsp_cba_radio_vests}] call CBA_fnc_addSetting;  //-- Vests
+["tsp_cba_radio_vest_armor", "CHECKBOX", [(localize "STR_TSP_ANIMATE_RADIO_VEST_ARMOR"), (localize "STR_TSP_ANIMATE_RADIO_IF_ENABLED_ALL_VESTS_THAT_HAVE_ARMOR_VALUES_WILL_BE_ADDED_TO_THE_VEST_LIST")], (localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), true] call CBA_fnc_addSetting;  //-- Vest Armor
 {  //-- Radio Preferences
 	_x params ["_radioClass", "_radioObject", "_radioAttach", "_radioRotation", "_defaultPreference", "_category"];
+    private _categoryLabel = if (_category == "Radio") then {(localize "STR_TSP_ANIMATE_RADIO_RADIO")} else {_category};
 	[
 		"tsp_cba_radio_preference_" + _radioClass, "LIST",
-		["Animation Preference (" + _radioClass + ")", "Preferred Animation for this radio. Doesn't mean that it will always be used as the vest/ear animations are only used when the player has a vest/headset from the vest/headset list."],
-		["TSP Animate - Radio", _category], [["Vest", "Ear", "Model", "Handset", "Wrist", "Helmet"], ["Vest", "Ear", "Radio", "Handset", "Wrist", "Helmet"], _defaultPreference], false
+		[format [(localize "STR_TSP_ANIMATE_RADIO_ANIMATION_PREFERENCE_1"), _radioClass], (localize "STR_TSP_ANIMATE_RADIO_PREFERRED_ANIMATION_FOR_THIS_RADIO_DOESN_T_MEAN_THAT_IT_WILL_ALWAYS_BE_USED_AS_THE_VEST_EA")],
+		[(localize "STR_TSP_CORE_TSP_ANIMATE_RADIO"), _categoryLabel], [["Vest", "Ear", "Model", "Handset", "Wrist", "Helmet"], [(localize "STR_TSP_ANIMATE_RADIO_VEST"), (localize "STR_TSP_ANIMATE_RADIO_EAR"), (localize "STR_TSP_ANIMATE_RADIO_RADIO"), (localize "STR_TSP_ANIMATE_RADIO_HANDSET"), (localize "STR_TSP_ANIMATE_RADIO_WRIST"), (localize "STR_TSP_ANIMATE_RADIO_HELMET")], _defaultPreference], false
 	] call CBA_fnc_addSetting;
 } forEach tsp_animate_radio_library;
 
 if (isClass (configFile >> "CfgPatches" >> "acre_main")) then {
-	["TSP Animate", "tsp_animate_radio", "Listen to Radio", {if (tsp_cba_radio) then {[playa,true,[call acre_api_fnc_getCurrentRadio] call acre_api_fnc_getBaseRadio,"Model"] spawn tsp_fnc_radio}}, {tsp_animate_radio_stop = true}, [0, [false, false, false]]] call CBA_fnc_addKeybind;
+	[(localize "STR_TSP_CORE_TSP_ANIMATE"), "tsp_animate_radio", (localize "STR_TSP_ANIMATE_RADIO_LISTEN_TO_RADIO"), {if (tsp_cba_radio) then {[playa,true,[call acre_api_fnc_getCurrentRadio] call acre_api_fnc_getBaseRadio,"Model"] spawn tsp_fnc_radio}}, {tsp_animate_radio_stop = true}, [0, [false, false, false]]] call CBA_fnc_addKeybind;
 };
 if (isClass (configFile >> "CfgPatches" >> "tfar_core")) then {
-	["TSP Animate", "tsp_animate_radio", "Listen to Radio", {
+	[(localize "STR_TSP_CORE_TSP_ANIMATE"), "tsp_animate_radio", (localize "STR_TSP_ANIMATE_RADIO_LISTEN_TO_RADIO"), {
 		_lrRadio = call TFAR_fnc_activelRRadio;
 		if (tsp_cba_radio && call TFAR_fnc_haveSWRadio) then {[playa,true,call TFAR_fnc_activeSwRadio,"Model"] spawn tsp_fnc_radio};
 		if (tsp_cba_radio && !isNil "_lrRadio") then {[playa,true,call TFAR_fnc_activelRRadio,"Model"] spawn tsp_fnc_radio};

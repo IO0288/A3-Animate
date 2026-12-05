@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_mpl50">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_MPL50_MPL50_SPADE_BLACK">
+                <Original>MPL50 Spade (Black)</Original>
+                <English>MPL50 Spade (Black)</English>
+                <Chinesesimp>MPL50 工兵铲（黑色）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MPL50_MPL50_SPADE_DAVE">
+                <Original>MPL50 Spade (Dave)</Original>
+                <English>MPL50 Spade (Dave)</English>
+                <Chinesesimp>MPL50 工兵铲（Dave）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MPL50_MPL50_SPADE_GREEN">
+                <Original>MPL50 Spade (Green)</Original>
+                <English>MPL50 Spade (Green)</English>
+                <Chinesesimp>MPL50 工兵铲（绿色）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MPL50_RUSSIAN_STANDARD_ISSUE_ENTRENCHING_TOOL">
+                <Original>Russian standard issue entrenching tool</Original>
+                <English>Russian standard issue entrenching tool</English>
+                <Chinesesimp>俄军制式工兵铲。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_crowbar">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_CROWBAR_CROWBAR">
+                <Original>Crowbar</Original>
+                <English>Crowbar</English>
+                <Chinesesimp>撬棍</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_CROWBAR_GORDON_S_CROWBAR">
+                <Original>Gordon's crowbar.</Original>
+                <English>Gordon's crowbar.</English>
+                <Chinesesimp>Gordon 的撬棍。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

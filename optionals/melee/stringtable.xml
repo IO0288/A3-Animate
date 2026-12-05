@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_ALTERNATE">
+                <Original>Alternate</Original>
+                <English>Alternate</English>
+                <Chinesesimp>次要攻击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_BLACKLIST">
+                <Original>Blacklist</Original>
+                <English>Blacklist</English>
+                <Chinesesimp>黑名单</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_BLACKLIST_OF_CFGMELEE_TYPES_EXAMPLE_RIFLE_PISTOL_BAYONET">
+                <Original>Blacklist of CfgMelee types, example: ['rifle','pistol','bayonet'].</Original>
+                <English>Blacklist of CfgMelee types, example: ['rifle','pistol','bayonet'].</English>
+                <Chinesesimp>CfgMelee 类型黑名单，例如：['rifle','pistol','bayonet']。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_BLOCK">
+                <Original>Block</Original>
+                <English>Block</English>
+                <Chinesesimp>格挡</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_CHANGE_OF_DISARM_IS_MULTIPLIED_BY_THIS_VALUE">
+                <Original>Change of disarm is multiplied by this value.</Original>
+                <English>Change of disarm is multiplied by this value.</English>
+                <Chinesesimp>缴械概率乘以此值。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_DAMAGE_APPLIED_IS_MULTIPLIED_BY_THIS_VALUE">
+                <Original>Damage applied is multiplied by this value.</Original>
+                <English>Damage applied is multiplied by this value.</English>
+                <Chinesesimp>造成的伤害乘以此值。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_DAMAGE_MODIFIER">
+                <Original>Damage Modifier</Original>
+                <English>Damage Modifier</English>
+                <Chinesesimp>伤害倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_DISARM_MODIFIER">
+                <Original>Disarm Modifier</Original>
+                <English>Disarm Modifier</English>
+                <Chinesesimp>缴械倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_DODGE_LEFT">
+                <Original>Dodge (Left)</Original>
+                <English>Dodge (Left)</English>
+                <Chinesesimp>向左闪避</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_DODGE_RIGHT">
+                <Original>Dodge (Right)</Original>
+                <English>Dodge (Right)</English>
+                <Chinesesimp>向右闪避</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_ENABLE_MELEE">
+                <Original>Enable Melee</Original>
+                <English>Enable Melee</English>
+                <Chinesesimp>启用近战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_ENABLE_MELEE_ACTIONS_AND_AI_REMOVE_THE_OPTIONAL_PBOS_TO_UNLOAD_WEAPON_AND_ANIMATION_CONFIG">
+                <Original>Enable melee actions and AI. Remove the optional PBOs to unload weapon and animation configurations.</Original>
+                <English>Enable melee actions and AI. Remove the optional PBOs to unload weapon and animation configurations.</English>
+                <Chinesesimp>启用近战动作与 AI。若要卸载武器和动画配置，请停用对应的可选 PBO。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_KICK">
+                <Original>Kick</Original>
+                <English>Kick</English>
+                <Chinesesimp>踢击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_KICK_QUICK">
+                <Original>Kick (Quick)</Original>
+                <English>Kick (Quick)</English>
+                <Chinesesimp>快速踢击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MAIN">
+                <Original>Main</Original>
+                <English>Main</English>
+                <Chinesesimp>主要攻击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MELEE_AI">
+                <Original>Melee AI</Original>
+                <English>Melee AI</English>
+                <Chinesesimp>近战 AI</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MELEE_DOUBLE_TAP_TOGGLE">
+                <Original>Melee (Double Tap, Toggle)</Original>
+                <English>Melee (Double Tap, Toggle)</English>
+                <Chinesesimp>近战（双击切换）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MELEE_HOLD">
+                <Original>Melee (Hold)</Original>
+                <English>Melee (Hold)</English>
+                <Chinesesimp>近战（按住）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_MELEE_TOGGLE">
+                <Original>Melee (Toggle)</Original>
+                <English>Melee (Toggle)</English>
+                <Chinesesimp>近战（切换）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_PUSH">
+                <Original>Push</Original>
+                <English>Push</English>
+                <Chinesesimp>推搡</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_PUSH_QUICK">
+                <Original>Push (Quick)</Original>
+                <English>Push (Quick)</English>
+                <Chinesesimp>快速推搡</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SPECIAL">
+                <Original>Special</Original>
+                <English>Special</English>
+                <Chinesesimp>特殊攻击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SPEEDS_HIGHER_THAN_THIS_WILL_NOT_ALLOW_MELEE">
+                <Original>Speeds higher than this will not allow melee.</Original>
+                <English>Speeds higher than this will not allow melee.</English>
+                <Chinesesimp>移动速度超过此值时无法近战。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SPRINT_SPEED">
+                <Original>Sprint Speed</Original>
+                <English>Sprint Speed</English>
+                <Chinesesimp>冲刺速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_STAMINA_MODIFIER">
+                <Original>Stamina Modifier</Original>
+                <English>Stamina Modifier</English>
+                <Chinesesimp>体力消耗倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_STAMINA_USED_IS_MULTIPLIED_BY_THIS_VALUE">
+                <Original>Stamina used is multiplied by this value.</Original>
+                <English>Stamina used is multiplied by this value.</English>
+                <Chinesesimp>体力消耗乘以此值。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_VOLUME_MULTIPLIER">
+                <Original>Volume Multiplier</Original>
+                <English>Volume Multiplier</English>
+                <Chinesesimp>音量倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_VOLUME_OF_TAKEDOWNS_ETC">
+                <Original>Volume of takedowns, etc.</Original>
+                <English>Volume of takedowns, etc.</English>
+                <Chinesesimp>处决等动作的音量。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

@@ -13,8 +13,8 @@ class CfgWeapons {
 		scope = 2;
 		model = "tsp_melee_gavel\gavel.p3d";
 		picture = "\tsp_melee_gavel\gui\ui.paa";
-		displayname = "Judge Gavel";
-		descriptionShort = "TSP court standard issue judge gavel";
+		displayname = "$STR_TSP_MELEE_GAVEL_JUDGE_GAVEL";
+		descriptionShort = "$STR_TSP_MELEE_GAVEL_TSP_COURT_STANDARD_ISSUE_JUDGE_GAVEL";
 		meleeType = "gavel";
 		class WeaponSlotsInfo {mass = 1; holsterScale = 0;};
 	};

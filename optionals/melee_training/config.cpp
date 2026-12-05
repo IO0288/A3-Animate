@@ -60,8 +60,8 @@ class CfgWeapons {
 		meleeType = "knifeTraining";
 		model = "tsp_melee_training\training.p3d";
 		picture = "\tsp_melee_training\gui\ui.paa";
-		displayname = "Rubber Training Knife";
-		descriptionShort = "Rubber verson of the USMC KA-BAR";
+		displayname = "$STR_TSP_MELEE_TRAINING_RUBBER_TRAINING_KNIFE";
+		descriptionShort = "$STR_TSP_MELEE_TRAINING_RUBBER_VERSON_OF_THE_USMC_KA_BAR";
 		class WeaponSlotsInfo {mass = 1; holsterScale = 0;};
 	};
 };

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate_attention">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_ATTENTION_ATTENTION">
+                <Original>Attention</Original>
+                <English>Attention</English>
+                <Chinesesimp>立正</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

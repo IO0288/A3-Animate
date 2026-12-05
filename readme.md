@@ -30,6 +30,14 @@ hemtt release
 
 游戏内打开“配置 → 附加组件选项”和“配置 → 控制 → 配置附加组件”，选择 TSP Animate / TSP Core，调整功能与键位。基础动作通过 CBA 键位操作；ACE 交互菜单仅在启用 ACE 兼容包后提供。
 
+## 语言支持
+
+基础版以及 Animate 的 ACE、Radio、Dutch、Viper、Attention 兼容包、Core Light、Melee 和近战兼容包支持英文与简体中文。界面随客户端的 Arma 3 游戏语言显示；更改游戏语言后重启游戏。其他语言使用英文原文，不额外提供模组语言开关。品牌、武器型号、人名和用户自定义文本保留原样。
+
+本地化覆盖设置、键位、交互菜单、提示、物品名称及描述和近战编辑器模块。字符串表位于各 addon 的 `stringtable.xml`，公共条目位于 Core。设置与键位 ID、选项实际值及默认值保持不变；多人通知传递字符串键，在接收客户端翻译，允许同场玩家分别使用中文和英文。
+
+已核对 27 份字符串表的 419 个中英文条目、全部引用与格式占位符，以及 140 处原有 SQF 注册的 ID、默认键位和选项实际值。`hemtt check -e` 已通过；为避免与并行集成任务覆盖同一输出目录，另在包含本次改动的独立副本中通过 `hemtt check -e`、`hemtt build` 和 `hemtt release`，构建 42 个 PBO，并确认全部字符串表和本地化脚本已打包。中英文客户端的实际排版、不同语言客户端之间的通知，以及动作和多人同步回归尚未进行游戏内验收。并行集成中的 Breach／Flashbang 新模块不包含在上述本地化范围内。
+
 ## 可选包
 
 发布产物的 `optionals/` 下，每个 `@tsp_animate_*` 是独立可选模组，需要与基础版一起启用，不会自动加载。全部可选源码都会构建，但不要将它们不加区分地全部加载。
@@ -51,7 +59,7 @@ hemtt release
 
 两套新功能均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留 Melee 各 PBO 的独立文件夹，`release` 会在签名后将独立近战集整理到一个 `optionals/@tsp_melee` 目录，用户无需逐个启用武器包。
 
-游戏内可通过 CBA 的 **TSP Light → Enable Light** 和 **TSP Melee → Enable Melee** 分别关闭功能。灯光总开关会停止新效果并清理扩展光源；枪口、曳光和夜间补光也可分别设为 0，照明弹亮度设为 0 可关闭其增强。光束复用游戏内置 LightShafts，关闭扩展时恢复上游基准参数与进入前启用状态，不适合与其他修改同一后处理效果的模组叠加。近战开关停止新近战动作和 AI 近战循环；武器与动画配置仍然已加载，彻底卸载需停用可选包。默认设置分别位于项目根目录 `core_light_settings.hpp`、`melee_settings.hpp`。
+游戏内可通过 CBA 的 **TSP 灯光 → 启用灯光** 和 **TSP 近战 → 启用近战** 分别关闭功能（英文界面为 **TSP Light → Enable Light** 和 **TSP Melee → Enable Melee**）。灯光总开关会停止新效果并清理扩展光源；枪口、曳光和夜间补光也可分别设为 0，照明弹亮度设为 0 可关闭其增强。光束复用游戏内置 LightShafts，关闭扩展时恢复上游基准参数与进入前启用状态，不适合与其他修改同一后处理效果的模组叠加。近战开关停止新近战动作和 AI 近战循环；武器与动画配置仍然已加载，彻底卸载需停用可选包。默认设置分别位于项目根目录 `core_light_settings.hpp`、`melee_settings.hpp`。
 
 RHS 挂载、3CB、SOG 和 Spearhead 的兼容补丁单独保留为可选模组，需要对应外部模组，未加入 `melee` 启动配置。RHS 补丁为 `@tsp_melee_rhs_ak`（AFRF）、`@tsp_melee_rhs_m9` / `@tsp_melee_rhs_okc`（USAF）。两份上游缺模型补丁的说明见 `third_party/melee_unbuilt/README.md`；它们不影响独立近战集。
 

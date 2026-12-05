@@ -1,0 +1,1 @@
+['tsp_cba_melee_spe44', 'CHECKBOX', [(localize 'STR_TSP_MELEE_SPE44_DISABLE_SPE44_MELEE'), (localize 'STR_TSP_MELEE_SPE44_DISABLE_SPE44_MELEE_2')], (localize 'STR_TSP_CORE_TSP_MELEE'), true, true, {SPE_ACE_AllowBayonet = !tsp_cba_melee_spe44}] call CBA_fnc_addSetting;

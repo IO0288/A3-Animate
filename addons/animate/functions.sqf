@@ -155,8 +155,8 @@ tsp_fnc_animate_sling_get = {
 tsp_fnc_animate_sling_actions = {
     params ["_unit", "_class"]; _name = getText (configFile >> "CfgWeapons" >> _class >> "displayName");
     _common = "[currentWeapon playa, primaryWeapon playa, handgunWeapon playa, '"+_class+"', playa getVariable ['"+_class+"weapon',[]]] params ['_current', '_primary', '_handgun', '_class', '_slung'];  tsp_cba_animate_sling_scroll && stance playa in ['STAND', 'CROUCH'] && ";
-    _unit addAction ["Sling Rifle ("+_name+")", "[playa, true, false, false, false, false, '"+_class+"'] spawn tsp_fnc_animate_sling", nil, 0, false, true, "", (_common + "_current == _primary && _primary != '' && count _slung < 1 && (!tsp_cba_animate_sling_required || _class in (items playa + primaryWeaponItems playa))"), 0.1];
-    _unit addAction ["Unsling Rifle ("+_name+")", "[playa, false, currentWeapon playa == handgunWeapon playa && currentWeapon playa != '', false, false, true, 'auto', '"+_class+"'] spawn tsp_fnc_animate_sling", nil, 0, false, true, "", (_common + "_primary == '' && count _slung > 1"), 0.1];
+    _unit addAction [format [(localize "STR_TSP_ANIMATE_SLING_RIFLE_1"), _name], "[playa, true, false, false, false, false, '"+_class+"'] spawn tsp_fnc_animate_sling", nil, 0, false, true, "", (_common + "_current == _primary && _primary != '' && count _slung < 1 && (!tsp_cba_animate_sling_required || _class in (items playa + primaryWeaponItems playa))"), 0.1];
+    _unit addAction [format [(localize "STR_TSP_ANIMATE_UNSLING_RIFLE_1"), _name], "[playa, false, currentWeapon playa == handgunWeapon playa && currentWeapon playa != '', false, false, true, 'auto', '"+_class+"'] spawn tsp_fnc_animate_sling", nil, 0, false, true, "", (_common + "_primary == '' && count _slung > 1"), 0.1];
 };
 
 tsp_fnc_animate_drop = {
@@ -178,8 +178,10 @@ tsp_fnc_animate_tap = {
     if (_target isEqualTo objNull || "leg" in gestureState _unit || "shoulder" in gestureState _unit) exitWith {};
     if (_side == -1) then {_side = parseNumber (([ACE_player, _target] call BIS_fnc_relativeDirTo) < 180)};
     [_unit, "", "tsp_animate_"+_mode+"_wnon_laut", "", "tsp" in gestureState _unit, true, true] spawn tsp_fnc_gesture_play;
-	_force = ["(Soft)", "", "(Hard)"]#(missionNamespace getVariable ["tsp_animate_tap_force", 1]);
-    [[name _unit, "Squeezed your " + (["right", "left"] select _side) + " " + _mode + " " + _force], tsp_fnc_hint] remoteExec ["call", _target];
+	_force = [["STR_TSP_ANIMATE_SOFT_2", []], "", ["STR_TSP_ANIMATE_HARD_2", []]]#(missionNamespace getVariable ["tsp_animate_tap_force", 1]);
+    private _sideText = ["STR_TSP_ANIMATE_RIGHT", "STR_TSP_ANIMATE_LEFT"] select _side;
+    private _bodyText = ["STR_TSP_ANIMATE_SHOULDER_2", "STR_TSP_ANIMATE_LEG_2"] select (_mode == "leg");
+    [name _unit, ["STR_TSP_ANIMATE_SQUEEZED_YOUR_1_2_3", [[_sideText, []], [_bodyText, []], _force]]] remoteExec ["tsp_fnc_hint", _target];
     [_unit, 5, "", 0] call tsp_fnc_animate_effect; sleep 0.3; 
     [_target, 5, "A3\Sounds_F\characters\footsteps\int_carpet\carpet_int_sprint_HPF_"+str(round random 8 max 1)+".wss", 1] call tsp_fnc_animate_effect;
 };

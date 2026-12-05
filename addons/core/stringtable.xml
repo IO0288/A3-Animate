@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="core">
+        <Container name="UI">
+            <Key ID="STR_TSP_CORE_ACE">
+                <Original>ACE</Original>
+                <English>ACE</English>
+                <Chinesesimp>ACE</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_ANIMATIONS">
+                <Original>Animations</Original>
+                <English>Animations</English>
+                <Chinesesimp>动画</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_ENABLE_DISABLE_THIS_ANIMATION">
+                <Original>Enable/disable this animation.</Original>
+                <English>Enable/disable this animation.</English>
+                <Chinesesimp>启用或禁用此动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_GESTURE_ANGLE">
+                <Original>Gesture Angle</Original>
+                <English>Gesture Angle</English>
+                <Chinesesimp>手势角度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_GESTURE_COMPATIBILITY_MODE">
+                <Original>Gesture Compatibility Mode</Original>
+                <English>Gesture Compatibility Mode</English>
+                <Chinesesimp>手势兼容模式</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_HINT">
+                <Original>Hint</Original>
+                <English>Hint</English>
+                <Chinesesimp>提示框</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_HINT_DISTANCE">
+                <Original>Hint Distance</Original>
+                <English>Hint Distance</English>
+                <Chinesesimp>提示距离</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_HINT_STYLE">
+                <Original>Hint Style</Original>
+                <English>Hint Style</English>
+                <Chinesesimp>提示样式</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_HOW_CLOSE_YOU_HAVE_TO_BE_TO_SEE_HINTS">
+                <Original>How close you have to be to see hints.</Original>
+                <English>How close you have to be to see hints.</English>
+                <Chinesesimp>显示提示的最大距离。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_MAKES_GESTURE_SYSTEM_COMPATIBLE_WITH_OTHER_GESTURE_MODS">
+                <Original>Makes gesture system compatible with other gesture mods.</Original>
+                <English>Makes gesture system compatible with other gesture mods.</English>
+                <Chinesesimp>使手势系统兼容其他手势模组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_MELEE">
+                <Original>Melee</Original>
+                <English>Melee</English>
+                <Chinesesimp>近战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_NONE">
+                <Original>None</Original>
+                <English>None</English>
+                <Chinesesimp>无</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_SUBTITLE">
+                <Original>Subtitle</Original>
+                <English>Subtitle</English>
+                <Chinesesimp>字幕</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_SUBTITLE_TOP">
+                <Original>Subtitle (Top)</Original>
+                <English>Subtitle (Top)</English>
+                <Chinesesimp>字幕（顶部）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_SYSTEMCHAT">
+                <Original>SystemChat</Original>
+                <English>SystemChat</English>
+                <Chinesesimp>系统聊天</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TSP_ANIMATE">
+                <Original>TSP Animate</Original>
+                <English>TSP Animate</English>
+                <Chinesesimp>TSP Animate</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TSP_ANIMATE_RADIO">
+                <Original>TSP Animate - Radio</Original>
+                <English>TSP Animate - Radio</English>
+                <Chinesesimp>TSP Animate - 无线电</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TSP_CORE">
+                <Original>TSP Core</Original>
+                <English>TSP Core</English>
+                <Chinesesimp>TSP Core</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TSP_LIGHT">
+                <Original>TSP Light</Original>
+                <English>TSP Light</English>
+                <Chinesesimp>TSP 灯光</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TSP_MELEE">
+                <Original>TSP Melee</Original>
+                <English>TSP Melee</English>
+                <Chinesesimp>TSP 近战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_TYPE_OF_HINT_TO_USE">
+                <Original>Type of hint to use.</Original>
+                <English>Type of hint to use.</English>
+                <Chinesesimp>使用的提示样式。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_CORE_USED_TO_DETERMINE_HIGH_LOW_READY">
+                <Original>Used to determine high/low ready.</Original>
+                <English>Used to determine high/low ready.</English>
+                <Chinesesimp>用于判断高位或低位戒备姿势。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

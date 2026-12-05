@@ -21,7 +21,7 @@ class CfgVehicles {
 	class CAManBase: Man {
         class ACE_Actions {
 			class ACE_TapShoulderRight {
-                displayName = "Tap Shoulder"; selection = "rightshoulder"; distance = 2; condition = "[_player, _target] call ace_interaction_fnc_canTapShoulder"; 
+                displayName = "$STR_TSP_ANIMATE_ACE_TAP_SHOULDER"; selection = "rightshoulder"; distance = 2; condition = "[_player, _target] call ace_interaction_fnc_canTapShoulder";
                 statement = "if (tsp_cba_animate_tap) exitWith {[_player,_target,0,'shoulder'] spawn tsp_fnc_animate_tap}; [_player, _target, 1] call ace_interaction_fnc_tapShoulder";
             };
             class ACE_TapShoulderLeft: ACE_TapShoulderRight {
@@ -29,17 +29,17 @@ class CfgVehicles {
                 statement = "if (tsp_cba_animate_tap) exitWith {[_player,_target,1,'shoulder'] spawn tsp_fnc_animate_tap}; [_player, _target, 1] call ace_interaction_fnc_tapShoulder";
             };
 			class ACE_SqueezeLegRight: ACE_TapShoulderRight {
-                displayName = "Squeeze Leg"; selection = "rightupleg"; 
+                displayName = "$STR_TSP_ANIMATE_ACE_SQUEEZE_LEG"; selection = "rightupleg";
                 condition = "[_player, _target] call ace_interaction_fnc_canTapShoulder && tsp_cba_animate_tap"; 
                 statement = "[_player,_target,0,'leg'] spawn tsp_fnc_animate_tap";
             };
             class ACE_SqueezeLegLeft: ACE_SqueezeLegRight {
-                displayName = "Squeeze Leg"; selection = "leftupleg"; 
+                displayName = "$STR_TSP_ANIMATE_ACE_SQUEEZE_LEG"; selection = "leftupleg";
                 statement = "[_player,_target,1,'leg'] spawn tsp_fnc_animate_tap";
             };
             class ACE_MainActions {
                 class ACE_EscortCaptive {
-                    displayName = "Escort Captive"; icon = "\z\ace\addons\captives\UI\captive_ca.paa"; distance = 4;
+                    displayName = "$STR_TSP_ANIMATE_ACE_ESCORT_CAPTIVE"; icon = "\z\ace\addons\captives\UI\captive_ca.paa"; distance = 4;
                     condition = "[_player,_target] call ace_captives_fnc_canEscortCaptive"; exceptions[] = {"isNotSwimming"};
                     statement = "[_player,_target,true] call ace_captives_fnc_doEscortCaptive; if (tsp_cba_animate_captive) then {[_player,_target] spawn tsp_fnc_animate_captive}";
                     showDisabled = 0;

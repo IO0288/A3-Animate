@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_spe44">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SPE44_DISABLE_SPE44_MELEE">
+                <Original>Disable SPE44 Melee</Original>
+                <English>Disable SPE44 Melee</English>
+                <Chinesesimp>禁用 SPE44 近战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SPE44_DISABLE_SPE44_MELEE_2">
+                <Original>Disable SPE44 melee.</Original>
+                <English>Disable SPE44 melee.</English>
+                <Chinesesimp>禁用 SPE44 自带的近战功能。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

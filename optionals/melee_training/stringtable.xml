@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_training">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_TRAINING_RUBBER_TRAINING_KNIFE">
+                <Original>Rubber Training Knife</Original>
+                <English>Rubber Training Knife</English>
+                <Chinesesimp>橡胶训练刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_TRAINING_RUBBER_VERSON_OF_THE_USMC_KA_BAR">
+                <Original>Rubber verson of the USMC KA-BAR</Original>
+                <English>Rubber verson of the USMC KA-BAR</English>
+                <Chinesesimp>美国海军陆战队 KA-BAR 的橡胶训练版本。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

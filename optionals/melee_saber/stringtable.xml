@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_saber">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_SABER_CAVALRY_SABER">
+                <Original>Cavalry Saber</Original>
+                <English>Cavalry Saber</English>
+                <Chinesesimp>骑兵军刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_SABER_WW1_CAVALRY_SABER_SABER">
+                <Original>WW1 Cavalry Saber Saber</Original>
+                <English>WW1 Cavalry Saber Saber</English>
+                <Chinesesimp>第一次世界大战时期的骑兵军刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

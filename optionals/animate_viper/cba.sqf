@@ -1,7 +1,8 @@
 {
     _x params ["_name", "_path", ["_key", 0]]; [getText (call compile (_path + " >> 'condition'")), getText (call compile (_path + " >> 'statement'"))] params ["_condition", "_statement"];
-    ["tsp_cba_animate_" + _name, "CHECKBOX", [_name, "Enable/disable this animation."], ["TSP Animate", "Animations"], true, false] call CBA_fnc_addSetting;
-    [["TSP Animate", "Animations"], "tsp_" + _name, _name, compile ("if (" + _condition + ") then {" + _statement + "}"), {}, [_key, [false, false, false]]] call CBA_fnc_addKeybind;
+    private _label = getText (call compile (_path + " >> 'displayName'"));
+    ["tsp_cba_animate_" + _name, "CHECKBOX", [_label, (localize "STR_TSP_CORE_ENABLE_DISABLE_THIS_ANIMATION")], [(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_CORE_ANIMATIONS")], true, false] call CBA_fnc_addSetting;
+    [[(localize "STR_TSP_CORE_TSP_ANIMATE"), (localize "STR_TSP_CORE_ANIMATIONS")], "tsp_" + _name, _label, compile ("if (" + _condition + ") then {" + _statement + "}"), {}, [_key, [false, false, false]]] call CBA_fnc_addKeybind;
 } forEach [
     ["Frag", "configFile>>'CfgVehicles'>>'CAManBase'>>'ACE_SelfActions'>>'ACE_Animations'>>'tsp_animate_doors'>>'tsp_animate_frag'"],
     ["Ballistic", "configFile>>'CfgVehicles'>>'CAManBase'>>'ACE_SelfActions'>>'ACE_Animations'>>'tsp_animate_doors'>>'tsp_animate_ballistic'"],

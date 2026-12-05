@@ -1,0 +1,1122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_1_POINT_SLING">
+                <Original>1-Point Sling</Original>
+                <English>1-Point Sling</English>
+                <Chinesesimp>单点枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_2_POINT_SLING">
+                <Original>2-Point Sling</Original>
+                <English>2-Point Sling</English>
+                <Chinesesimp>两点枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_3_POINT_SLING">
+                <Original>3-Point Sling</Original>
+                <English>3-Point Sling</English>
+                <Chinesesimp>三点枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ADDITIONAL_FFV">
+                <Original>Additional FFV</Original>
+                <English>Additional FFV</English>
+                <Chinesesimp>额外载具射击位</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ADHD">
+                <Original>ADHD</Original>
+                <English>ADHD</English>
+                <Chinesesimp>ADHD</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ADJUSTABLE_WALKING_SPEED">
+                <Original>Adjustable Walking Speed</Original>
+                <English>Adjustable Walking Speed</English>
+                <Chinesesimp>可调步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ADVANCE">
+                <Original>Advance</Original>
+                <English>Advance</English>
+                <Chinesesimp>前进</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ADVANCE_2">
+                <Original>Advance!</Original>
+                <English>Advance!</English>
+                <Chinesesimp>前进！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ATTACHMENT_CHANGE">
+                <Original>Attachment Change</Original>
+                <English>Attachment Change</English>
+                <Chinesesimp>更换配件</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BANG">
+                <Original>Bang</Original>
+                <English>Bang</English>
+                <Chinesesimp>闪光弹手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BANG_IT">
+                <Original>Bang it!</Original>
+                <English>Bang it!</English>
+                <Chinesesimp>投掷闪光弹！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BASIC_BITCH">
+                <Original>Basic Bitch</Original>
+                <English>Basic Bitch</English>
+                <Chinesesimp>基础</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BIRD">
+                <Original>Bird</Original>
+                <English>Bird</English>
+                <Chinesesimp>竖中指</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BLACKLIST">
+                <Original>Blacklist</Original>
+                <English>Blacklist</English>
+                <Chinesesimp>黑名单</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BLACKLIST_ATTACHMENTS_FROM_USING_TACTICAL_STANCES_WHEN_AIMING">
+                <Original>Blacklist attachments from using tactical stances when aiming.</Original>
+                <English>Blacklist attachments from using tactical stances when aiming.</English>
+                <Chinesesimp>瞄准时禁用战术姿势的配件黑名单。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BONE_POSITION_ROTATION_ANIMATIONS">
+                <Original>Bone, position, rotation, animations.</Original>
+                <English>Bone, position, rotation, animations.</English>
+                <Chinesesimp>骨骼、位置、旋转、动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BREACH">
+                <Original>Breach</Original>
+                <English>Breach</English>
+                <Chinesesimp>破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_BREACH_IT">
+                <Original>Breach it!</Original>
+                <English>Breach it!</English>
+                <Chinesesimp>破门！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CAMERA_SHAKE_INTENSITY">
+                <Original>Camera shake intensity.</Original>
+                <English>Camera shake intensity.</English>
+                <Chinesesimp>镜头晃动强度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL">
+                <Original>Cancel</Original>
+                <English>Cancel</English>
+                <Chinesesimp>取消</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_CANT_OVER">
+                <Original>Cancel (Cant, Over)</Original>
+                <English>Cancel (Cant, Over)</English>
+                <Chinesesimp>取消侧倾或举枪过顶</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_CANT_OVER_AIM">
+                <Original>Cancel (Cant, Over - Aim)</Original>
+                <English>Cancel (Cant, Over - Aim)</English>
+                <Chinesesimp>瞄准时取消侧倾或举枪过顶</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_READY">
+                <Original>Cancel (Ready)</Original>
+                <English>Cancel (Ready)</English>
+                <Chinesesimp>取消戒备姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_READY_AIM">
+                <Original>Cancel (Ready - Aim)</Original>
+                <English>Cancel (Ready - Aim)</English>
+                <Chinesesimp>瞄准时取消戒备姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_READY_COMPRESS">
+                <Original>Cancel (Ready, Compress)</Original>
+                <English>Cancel (Ready, Compress)</English>
+                <Chinesesimp>取消戒备或收枪姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANCEL_READY_COMPRESS_AIM">
+                <Original>Cancel (Ready, Compress - Aim)</Original>
+                <English>Cancel (Ready, Compress - Aim)</English>
+                <Chinesesimp>瞄准时取消戒备或收枪姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANTING">
+                <Original>Canting</Original>
+                <English>Canting</English>
+                <Chinesesimp>武器侧倾</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CANT_WEAPON">
+                <Original>Cant Weapon</Original>
+                <English>Cant Weapon</English>
+                <Chinesesimp>侧倾武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CEASE_FIRE">
+                <Original>Cease Fire</Original>
+                <English>Cease Fire</English>
+                <Chinesesimp>停火</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COMMAND_GESTURES">
+                <Original>Command Gestures</Original>
+                <English>Command Gestures</English>
+                <Chinesesimp>指挥手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COMPASS">
+                <Original>Compass</Original>
+                <English>Compass</English>
+                <Chinesesimp>指南针</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COMPRESS_AUTO">
+                <Original>Compress (Auto)</Original>
+                <English>Compress (Auto)</English>
+                <Chinesesimp>收枪（自动）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COMPRESS_HIGH">
+                <Original>Compress (High)</Original>
+                <English>Compress (High)</English>
+                <Chinesesimp>收枪（高位）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COMPRESS_LOW">
+                <Original>Compress (Low)</Original>
+                <English>Compress (Low)</English>
+                <Chinesesimp>收枪（低位）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CONTACT">
+                <Original>Contact</Original>
+                <English>Contact</English>
+                <Chinesesimp>接敌舞</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COVER">
+                <Original>Cover</Original>
+                <English>Cover</English>
+                <Chinesesimp>掩护</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_COVER_ME">
+                <Original>Cover me!</Original>
+                <English>Cover me!</English>
+                <Chinesesimp>掩护我！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_CRASH_IT">
+                <Original>Crash it!</Original>
+                <English>Crash it!</English>
+                <Chinesesimp>扔闪光弹！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DAB">
+                <Original>Dab</Original>
+                <English>Dab</English>
+                <Chinesesimp>Dab 手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DANCES">
+                <Original>Dances</Original>
+                <English>Dances</English>
+                <Chinesesimp>舞蹈</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DEFAULT_SLING">
+                <Original>Default Sling</Original>
+                <English>Default Sling</English>
+                <Chinesesimp>默认枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DEFAULT_SLING_TO_ADD_TO_UNITS_EXAMPLE_TSP_SLING">
+                <Original>Default sling to add to units. Example: tsp_sling</Original>
+                <English>Default sling to add to units. Example: tsp_sling</English>
+                <Chinesesimp>添加给单位的默认枪带，例如：tsp_sling。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DEFAULT_WALKING_SPEED">
+                <Original>Default Walking Speed</Original>
+                <English>Default Walking Speed</English>
+                <Chinesesimp>默认步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DEFAULT_WALKING_SPEED_2">
+                <Original>Default walking speed.</Original>
+                <English>Default walking speed.</English>
+                <Chinesesimp>默认步行速度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DISABLE_SPRINTING_WITH_SLUNG_WEAPON">
+                <Original>Disable sprinting with slung weapon.</Original>
+                <English>Disable sprinting with slung weapon.</English>
+                <Chinesesimp>禁止在挂枪时冲刺。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DISTANCE_FRIEND">
+                <Original>Distance (Friend)</Original>
+                <English>Distance (Friend)</English>
+                <Chinesesimp>距离（友军）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DISTANCE_OBJECT">
+                <Original>Distance (Object)</Original>
+                <English>Distance (Object)</English>
+                <Chinesesimp>距离（物体）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DOOR">
+                <Original>Door</Original>
+                <English>Door</English>
+                <Chinesesimp>开门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DOORS">
+                <Original>Doors</Original>
+                <English>Doors</English>
+                <Chinesesimp>门口手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROP">
+                <Original>Drop</Original>
+                <English>Drop</English>
+                <Chinesesimp>丢下</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROPPABLE_THROWABLES">
+                <Original>Droppable Throwables</Original>
+                <English>Droppable Throwables</English>
+                <Chinesesimp>可丢下的投掷物</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROP_1">
+                <Original>Drop %1</Original>
+                <English>Drop %1</English>
+                <Chinesesimp>丢下%1</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROP_1_DOUBLE_TAP">
+                <Original>Drop %1 (Double Tap)</Original>
+                <English>Drop %1 (Double Tap)</English>
+                <Chinesesimp>丢下%1（双击）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROP_1_HOLD">
+                <Original>Drop %1 (Hold)</Original>
+                <English>Drop %1 (Hold)</English>
+                <Chinesesimp>丢下%1（按住）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DROP_WEAPON">
+                <Original>Drop Weapon</Original>
+                <English>Drop Weapon</English>
+                <Chinesesimp>丢下武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUO_IVAN">
+                <Original>Duo (Ivan)</Original>
+                <English>Duo (Ivan)</English>
+                <Chinesesimp>双人舞（Ivan）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUO_STEFAN">
+                <Original>Duo (Stefan)</Original>
+                <English>Duo (Stefan)</English>
+                <Chinesesimp>双人舞（Stefan）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_EMOTES">
+                <Original>Emotes</Original>
+                <English>Emotes</English>
+                <Chinesesimp>表情手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLES_THE_THROWING_OF_WEAPONS_BY_HOTKEY">
+                <Original>Enables the throwing of weapons by hotkey.</Original>
+                <English>Enables the throwing of weapons by hotkey.</English>
+                <Chinesesimp>允许通过快捷键投掷武器。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ADDITIONAL_FFV_SEATS">
+                <Original>Enable/Disable additional FFV seats.</Original>
+                <English>Enable/Disable additional FFV seats.</English>
+                <Chinesesimp>启用或禁用额外的载具射击位。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ADJUSTABLE_WALKING_SPEED">
+                <Original>Enable/Disable adjustable walking speed.</Original>
+                <English>Enable/Disable adjustable walking speed.</English>
+                <Chinesesimp>启用或禁用步行速度调节。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_AI_COMMAND_GESTURES">
+                <Original>Enable/Disable AI command gestures.</Original>
+                <English>Enable/Disable AI command gestures.</English>
+                <Chinesesimp>启用或禁用 AI 指挥手势。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_LEG_SHOULDER_QUEEZE">
+                <Original>Enable/disable animation leg/shoulder queeze.</Original>
+                <English>Enable/disable animation leg/shoulder queeze.</English>
+                <Chinesesimp>启用或禁用拍肩和捏腿动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_OPENING_DOORS">
+                <Original>Enable/disable animation when opening doors.</Original>
+                <English>Enable/disable animation when opening doors.</English>
+                <Chinesesimp>启用或禁用开门动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_TOGGLING_NIGHT_VISION_GOGGLES">
+                <Original>Enable/disable animation when toggling night vision goggles.</Original>
+                <English>Enable/disable animation when toggling night vision goggles.</English>
+                <Chinesesimp>启用或禁用切换夜视仪时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_USING_COMPASS">
+                <Original>Enable/disable animation when using compass.</Original>
+                <English>Enable/disable animation when using compass.</English>
+                <Chinesesimp>启用或禁用使用指南针时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_USING_MAP">
+                <Original>Enable/disable animation when using map.</Original>
+                <English>Enable/disable animation when using map.</English>
+                <Chinesesimp>启用或禁用使用地图时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_USING_UAV_TERMINAL">
+                <Original>Enable/disable animation when using UAV terminal.</Original>
+                <English>Enable/disable animation when using UAV terminal.</English>
+                <Chinesesimp>启用或禁用使用无人机终端时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_ANIMATION_WHEN_USING_WATCH">
+                <Original>Enable/disable animation when using watch.</Original>
+                <English>Enable/disable animation when using watch.</English>
+                <Chinesesimp>启用或禁用查看手表时的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_PORT_ANIMATION_WHEN_IN_READY_AND_WEAPON_LOWERED">
+                <Original>Enable/disable port animation when in ready and weapon lowered.</Original>
+                <English>Enable/disable port animation when in ready and weapon lowered.</English>
+                <Chinesesimp>启用或禁用戒备时放低武器触发的端枪动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_SHOOTING_FROM_LADDERS">
+                <Original>Enable/Disable shooting from ladders.</Original>
+                <English>Enable/Disable shooting from ladders.</English>
+                <Chinesesimp>启用或禁用梯上射击。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_SLIDING_DOWN_LADDERS">
+                <Original>Enable/Disable sliding down ladders.</Original>
+                <English>Enable/Disable sliding down ladders.</English>
+                <Chinesesimp>启用或禁用沿梯下滑。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_SLING_SYSTEM">
+                <Original>Enable/Disable sling system.</Original>
+                <English>Enable/Disable sling system.</English>
+                <Chinesesimp>启用或禁用枪带系统。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_SPRINT_ANIMATION_WHEN_IN_READY_AND_SPRINTING">
+                <Original>Enable/disable sprint animation when in ready and sprinting.</Original>
+                <English>Enable/disable sprint animation when in ready and sprinting.</English>
+                <Chinesesimp>启用或禁用戒备姿势下冲刺的动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_TACTICAL_STANCE_SYSTEM">
+                <Original>Enable/Disable tactical stance system.</Original>
+                <English>Enable/Disable tactical stance system.</English>
+                <Chinesesimp>启用或禁用战术姿势系统。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_DISABLE_WEAPON_CANTING">
+                <Original>Enable/disable weapon canting.</Original>
+                <English>Enable/disable weapon canting.</English>
+                <Chinesesimp>启用或禁用武器侧倾。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENABLE_SPRINTING">
+                <Original>Enable Sprinting</Original>
+                <English>Enable Sprinting</English>
+                <Chinesesimp>允许冲刺</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENGAGE">
+                <Original>Engage</Original>
+                <English>Engage</English>
+                <Chinesesimp>交战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ENGAGE_2">
+                <Original>Engage!</Original>
+                <English>Engage!</English>
+                <Chinesesimp>开火！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FFV">
+                <Original>FFV</Original>
+                <English>FFV</English>
+                <Chinesesimp>载具内射击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FOLLOW">
+                <Original>Follow</Original>
+                <English>Follow</English>
+                <Chinesesimp>跟随</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FOLLOW_ME">
+                <Original>Follow me!</Original>
+                <English>Follow me!</English>
+                <Chinesesimp>跟我来！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FORMATIONS">
+                <Original>Formations</Original>
+                <English>Formations</English>
+                <Chinesesimp>队形</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FORWARD">
+                <Original>Forward</Original>
+                <English>Forward</English>
+                <Chinesesimp>向前</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FORWARD_2">
+                <Original>Forward!</Original>
+                <English>Forward!</English>
+                <Chinesesimp>向前！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FREEZE">
+                <Original>Freeze</Original>
+                <English>Freeze</English>
+                <Chinesesimp>保持不动</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_FREEZE_2">
+                <Original>Freeze!</Original>
+                <English>Freeze!</English>
+                <Chinesesimp>别动！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_GO">
+                <Original>Go</Original>
+                <English>Go</English>
+                <Chinesesimp>出发</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_GO_GO_GO">
+                <Original>Go Go Go!</Original>
+                <English>Go Go Go!</English>
+                <Chinesesimp>快！快！快！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_GREEN_CHEMLIGHT">
+                <Original>Green Chemlight</Original>
+                <English>Green Chemlight</English>
+                <Chinesesimp>绿色荧光棒</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HARD">
+                <Original>Hard</Original>
+                <English>Hard</English>
+                <Chinesesimp>重</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HARD_2">
+                <Original>(Hard)</Original>
+                <English>(Hard)</English>
+                <Chinesesimp>（重）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HEART">
+                <Original>Heart</Original>
+                <English>Heart</English>
+                <Chinesesimp>比心</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HIT_REACTIONS">
+                <Original>Hit Reactions</Original>
+                <English>Hit Reactions</English>
+                <Chinesesimp>受击反应</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HIT_REACTION_CHANCE">
+                <Original>Hit reaction chance.</Original>
+                <English>Hit reaction chance.</English>
+                <Chinesesimp>触发受击反应的概率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HOLD">
+                <Original>Hold</Original>
+                <English>Hold</English>
+                <Chinesesimp>等待</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HOLD_2">
+                <Original>Hold!</Original>
+                <English>Hold!</English>
+                <Chinesesimp>等待！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HORNS">
+                <Original>Horns</Original>
+                <English>Horns</English>
+                <Chinesesimp>摇滚手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HOW_CLOSE_YOU_HAVE_TO_BE_TO_AN_OBJECT">
+                <Original>How close you have to be to an object.</Original>
+                <English>How close you have to be to an object.</English>
+                <Chinesesimp>触发姿势切换的物体距离。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HOW_CLOSE_YOU_HAVE_TO_BE_TO_A_FRIENDLY_UNIT">
+                <Original>How close you have to be to a friendly unit.</Original>
+                <English>How close you have to be to a friendly unit.</English>
+                <Chinesesimp>触发姿势切换的友军距离。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_HOW_OFTEN_SCRIPT_CHECKS_0_WILL_DISABLE_AUTOMATIC_TACTICAL_STANCES">
+                <Original>How often script checks, 0 will disable automatic tactical stances.</Original>
+                <English>How often script checks, 0 will disable automatic tactical stances.</English>
+                <Chinesesimp>脚本检查间隔；设为 0 禁用自动战术姿势。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_INFINITE_DROPPABLES">
+                <Original>Infinite Droppables</Original>
+                <English>Infinite Droppables</English>
+                <Chinesesimp>无限丢下物品</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_INSPECT">
+                <Original>Inspect</Original>
+                <English>Inspect</English>
+                <Chinesesimp>检查武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_INVENTORY_VOLUME">
+                <Original>Inventory Volume</Original>
+                <English>Inventory Volume</English>
+                <Chinesesimp>物品栏音量</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_IR_CHEMLIGHT">
+                <Original>IR Chemlight</Original>
+                <English>IR Chemlight</English>
+                <Chinesesimp>红外荧光棒</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ISRAELI">
+                <Original>Israeli</Original>
+                <English>Israeli</English>
+                <Chinesesimp>以色列式</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ITEMS">
+                <Original>Items</Original>
+                <English>Items</English>
+                <Chinesesimp>物品</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_JACKOFF">
+                <Original>Jackoff</Original>
+                <English>Jackoff</English>
+                <Chinesesimp>猥亵手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_KATA">
+                <Original>Kata</Original>
+                <English>Kata</English>
+                <Chinesesimp>武术套路</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_L">
+                <Original>L</Original>
+                <English>L</English>
+                <Chinesesimp>失败者手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LADDER_SLIDE">
+                <Original>Ladder Slide</Original>
+                <English>Ladder Slide</English>
+                <Chinesesimp>沿梯下滑</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LADDER_SLIDING">
+                <Original>Ladder Sliding</Original>
+                <English>Ladder Sliding</English>
+                <Chinesesimp>梯子下滑</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LANYARD">
+                <Original>Lanyard</Original>
+                <English>Lanyard</English>
+                <Chinesesimp>防丢绳</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LEFT">
+                <Original>left</Original>
+                <English>left</English>
+                <Chinesesimp>左</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LEG">
+                <Original>Leg</Original>
+                <English>Leg</English>
+                <Chinesesimp>腿部</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LEG_2">
+                <Original>leg</Original>
+                <English>leg</English>
+                <Chinesesimp>腿</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LIST_OF_DROPPABLE_THROWABLES">
+                <Original>List of droppable throwables.</Original>
+                <English>List of droppable throwables.</English>
+                <Chinesesimp>可丢下的投掷物列表。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LOOSEY_GOOSEY">
+                <Original>Loosey Goosey</Original>
+                <English>Loosey Goosey</English>
+                <Chinesesimp>松散</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_LOWERED_WALKING_SPEED">
+                <Original>Lowered Walking Speed</Original>
+                <English>Lowered Walking Speed</English>
+                <Chinesesimp>放低武器步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAHALO">
+                <Original>Mahalo</Original>
+                <English>Mahalo</English>
+                <Chinesesimp>沙卡手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAKE_IT_SO_YOU_DONT_CONSUME_THE_ITEM_DROPPED">
+                <Original>Make it so you dont consume the item dropped.</Original>
+                <English>Make it so you dont consume the item dropped.</English>
+                <Chinesesimp>丢下物品时不消耗库存。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAP">
+                <Original>Map</Original>
+                <English>Map</English>
+                <Chinesesimp>地图</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAP_VOLUME">
+                <Original>Map Volume</Original>
+                <English>Map Volume</English>
+                <Chinesesimp>地图音量</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MASTER_SOUND_EFFECT_MULTIPLIER">
+                <Original>Master sound effect multiplier.</Original>
+                <English>Master sound effect multiplier.</English>
+                <Chinesesimp>所有音效的总音量倍率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAXIMUM_WALKING_SPEED">
+                <Original>Maximum walking speed.</Original>
+                <English>Maximum walking speed.</English>
+                <Chinesesimp>最大步行速度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MAX_WALKING_SPEED">
+                <Original>Max Walking Speed</Original>
+                <English>Max Walking Speed</English>
+                <Chinesesimp>最大步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_METAL">
+                <Original>Metal</Original>
+                <English>Metal</English>
+                <Chinesesimp>金属舞</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_MULTIPLIER">
+                <Original>Multiplier</Original>
+                <English>Multiplier</English>
+                <Chinesesimp>倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_NIGHT_VISION">
+                <Original>Night Vision</Original>
+                <English>Night Vision</English>
+                <Chinesesimp>夜视仪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_NORMAL">
+                <Original>Normal</Original>
+                <English>Normal</English>
+                <Chinesesimp>普通</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_OI">
+                <Original>Oi!</Original>
+                <English>Oi!</English>
+                <Chinesesimp>喂！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_OK">
+                <Original>Ok</Original>
+                <English>Ok</English>
+                <Chinesesimp>OK 手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_OTHERS">
+                <Original>Others</Original>
+                <English>Others</English>
+                <Chinesesimp>其他</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_OVERHEAD_SHOOTING">
+                <Original>Overhead Shooting</Original>
+                <English>Overhead Shooting</English>
+                <Chinesesimp>举枪过顶射击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_OVER_THERE">
+                <Original>Over there!</Original>
+                <English>Over there!</English>
+                <Chinesesimp>那边！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_PAPER">
+                <Original>Paper</Original>
+                <English>Paper</English>
+                <Chinesesimp>布</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_PEACE">
+                <Original>Peace</Original>
+                <English>Peace</English>
+                <Chinesesimp>胜利手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_PLAY_ANIMATION_OF_ATTACHMENT_CHANGE">
+                <Original>Play animation of attachment change.</Original>
+                <English>Play animation of attachment change.</English>
+                <Chinesesimp>更换配件时播放动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_POINT">
+                <Original>Point</Original>
+                <English>Point</English>
+                <Chinesesimp>指示方向</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_POLLING_RATE">
+                <Original>Polling Rate</Original>
+                <English>Polling Rate</English>
+                <Chinesesimp>检查间隔</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_PORT">
+                <Original>Port</Original>
+                <English>Port</English>
+                <Chinesesimp>端枪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_PUSHUPS">
+                <Original>Pushups</Original>
+                <English>Pushups</English>
+                <Chinesesimp>俯卧撑</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_READY_AUTO">
+                <Original>Ready (Auto)</Original>
+                <English>Ready (Auto)</English>
+                <Chinesesimp>戒备（自动）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_READY_HIGH">
+                <Original>Ready (High)</Original>
+                <English>Ready (High)</English>
+                <Chinesesimp>戒备（高位）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_READY_LOW">
+                <Original>Ready (Low)</Original>
+                <English>Ready (Low)</English>
+                <Chinesesimp>戒备（低位）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RED_CHEMLIGHT">
+                <Original>Red Chemlight</Original>
+                <English>Red Chemlight</English>
+                <Chinesesimp>红色荧光棒</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_REGROUP">
+                <Original>Regroup</Original>
+                <English>Regroup</English>
+                <Chinesesimp>集合</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_REGROUP_2">
+                <Original>Regroup!</Original>
+                <English>Regroup!</English>
+                <Chinesesimp>集合！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_REQUIRE_SLING">
+                <Original>Require Sling</Original>
+                <English>Require Sling</English>
+                <Chinesesimp>需要枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RETRO">
+                <Original>Retro</Original>
+                <English>Retro</English>
+                <Chinesesimp>复古</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RIGHT">
+                <Original>right</Original>
+                <English>right</English>
+                <Chinesesimp>右</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ROCK">
+                <Original>Rock</Original>
+                <English>Rock</English>
+                <Chinesesimp>石头</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SCISSORS">
+                <Original>Scissors</Original>
+                <English>Scissors</English>
+                <Chinesesimp>剪刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SCROLL_MENU_ACTIONS_FOR_SLINGS">
+                <Original>Scroll menu actions for slings.</Original>
+                <English>Scroll menu actions for slings.</English>
+                <Chinesesimp>在滚轮菜单中显示枪带操作。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHAKE_INTENSITY">
+                <Original>Shake Intensity</Original>
+                <English>Shake Intensity</English>
+                <Chinesesimp>晃动强度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHOOTING_FROM_LADDERS">
+                <Original>Shooting from Ladders</Original>
+                <English>Shooting from Ladders</English>
+                <Chinesesimp>梯上射击</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHOULDER">
+                <Original>Shoulder</Original>
+                <English>Shoulder</English>
+                <Chinesesimp>肩部</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHOULDER_2">
+                <Original>shoulder</Original>
+                <English>shoulder</English>
+                <Chinesesimp>肩</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHOULDER_LEG">
+                <Original>Shoulder/Leg</Original>
+                <English>Shoulder/Leg</English>
+                <Chinesesimp>拍肩或捏腿</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SHOULDER_LEG_DOUBLE_TAP">
+                <Original>Shoulder/Leg (Double Tap)</Original>
+                <English>Shoulder/Leg (Double Tap)</English>
+                <Chinesesimp>拍肩或捏腿（双击）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SIGNALS">
+                <Original>Signals</Original>
+                <English>Signals</English>
+                <Chinesesimp>信号手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SIMPLETON">
+                <Original>Simpleton</Original>
+                <English>Simpleton</English>
+                <Chinesesimp>简易式</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING">
+                <Original>Sling</Original>
+                <English>Sling</English>
+                <Chinesesimp>枪带</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING_RIFLE_1">
+                <Original>Sling Rifle (%1)</Original>
+                <English>Sling Rifle (%1)</English>
+                <Chinesesimp>挂起步枪（%1）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING_SCROLL_MENU">
+                <Original>Sling Scroll Menu</Original>
+                <English>Sling Scroll Menu</English>
+                <Chinesesimp>枪带滚轮菜单</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING_STYLE">
+                <Original>Sling Style</Original>
+                <English>Sling Style</English>
+                <Chinesesimp>挂枪风格</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING_SYSTEM">
+                <Original>Sling System</Original>
+                <English>Sling System</English>
+                <Chinesesimp>枪带系统</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SLING_UNSLING_SWAP">
+                <Original>Sling/Unsling/Swap</Original>
+                <English>Sling/Unsling/Swap</English>
+                <Chinesesimp>挂枪／取枪／交换</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOFT">
+                <Original>Soft</Original>
+                <English>Soft</English>
+                <Chinesesimp>轻</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOFT_2">
+                <Original>(Soft)</Original>
+                <English>(Soft)</English>
+                <Chinesesimp>（轻）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUNDS">
+                <Original>Sounds</Original>
+                <English>Sounds</English>
+                <Chinesesimp>音效</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUND_EFFECT_VOLUME_FOR_OPEN_CLOSE_INVENTORY">
+                <Original>Sound effect volume for open/close inventory.</Original>
+                <English>Sound effect volume for open/close inventory.</English>
+                <Chinesesimp>打开或关闭物品栏的音效音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUND_EFFECT_VOLUME_FOR_OPEN_CLOSE_MAP">
+                <Original>Sound effect volume for open/close map.</Original>
+                <English>Sound effect volume for open/close map.</English>
+                <Chinesesimp>打开或关闭地图的音效音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUND_EFFECT_VOLUME_FOR_OPEN_CLOSE_UAV_TERMINAL">
+                <Original>Sound effect volume for open/close UAV terminal.</Original>
+                <English>Sound effect volume for open/close UAV terminal.</English>
+                <Chinesesimp>打开或关闭无人机终端的音效音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUND_EFFECT_VOLUME_FOR_OTHER_ACTIONS">
+                <Original>Sound effect volume for other actions.</Original>
+                <English>Sound effect volume for other actions.</English>
+                <Chinesesimp>其他动作的音效音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SOUND_EFFECT_VOLUME_FOR_TAKE_PUT_ITEM">
+                <Original>Sound effect volume for take/put item.</Original>
+                <English>Sound effect volume for take/put item.</English>
+                <Chinesesimp>拿取或放置物品的音效音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SPRINT">
+                <Original>Sprint</Original>
+                <English>Sprint</English>
+                <Chinesesimp>冲刺</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SQUATS">
+                <Original>Squats</Original>
+                <English>Squats</English>
+                <Chinesesimp>深蹲</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SQUEEZED_YOUR_1_2_3">
+                <Original>Squeezed your %1 %2 %3</Original>
+                <English>Squeezed your %1 %2 %3</English>
+                <Chinesesimp>捏了你的%1%2%3</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STANCE_DOWN">
+                <Original>Stance Down</Original>
+                <English>Stance Down</English>
+                <Chinesesimp>降低姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STANCE_UP">
+                <Original>Stance Up</Original>
+                <English>Stance Up</English>
+                <Chinesesimp>抬高姿势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STEFAN">
+                <Original>Stefan</Original>
+                <English>Stefan</English>
+                <Chinesesimp>Stefan</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STOP">
+                <Original>Stop</Original>
+                <English>Stop</English>
+                <Chinesesimp>停止</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STOP_2">
+                <Original>Stop!</Original>
+                <English>Stop!</English>
+                <Chinesesimp>停下！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STRENGTH_DOWN">
+                <Original>Strength Down</Original>
+                <English>Strength Down</English>
+                <Chinesesimp>减轻力度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_STRENGTH_UP">
+                <Original>Strength Up</Original>
+                <English>Strength Up</English>
+                <Chinesesimp>加重力度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_SUICIDE">
+                <Original>Suicide</Original>
+                <English>Suicide</English>
+                <Chinesesimp>自尽</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL">
+                <Original>Tactical</Original>
+                <English>Tactical</English>
+                <Chinesesimp>战术</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_CANCEL">
+                <Original>Tactical - Cancel</Original>
+                <English>Tactical - Cancel</English>
+                <Chinesesimp>战术姿势取消</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_STANCE_SYSTEM">
+                <Original>Tactical Stance System</Original>
+                <English>Tactical Stance System</English>
+                <Chinesesimp>战术姿势系统</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_STYLE">
+                <Original>Tactical Style</Original>
+                <English>Tactical Style</English>
+                <Chinesesimp>战术风格</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_STYLE_AUTORIFLE">
+                <Original>Tactical Style (Autorifle)</Original>
+                <English>Tactical Style (Autorifle)</English>
+                <Chinesesimp>战术风格（自动步枪）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_STYLE_SHOTGUN">
+                <Original>Tactical Style (Shotgun)</Original>
+                <English>Tactical Style (Shotgun)</English>
+                <Chinesesimp>战术风格（霰弹枪）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TACTICAL_STYLE_SNIPER">
+                <Original>Tactical Style (Sniper)</Original>
+                <English>Tactical Style (Sniper)</English>
+                <Chinesesimp>战术风格（狙击步枪）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TAKE_PUT_VOLUME">
+                <Original>Take/Put Volume</Original>
+                <English>Take/Put Volume</English>
+                <Chinesesimp>拿取／放置音量</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TAP_FORCE">
+                <Original>Tap Force</Original>
+                <English>Tap Force</English>
+                <Chinesesimp>拍捏力度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TAP_SQUEEZE">
+                <Original>Tap/Squeeze</Original>
+                <English>Tap/Squeeze</English>
+                <Chinesesimp>拍肩／捏腿</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_THROW_WEAPON">
+                <Original>Throw Weapon</Original>
+                <English>Throw Weapon</English>
+                <Chinesesimp>投掷武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_THROW_WEAPON_QUICK">
+                <Original>Throw Weapon (Quick)</Original>
+                <English>Throw Weapon (Quick)</English>
+                <Chinesesimp>快速投掷武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_THUMBS_DOWN">
+                <Original>Thumbs Down</Original>
+                <English>Thumbs Down</English>
+                <Chinesesimp>拇指向下</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_THUMBS_UP">
+                <Original>Thumbs Up</Original>
+                <English>Thumbs Up</English>
+                <Chinesesimp>拇指向上</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_TIP_TO_BUTT">
+                <Original>Tip to Butt</Original>
+                <English>Tip to Butt</English>
+                <Chinesesimp>贴身持枪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UAV">
+                <Original>UAV</Original>
+                <English>UAV</English>
+                <Chinesesimp>无人机</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UAV_VOLUME">
+                <Original>UAV Volume</Original>
+                <English>UAV Volume</English>
+                <Chinesesimp>无人机终端音量</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UNSLING">
+                <Original>Unsling</Original>
+                <English>Unsling</English>
+                <Chinesesimp>取枪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UNSLING_IN_ARSENAL">
+                <Original>Unsling in Arsenal</Original>
+                <English>Unsling in Arsenal</English>
+                <Chinesesimp>进入军火库时取枪</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UNSLING_RIFLE_1">
+                <Original>Unsling Rifle (%1)</Original>
+                <English>Unsling Rifle (%1)</English>
+                <Chinesesimp>取下步枪（%1）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UNSLING_WEAPON_WHEN_OPENING_ARSENAL">
+                <Original>Unsling weapon when opening arsenal.</Original>
+                <English>Unsling weapon when opening arsenal.</English>
+                <Chinesesimp>打开军火库时取下挂起的武器。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UP">
+                <Original>Up</Original>
+                <English>Up</English>
+                <Chinesesimp>上方</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_UP_THERE">
+                <Original>Up there!</Original>
+                <English>Up there!</English>
+                <Chinesesimp>上面！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALK">
+                <Original>Walk</Original>
+                <English>Walk</English>
+                <Chinesesimp>步行</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALKING_SPEED_DOWN">
+                <Original>Walking Speed Down</Original>
+                <English>Walking Speed Down</English>
+                <Chinesesimp>降低步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALKING_SPEED_MAX">
+                <Original>Walking Speed Max</Original>
+                <English>Walking Speed Max</English>
+                <Chinesesimp>最大步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALKING_SPEED_RESET">
+                <Original>Walking Speed Reset</Original>
+                <English>Walking Speed Reset</English>
+                <Chinesesimp>重置步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALKING_SPEED_UP">
+                <Original>Walking Speed Up</Original>
+                <English>Walking Speed Up</English>
+                <Chinesesimp>提高步行速度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WALKING_SPEED_WHILE_SWAG_WALKING">
+                <Original>Walking speed while swag walking.</Original>
+                <English>Walking speed while swag walking.</English>
+                <Chinesesimp>放低武器行走时的步行速度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WARNING">
+                <Original>Warning</Original>
+                <English>Warning</English>
+                <Chinesesimp>警告</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WATCH">
+                <Original>Watch</Original>
+                <English>Watch</English>
+                <Chinesesimp>手表</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WATCH_OUT">
+                <Original>Watch out!</Original>
+                <English>Watch out!</English>
+                <Chinesesimp>小心！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WEAPON_THROWING">
+                <Original>Weapon Throwing</Original>
+                <English>Weapon Throwing</English>
+                <Chinesesimp>投掷武器</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WHAT_GESTURE_SET_TO_USE">
+                <Original>What gesture set to use.</Original>
+                <English>What gesture set to use.</English>
+                <Chinesesimp>选择使用的手势组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_WHETHER_A_SLING_IS_REQUIRED_TO_USE_SLING_SYSTEM">
+                <Original>Whether a sling is required to use sling system.</Original>
+                <English>Whether a sling is required to use sling system.</English>
+                <Chinesesimp>是否必须装备枪带才能使用枪带系统。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_ZOZO">
+                <Original>ZoZo</Original>
+                <English>ZoZo</English>
+                <Chinesesimp>ZoZo</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

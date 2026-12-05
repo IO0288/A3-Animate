@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_kitchen">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_KITCHEN_JAPANESE_KITCHEN_KNIFE">
+                <Original>Japanese Kitchen Knife</Original>
+                <English>Japanese Kitchen Knife</English>
+                <Chinesesimp>日式厨刀</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_KITCHEN_KITCHEN_KNIFE">
+                <Original>Kitchen Knife</Original>
+                <English>Kitchen Knife</English>
+                <Chinesesimp>厨刀</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

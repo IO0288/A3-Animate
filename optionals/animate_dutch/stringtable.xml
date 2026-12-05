@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate_dutch">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_DUTCH_ADVANCE">
+                <Original>Advance</Original>
+                <English>Advance</English>
+                <Chinesesimp>前进</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_ADVANCE_2">
+                <Original>Advance!</Original>
+                <English>Advance!</English>
+                <Chinesesimp>前进！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_BANG">
+                <Original>Bang</Original>
+                <English>Bang</English>
+                <Chinesesimp>闪光弹手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_BREACH">
+                <Original>Breach</Original>
+                <English>Breach</English>
+                <Chinesesimp>破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_BREACHER">
+                <Original>Breacher</Original>
+                <English>Breacher</English>
+                <Chinesesimp>破门手</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_CEASE_FIRE">
+                <Original>Cease Fire</Original>
+                <English>Cease Fire</English>
+                <Chinesesimp>停火</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_COVER">
+                <Original>Cover</Original>
+                <English>Cover</English>
+                <Chinesesimp>掩护</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_DOORS">
+                <Original>Doors</Original>
+                <English>Doors</English>
+                <Chinesesimp>门口手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_ENGAGE">
+                <Original>Engage</Original>
+                <English>Engage</English>
+                <Chinesesimp>交战</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_ENGAGE_2">
+                <Original>Engage!</Original>
+                <English>Engage!</English>
+                <Chinesesimp>开火！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FOLLOW">
+                <Original>Follow</Original>
+                <English>Follow</English>
+                <Chinesesimp>跟随</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FOLLOW_ME">
+                <Original>Follow me!</Original>
+                <English>Follow me!</English>
+                <Chinesesimp>跟我来！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FORWARD">
+                <Original>Forward</Original>
+                <English>Forward</English>
+                <Chinesesimp>向前</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FORWARD_2">
+                <Original>Forward!</Original>
+                <English>Forward!</English>
+                <Chinesesimp>向前！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FREEZE">
+                <Original>Freeze</Original>
+                <English>Freeze</English>
+                <Chinesesimp>保持不动</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_FREEZE_2">
+                <Original>Freeze!</Original>
+                <English>Freeze!</English>
+                <Chinesesimp>别动！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_GO">
+                <Original>Go</Original>
+                <English>Go</English>
+                <Chinesesimp>出发</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_HOLD">
+                <Original>Hold</Original>
+                <English>Hold</English>
+                <Chinesesimp>等待</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_HOLD_2">
+                <Original>Hold!</Original>
+                <English>Hold!</English>
+                <Chinesesimp>等待！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_POINT">
+                <Original>Point</Original>
+                <English>Point</English>
+                <Chinesesimp>指示方向</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_POINTS">
+                <Original>Points</Original>
+                <English>Points</English>
+                <Chinesesimp>指向目标</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_REGROUP">
+                <Original>Regroup</Original>
+                <English>Regroup</English>
+                <Chinesesimp>集合</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_REGROUP_2">
+                <Original>Regroup!</Original>
+                <English>Regroup!</English>
+                <Chinesesimp>集合！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_SIGNALS">
+                <Original>Signals</Original>
+                <English>Signals</English>
+                <Chinesesimp>信号手势</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_STOP">
+                <Original>Stop</Original>
+                <English>Stop</English>
+                <Chinesesimp>停止</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_STOP_2">
+                <Original>Stop!</Original>
+                <English>Stop!</English>
+                <Chinesesimp>停下！</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_UP">
+                <Original>Up</Original>
+                <English>Up</English>
+                <Chinesesimp>上方</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_DUTCH_WARNING">
+                <Original>Warning</Original>
+                <English>Warning</English>
+                <Chinesesimp>警告</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

@@ -21,7 +21,7 @@ if (!isNil "ace_advanced_fatigue_setAnimExclusions") then {ace_advanced_fatigue_
 ["ace_interaction_doorOpeningStopped", {if ("door" in gestureState ACE_player) then {[ACE_player] call tsp_fnc_gesture_stop}}] call CBA_fnc_addEventHandler; 
 
 //-- Overwrite ACE throwing control
-["ACE3 Weapons", "ace_advanced_throwing_prepare", "Prepare", {
+["ACE3 Weapons", "ace_advanced_throwing_prepare", (localize "STR_TSP_ANIMATE_ACE_PREPARE"), {
     if (currentThrowable ACE_player isEqualTo []) exitWith {false};
 	if (ace_common_isReloading || !([ACE_player] call ace_advanced_throwing_fnc_canPrepare)) exitWith {false};
 	[ACE_player] call ace_advanced_throwing_fnc_prepare; 
@@ -30,7 +30,7 @@ if (!isNil "ace_advanced_fatigue_setAnimExclusions") then {ace_advanced_fatigue_
 }, {false}, [34, [true, false, false]], false] call CBA_fnc_addKeybind;
 
 //-- Overwrite ACE tapping control 
-["ACE3 Common", "ace_interaction_tapShoulder", "Tap Shoulder", {
+["ACE3 Common", "ace_interaction_tapShoulder", (localize "STR_TSP_ANIMATE_ACE_TAP_SHOULDER"), {
 	if (tsp_cba_animate_tap) exitWith {false};
 	if !([ACE_player, objNull, []] call ace_common_canInteractWith) exitWith {false};
 	if !([ACE_player, cursorTarget] call ace_interaction_canTapShoulder) exitWith {false};

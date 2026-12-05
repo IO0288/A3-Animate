@@ -16,12 +16,12 @@ class CfgWeapons {
 		meleeType = "sledge";
 		model = "tsp_melee_sledge\sledge_red.p3d";
 		picture = "\tsp_melee_sledge\gui\ui_red.paa";
-		displayname = "Sledge Hammer (Red)";
-		descriptionShort = "Big hitter.";
+		displayname = "$STR_TSP_MELEE_SLEDGE_SLEDGE_HAMMER_RED";
+		descriptionShort = "$STR_TSP_MELEE_SLEDGE_BIG_HITTER";
 	};
 	class tsp_meleeWeapon_sledge_black: tsp_meleeWeapon_sledge_red {
 		model = "tsp_melee_sledge\sledge_black.p3d";
 		picture = "\tsp_melee_sledge\gui\ui_black.paa";
-		displayname = "Sledge Hammer (Black)";
+		displayname = "$STR_TSP_MELEE_SLEDGE_SLEDGE_HAMMER_BLACK";
 	};
 };

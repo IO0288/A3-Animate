@@ -15,7 +15,7 @@ class CfgWeapons {
 		scopeCurator = 2;
 		model = "tsp_melee_fireaxe\fireaxe.p3d";
 		picture = "\tsp_melee_fireaxe\gui\ui.paa";
-		displayname = "Fireaxe";
-		descriptionShort = "Special axe used by fire departments for various purposes.";
+		displayname = "$STR_TSP_MELEE_FIREAXE_FIREAXE";
+		descriptionShort = "$STR_TSP_MELEE_FIREAXE_SPECIAL_AXE_USED_BY_FIRE_DEPARTMENTS_FOR_VARIOUS_PURPOSES";
 	};
 };

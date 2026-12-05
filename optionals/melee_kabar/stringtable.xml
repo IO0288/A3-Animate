@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="melee_kabar">
+        <Container name="UI">
+            <Key ID="STR_TSP_MELEE_KABAR_KA_BAR">
+                <Original>KA-BAR</Original>
+                <English>KA-BAR</English>
+                <Chinesesimp>KA-BAR</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_MELEE_KABAR_USMC_STANDARD_ISSUE_COMABT_KNIFE">
+                <Original>USMC standard issue comabt knife</Original>
+                <English>USMC standard issue comabt knife</English>
+                <Chinesesimp>美国海军陆战队制式战斗刀。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

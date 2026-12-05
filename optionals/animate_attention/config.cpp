@@ -8,7 +8,7 @@ class CfgPatches {
 
 //-- FUNCTIONS
 class Extended_PreInit_EventHandlers {
-	class tsp_animate_attention_cba {init = "['TSP Animate', 'tsp_animate_attention', 'Attention', {[player] spawn tsp_fnc_animate_attention}, {}, [52, [true, true, true]]] call CBA_fnc_addKeybind;";};
+	class tsp_animate_attention_cba {init = "[] call compileScript ['\tsp_animate_attention\cba.sqf']";};
 	class tsp_animate_attention_functions {init = "[] call compileScript '\tsp_animate_attention\functions.sqf'";};
 };
 

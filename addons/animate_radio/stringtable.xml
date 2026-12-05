@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="animate_radio">
+        <Container name="UI">
+            <Key ID="STR_TSP_ANIMATE_RADIO_AIMING">
+                <Original>Aiming</Original>
+                <English>Aiming</English>
+                <Chinesesimp>瞄准</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ALLOW_IN_VEHICLES">
+                <Original>Allow in Vehicles</Original>
+                <English>Allow in Vehicles</English>
+                <Chinesesimp>允许在载具内使用</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ANIMATION_PREFERENCE_1">
+                <Original>Animation Preference (%1)</Original>
+                <English>Animation Preference (%1)</English>
+                <Chinesesimp>动画偏好（%1）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ARRAY_OF_HELMETS_GOGGLES_THAT_USE_EAR_ANIMATION">
+                <Original>Array of helmets/goggles that use ear animation.</Original>
+                <English>Array of helmets/goggles that use ear animation.</English>
+                <Chinesesimp>使用耳边通话动画的头盔或眼镜类名数组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ARRAY_OF_HELMETS_GOGGLES_THAT_USE_HELMET_ANIMATION">
+                <Original>Array of helmets/goggles that use helmet animation.</Original>
+                <English>Array of helmets/goggles that use helmet animation.</English>
+                <Chinesesimp>使用头盔通话动画的头盔或眼镜类名数组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ARRAY_OF_VESTS_THAT_SHOULD_BE_CONSIDERED_FOR_VEST_ANIMATION">
+                <Original>Array of vests that should be considered for vest animation.</Original>
+                <English>Array of vests that should be considered for vest animation.</English>
+                <Chinesesimp>使用背心通话动画的背心类名数组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_EAR">
+                <Original>Ear</Original>
+                <English>Ear</English>
+                <Chinesesimp>耳边</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ENABLES_RADIO_ANIMATION">
+                <Original>Enables radio animation.</Original>
+                <English>Enables radio animation.</English>
+                <Chinesesimp>启用无线电动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_ENABLES_RADIO_ANIMATION_IN_VEHICLES">
+                <Original>Enables radio animation in vehicles.</Original>
+                <English>Enables radio animation in vehicles.</English>
+                <Chinesesimp>允许在载具内播放无线电动画。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_H189_HANDSET">
+                <Original>H189 Handset</Original>
+                <English>H189 Handset</English>
+                <Chinesesimp>H189 话柄</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_HANDSET">
+                <Original>Handset</Original>
+                <English>Handset</English>
+                <Chinesesimp>话柄</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_HEADSET_LIST">
+                <Original>Headset List</Original>
+                <English>Headset List</English>
+                <Chinesesimp>耳机列表</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_HELMET">
+                <Original>Helmet</Original>
+                <English>Helmet</English>
+                <Chinesesimp>头盔</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_HELMET_LIST">
+                <Original>Helmet List</Original>
+                <English>Helmet List</English>
+                <Chinesesimp>头盔列表</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_IF_ENABLED_ALL_VESTS_THAT_HAVE_ARMOR_VALUES_WILL_BE_ADDED_TO_THE_VEST_LIST">
+                <Original>If enabled, all vests that have armor values will be added to the vest list.</Original>
+                <English>If enabled, all vests that have armor values will be added to the vest list.</English>
+                <Chinesesimp>启用后，所有具有护甲值的背心都会加入背心列表。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_IF_ENABLED_PLAYERS_WILL_BE_ABLE_TO_AIM_WHILE_USING_A_RADIO">
+                <Original>If enabled, players will be able to aim while using a radio.</Original>
+                <English>If enabled, players will be able to aim while using a radio.</English>
+                <Chinesesimp>启用后，玩家使用无线电时仍可瞄准。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_LISTEN_TO_RADIO">
+                <Original>Listen to Radio</Original>
+                <English>Listen to Radio</English>
+                <Chinesesimp>收听无线电</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_PREFERRED_ANIMATION_FOR_THIS_RADIO_DOESN_T_MEAN_THAT_IT_WILL_ALWAYS_BE_USED_AS_THE_VEST_EA">
+                <Original>Preferred Animation for this radio. Doesn't mean that it will always be used as the vest/ear animations are only used when the player has a vest/headset from the vest/headset list.</Original>
+                <English>Preferred Animation for this radio. Doesn't mean that it will always be used as the vest/ear animations are only used when the player has a vest/headset from the vest/headset list.</English>
+                <Chinesesimp>此无线电优先使用的动画；不保证始终使用。背心和耳边动画仅在玩家装备列表中的背心或耳机时使用。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_RADIO">
+                <Original>Radio</Original>
+                <English>Radio</English>
+                <Chinesesimp>无线电</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_RADIO_ANIMATIONS">
+                <Original>Radio Animations</Original>
+                <English>Radio Animations</English>
+                <Chinesesimp>无线电动画</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_VEST">
+                <Original>Vest</Original>
+                <English>Vest</English>
+                <Chinesesimp>背心</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_VEST_ARMOR">
+                <Original>Vest Armor</Original>
+                <English>Vest Armor</English>
+                <Chinesesimp>护甲背心</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_VEST_LIST">
+                <Original>Vest List</Original>
+                <English>Vest List</English>
+                <Chinesesimp>背心列表</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_ANIMATE_RADIO_WRIST">
+                <Original>Wrist</Original>
+                <English>Wrist</English>
+                <Chinesesimp>手腕</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

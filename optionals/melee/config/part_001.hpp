@@ -471,7 +471,7 @@ class CfgVehicles {
 		scope = 1;
 		scopeCurator = 2;
 		category = "Ordnance";
-		displayName = "Melee AI";
+		displayName = "$STR_TSP_MELEE_MELEE_AI";
 		icon = "\a3\Modules_F_Curator\Data\portraitIRGrenade_ca.paa";
 		function = "tsp_fnc_melee_ai_module";
 		functionPriority = 1;
