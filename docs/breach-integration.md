@@ -4,7 +4,7 @@
 
 ## 交付范围
 
-发布主包 `optionals/@tsp_breach` 包含 10 个 PBO：`tsp_breach`、`tsp_breach_block`、`tsp_breach_dip`、`tsp_breach_linear`、`tsp_breach_package`、`tsp_breach_popper`、`tsp_breach_shock`、`tsp_breach_silhouette`、`tsp_breach_stick`、`tsp_flashbang`。保留原虚拟路径和 PBO 边界，签名后通过归档钩子合并安装目录。
+发布主包 `optionals/Breach/@tsp_breach` 包含 10 个 PBO：`tsp_breach`、`tsp_breach_block`、`tsp_breach_dip`、`tsp_breach_linear`、`tsp_breach_package`、`tsp_breach_popper`、`tsp_breach_shock`、`tsp_breach_silhouette`、`tsp_breach_stick`、`tsp_flashbang`。保留原虚拟路径和 PBO 边界，签名后通过归档钩子合并安装目录，再按项目分组；其他 Breach 补丁也位于 `optionals/Breach/`。源码目录和开发启动参数不变。
 
 `breach_volume`、`breach_cup`、`breach_rhsafrf`、`breach_rhsgref`、`breach_rhssaf`、`breach_rhsusaf` 单独发布，不随主包或开发启动配置自动加载。基础版不自动启用任何 Breach 模块。
 

@@ -40,7 +40,7 @@ hemtt release
 
 ## 可选包
 
-发布产物的 `optionals/` 下，每个 `@tsp_animate_*` 是独立可选模组，需要与基础版一起启用，不会自动加载。全部可选源码都会构建，但不要将它们不加区分地全部加载。
+发布产物的 `optionals/` 按项目分为 `Animate/`、`Core/`、`Melee/`、`Breach/`；每组内的 `@tsp_*` 目录是独立可选模组，需要与基础版一起启用，不会自动加载。在启动器中选择具体的 `@tsp_*` 目录；分组目录本身不是模组。全部可选源码都会构建，但不要将它们不加区分地全部加载。
 
 | 可选模组 | 用途与额外要求 |
 | --- | --- |
@@ -60,9 +60,9 @@ hemtt release
 | `@tsp_breach_volume` | 可选的爆破音量降低补丁；需启用 Breach。 |
 | `@tsp_breach_cup` / `@tsp_breach_rhsafrf` / `@tsp_breach_rhsgref` / `@tsp_breach_rhssaf` / `@tsp_breach_rhsusaf` | CUP／RHS 炸药与闪光弹兼容；需 Breach、对应模组及对应 ACE 炸药兼容组件。 |
 
-Melee、Light 和 Breach 均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留各 PBO 的独立文件夹，`release` 会在签名后分别整理到 `optionals/@tsp_melee`、`optionals/@tsp_breach`，无需逐个启用武器或炸药包。
+Melee、Light 和 Breach 均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留各 PBO 的独立文件夹，`release` 会在签名后分别整理到 `optionals/Melee/@tsp_melee`、`optionals/Breach/@tsp_breach`，无需逐个启用武器或炸药包。其余可选包也按项目归组，例如 `optionals/Animate/@tsp_animate_ace`、`optionals/Core/@tsp_core_light`。源码仍保持 `optionals/<addon>` 的 HEMTT 原生结构，开发启动命令不变。
 
-Breach 使用方式：同时加载基础版、CBA_A3、ACE3 和 `optionals/@tsp_breach`；雷管专属动画另需 `@tsp_animate_ace`。请停用另一份 TSP Breach，避免同名 PBO、函数和设置重复。开发启动使用 `hemtt launch breach`（加载本机已订阅的 ACE3 和 Animate ACE 包），或 `hemtt launch breach melee` 加入近战。音量、CUP、RHS 补丁不会随此配置加载。
+Breach 使用方式：同时加载基础版、CBA_A3、ACE3 和 `optionals/Breach/@tsp_breach`；雷管专属动画另需 `optionals/Animate/@tsp_animate_ace`。请停用另一份 TSP Breach，避免同名 PBO、函数和设置重复。开发启动使用 `hemtt launch breach`（加载本机已订阅的 ACE3 和 Animate ACE 包），或 `hemtt launch breach melee` 加入近战。音量、CUP、RHS 补丁不会随此配置加载。
 
 Breach 默认参数位于根目录 `breach_settings.hpp`，游戏内通过 CBA 的 **TSP Breach** 和 **TSP Breach - Flashbang** 调整。上游默认随机锁门启用，建筑和门被选中的概率分别为 20%；不希望改变任务门锁时，将两项 Lock Chance 设为 0。Enable Breaching 关闭后停止新的门交互、枪械/近战破门与炸药破门效果，不恢复已改变的门锁、已放置炸药或关闭独立闪光弹效果；彻底卸载需停用该可选模组。自定义列表只接受数组数据，不执行脚本；格式错误会明确报错。
 
