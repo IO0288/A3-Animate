@@ -4,7 +4,7 @@
 
 ## 交付范围
 
-发布主包 `optionals/Breach/@tsp_breach` 包含 10 个 PBO：`tsp_breach`、`tsp_breach_block`、`tsp_breach_dip`、`tsp_breach_linear`、`tsp_breach_package`、`tsp_breach_popper`、`tsp_breach_shock`、`tsp_breach_silhouette`、`tsp_breach_stick`、`tsp_flashbang`。保留原虚拟路径和 PBO 边界，签名后通过归档钩子合并安装目录，再按项目分组；其他 Breach 补丁也位于 `optionals/Breach/`。源码目录和开发启动参数不变。
+Breach 主功能由 10 个 PBO 组成：`tsp_breach`、`tsp_breach_block`、`tsp_breach_dip`、`tsp_breach_linear`、`tsp_breach_package`、`tsp_breach_popper`、`tsp_breach_shock`、`tsp_breach_silhouette`、`tsp_breach_stick`、`tsp_flashbang`。build 和 release 均直接输出到 `optionals/Breach/<名称>.pbo`，保留原虚拟路径和 PBO 边界；release 签名与 PBO 同级，公钥放在 `optionals/Breach/keys/`。选用时把 PBO 和对应签名复制到基础模组的 `addons/`。源码和开发启动参数不变。
 
 `breach_volume`、`breach_cup`、`breach_rhsafrf`、`breach_rhsgref`、`breach_rhssaf`、`breach_rhsusaf` 单独发布，不随主包或开发启动配置自动加载。基础版不自动启用任何 Breach 模块。
 
@@ -32,3 +32,5 @@
 专用服务器启动仅验证配置加载，不代表客户端任务内脚本、重生、开锁、炸药放置/引爆、闪光弹、CUP/RHS 和多人同步已经验收。日志仍有已有 Animate 动画骨骼及其他动画资源诊断，需要在独立任务中处理。
 
 上游默认随机锁门会改变任务门锁状态，建筑/门选择概率分别为 20%；可在 CBA 设置中改为 0。Enable Breaching 不会回滚已经改变的门锁或卸载闪光弹配置，彻底移除需停用可选模组。
+
+目录结构更新：取消可选包的 `@tsp_*/addons/` 包装及近战/破门安装目录合并，统一使用 `optionals/<项目>/<名称>.pbo`。上文签名及服务器检查是目录调整前的记录。
