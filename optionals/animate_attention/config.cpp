@@ -9,7 +9,7 @@ class CfgPatches {
 //-- FUNCTIONS
 class Extended_PreInit_EventHandlers {
 	class tsp_animate_attention_cba {init = "[] call compileScript ['\tsp_animate_attention\cba.sqf']";};
-	class tsp_animate_attention_functions {init = "[] call compileScript '\tsp_animate_attention\functions.sqf'";};
+	class tsp_animate_attention_functions {init = "[] call compileScript ['\tsp_animate_attention\functions.sqf']";};
 };
 
 //-- ANIMATIONS
