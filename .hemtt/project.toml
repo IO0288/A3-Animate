@@ -26,6 +26,14 @@ optionals = ["animate_ace"]
 extends = "default"
 optionals = ["core_light"]
 
+[hemtt.launch.breach]
+extends = "ace"
+optionals = [
+    "animate_ace", "breach", "breach_block", "breach_dip", "breach_linear",
+    "breach_package", "breach_popper", "breach_shock", "breach_silhouette",
+    "breach_stick", "flashbang",
+]
+
 [hemtt.launch.melee]
 extends = "default"
 optionals = [

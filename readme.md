@@ -56,8 +56,15 @@ hemtt release
 | `@tsp_animate_stiff` | 替换基础 Ready 动画，按需启用。 |
 | `@tsp_core_light` | Core 灯光扩展：夜间补光、光束、枪口闪光、曳光弹与照明弹照明；不依赖 Melee。 |
 | `@tsp_melee` | 发布包中的完整独立近战武器与动作集，包含 18 个上游 PBO；不依赖灯光、ACE 或 RHS。 |
+| `@tsp_breach` | 破门、开锁、7 种炸药、Shock 雷管及闪光弹，包含 10 个上游 PBO；需要另装 ACE3。近战破门另需启用 Melee。 |
+| `@tsp_breach_volume` | 可选的爆破音量降低补丁；需启用 Breach。 |
+| `@tsp_breach_cup` / `@tsp_breach_rhsafrf` / `@tsp_breach_rhsgref` / `@tsp_breach_rhssaf` / `@tsp_breach_rhsusaf` | CUP／RHS 炸药与闪光弹兼容；需 Breach、对应模组及对应 ACE 炸药兼容组件。 |
 
-两套新功能均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留 Melee 各 PBO 的独立文件夹，`release` 会在签名后将独立近战集整理到一个 `optionals/@tsp_melee` 目录，用户无需逐个启用武器包。
+Melee、Light 和 Breach 均为可选包，基础版不会自动启用。开发时运行 `hemtt launch light`、`hemtt launch melee`，或 `hemtt launch melee light` 同时启用。开发/普通 build 保留各 PBO 的独立文件夹，`release` 会在签名后分别整理到 `optionals/@tsp_melee`、`optionals/@tsp_breach`，无需逐个启用武器或炸药包。
+
+Breach 使用方式：同时加载基础版、CBA_A3、ACE3 和 `optionals/@tsp_breach`；雷管专属动画另需 `@tsp_animate_ace`。请停用另一份 TSP Breach，避免同名 PBO、函数和设置重复。开发启动使用 `hemtt launch breach`（加载本机已订阅的 ACE3 和 Animate ACE 包），或 `hemtt launch breach melee` 加入近战。音量、CUP、RHS 补丁不会随此配置加载。
+
+Breach 默认参数位于根目录 `breach_settings.hpp`，游戏内通过 CBA 的 **TSP Breach** 和 **TSP Breach - Flashbang** 调整。上游默认随机锁门启用，建筑和门被选中的概率分别为 20%；不希望改变任务门锁时，将两项 Lock Chance 设为 0。Enable Breaching 关闭后停止新的门交互、枪械/近战破门与炸药破门效果，不恢复已改变的门锁、已放置炸药或关闭独立闪光弹效果；彻底卸载需停用该可选模组。自定义列表只接受数组数据，不执行脚本；格式错误会明确报错。
 
 游戏内可通过 CBA 的 **TSP 灯光 → 启用灯光** 和 **TSP 近战 → 启用近战** 分别关闭功能（英文界面为 **TSP Light → Enable Light** 和 **TSP Melee → Enable Melee**）。灯光总开关会停止新效果并清理扩展光源；枪口、曳光和夜间补光也可分别设为 0，照明弹亮度设为 0 可关闭其增强。光束复用游戏内置 LightShafts，关闭扩展时恢复上游基准参数与进入前启用状态，不适合与其他修改同一后处理效果的模组叠加。近战开关停止新近战动作和 AI 近战循环；武器与动画配置仍然已加载，彻底卸载需停用可选包。默认设置分别位于项目根目录 `core_light_settings.hpp`、`melee_settings.hpp`。
 

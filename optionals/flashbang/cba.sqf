@@ -1,0 +1,11 @@
+private _defaults = configFile >> "CfgTspBreachDefaults";
+['tsp_cba_flashbang_volume', 'SLIDER', ['Volume', 'Change volume of all flashbangs.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_volume"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_distance', 'SLIDER', ['Distance', 'Change distance of all flashbangs.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_distance"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_intensity', 'SLIDER', ['Intensity', 'Change intensity of all flashbangs.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_intensity"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_friends', 'SLIDER', ['Decreased Effects', 'Decrease flashbang effects for friendly units.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_friends"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_surrender', 'SLIDER', ['Surrender Chance', 'Chance unit will surrender on flashbang.'],	'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_surrender"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_spray', 'SLIDER', ['Spray Chance', 'Chance unit will fire weapon while flashed.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_spray"), true] call CBA_fnc_addSetting;
+['tsp_cba_flashbang_brightness', 'SLIDER', ['Brightness', 'Change brightness of all flashbangs.'], 'TSP Breach - Flashbang',getArray (_defaults >> "tsp_cba_flashbang_brightness"), true] call CBA_fnc_addSetting;
+["tsp_cba_flashbang_smoke", "CHECKBOX", ["Enable Smoke", "Enable/disable flashbang smoke."], 'TSP Breach - Flashbang',getNumber (_defaults >> "tsp_cba_flashbang_smoke") == 1, true] call CBA_fnc_addSetting;
+["tsp_cba_flashbang_fire", "CHECKBOX", ["Enable Flash", "Enable/disable flashbang muzzle flash."], 'TSP Breach - Flashbang',getNumber (_defaults >> "tsp_cba_flashbang_fire") == 1, true] call CBA_fnc_addSetting;
+["tsp_cba_flashbang_sparks", "CHECKBOX", ["Enable Sparks", "Enable/disable flashbang sparks."], 'TSP Breach - Flashbang',getNumber (_defaults >> "tsp_cba_flashbang_sparks") == 1, true] call CBA_fnc_addSetting;

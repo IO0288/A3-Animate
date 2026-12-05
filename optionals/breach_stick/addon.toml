@@ -1,0 +1,7 @@
+ignore_pboprefix = true
+
+[binarize]
+enabled = false
+
+[files]
+exclude = ["**/*.fbx"]
