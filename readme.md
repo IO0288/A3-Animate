@@ -40,7 +40,7 @@ hemtt release
 
 ## 可选包
 
-构建和发布产物的 `optionals/` 按项目分为 `Animate/`、`Core/`、`Melee/`、`Breach/`，PBO 直接放在项目目录下，例如 `optionals/Breach/tsp_breach_package.pbo`。这些目录不会自动加载：把选用的 PBO 复制到基础模组的 `addons/`；发布版同时复制其同名 `.bisign`。公钥位于各项目的 `keys/` 下。卸载时移除对应 PBO 和签名。不要把所有可选包不加区分地全部加载。
+构建和发布产物的 `optionals/` 按项目分为 `Animate/`、`Core/`、`Melee/`、`Breach/`，PBO 直接放在项目目录下，例如 `optionals/Breach/tsp_breach_package.pbo`。这些目录不会自动加载：把选用的 PBO 复制到基础模组的 `addons/`；发布版同时复制其同名 `.bisign`。整套基础版与可选包共用发布根目录 `keys/tsp_1.0.0.bikey`，各项目不再单独生成公钥。卸载时移除对应 PBO 和签名。不要把所有可选包不加区分地全部加载。
 
 | 可选模组 | 用途与额外要求 |
 | --- | --- |
@@ -70,7 +70,7 @@ Breach 默认参数位于根目录 `breach_settings.hpp`，游戏内通过 CBA �
 
 RHS 挂载、3CB、SOG 和 Spearhead 的兼容补丁单独保留为可选模组，需要对应外部模组，未加入 `melee` 启动配置。RHS 补丁为 `tsp_melee_rhs_ak.pbo`（AFRF）、`tsp_melee_rhs_m9.pbo` / `tsp_melee_rhs_okc.pbo`（USAF）。两份上游缺模型补丁的说明见 `third_party/melee_unbuilt/README.md`；它们不影响独立近战集。
 
-开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版及派生启动配置均加载 CBA_A3 Workshop 项目。服务器开启签名验证时，将基础版和所启用可选包的 `keys/*.bikey` 一并放入服务器 `keys` 目录。
+开发时使用 `hemtt launch default -o animate_walk` 加载指定可选包。已订阅 ACE3 的开发者可执行 `hemtt launch ace`；此配置额外加载 ACE3 Workshop 项目及 `animate_ace`。基础版及派生启动配置均加载 CBA_A3 Workshop 项目。服务器开启签名验证时，只需将发布根目录 `keys/` 下的项目公钥放入服务器 `keys` 目录；它覆盖本次发布的基础版与全部可选 PBO。
 
 ## 迁移说明与验证
 
