@@ -13,8 +13,8 @@ class Extended_PreInit_EventHandlers {
 class Extended_PostInit_EventHandlers {
     class tsp_core_light {init = "['CBA_settingsInitialized', {[] call tsp_fnc_light_refresh}] call CBA_fnc_addEventHandler";};
 };
-class Extended_Fired_EventHandlers {
+class Extended_FiredBIS_EventHandlers {
     class AllVehicles {
-        class tsp_core_light {fired = "_this call tsp_fnc_light_fired";};
+        class tsp_core_light {firedBIS = "_this call tsp_fnc_light_fired";};
     };
 };
