@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_block">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_BLOCK_BREACHING_BLOCK">
+                <Original>Breaching Block</Original>
+                <English>Breaching Block</English>
+                <Chinesesimp>块状破门装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_BLOCK_BREACHING_BLOCK_AUTO_FUSE">
+                <Original>Breaching Block (Auto-Fuse)</Original>
+                <English>Breaching Block (Auto-Fuse)</English>
+                <Chinesesimp>块状破门装药（自动引信）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_BLOCK_C4_BLOCK_BREACHING_CHARGE_USED_FOR_REGULAR_MILITARY_REINFORCED_DOORS">
+                <Original>C4 block breaching charge, used for regular/military/reinforced doors.</Original>
+                <English>C4 block breaching charge, used for regular/military/reinforced doors.</English>
+                <Chinesesimp>C4 块状破门装药，用于普通门、军用门和加固门。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

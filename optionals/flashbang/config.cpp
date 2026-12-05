@@ -18,8 +18,8 @@ class CfgMagazines {
 		scopeArsenal = 2;
 		scopeCurator = 2;
 		flashbang = "sleep 2; [_this#0, _this#1] spawn tsp_fnc_flashbang";
-        displayname = "Fakel-S Stun Grenade";
-        descriptionShort = "The Fakel-S is a Russian flashbang.";
+        displayname = "$STR_TSP_FLASHBANG_FAKEL_S_STUN_GRENADE";
+        descriptionShort = "$STR_TSP_FLASHBANG_THE_FAKEL_S_IS_A_RUSSIAN_FLASHBANG";
         displayNameShort = "Fakel-S";
         model = "tsp_flashbang\fakel_s.p3d";
         picture = "\tsp_flashbang\gui\fakel.paa";
@@ -28,8 +28,8 @@ class CfgMagazines {
     };
     class tsp_flashbang_cts: tsp_flashbang_fakels {
 		flashbang = "sleep 1.5; for '_i' from 1 to 9 do {[_this#0, _this#1, _i in [0,4,9]] spawn tsp_fnc_flashbang; sleep ((random 1) min 0.25 max 0.2)}";
-        displayname = "CTS 9-Bang";
-        descriptionShort = "The CTS 9-Bang is a flashbang that will go off 9 times, greatly improving it's effectiveness.";
+        displayname = "$STR_TSP_FLASHBANG_CTS_9_BANG";
+        descriptionShort = "$STR_TSP_FLASHBANG_THE_CTS_9_BANG_IS_A_FLASHBANG_THAT_WILL_GO_OFF_9_TIMES_GREATLY_IMPROVING_IT_S_EFFECTIVENES";
         displayNameShort = "9-Bang";
         model = "tsp_flashbang\cts.p3d";
         picture = "\tsp_flashbang\gui\cts.paa";
@@ -37,8 +37,8 @@ class CfgMagazines {
     };
     class tsp_flashbang_cts2: tsp_flashbang_fakels {
 		flashbang = "sleep 1.5; for '_i' from 1 to 2 do {[_this#0, _this#1] spawn tsp_fnc_flashbang; sleep ((random 1) min 0.25 max 0.2)}";
-        displayname = "CTS 2-Bang";
-        descriptionShort = "The CTS 2-Bang is a flashbang that will go off 2 times.";
+        displayname = "$STR_TSP_FLASHBANG_CTS_2_BANG";
+        descriptionShort = "$STR_TSP_FLASHBANG_THE_CTS_2_BANG_IS_A_FLASHBANG_THAT_WILL_GO_OFF_2_TIMES";
         displayNameShort = "2-Bang";
         model = "tsp_flashbang\cts.p3d";
         picture = "\tsp_flashbang\gui\cts.paa";
@@ -46,14 +46,14 @@ class CfgMagazines {
     };
     class tsp_flashbang_cts99: tsp_flashbang_cts {
 		flashbang = "sleep 1.5; for '_i' from 1 to 99 do {[_this#0, _this#1] spawn tsp_fnc_flashbang; sleep ((random 1) min 0.25 max 0.2)}";
-        displayname = "CTS 99-Bang";
-        descriptionShort = "The forbidden banger.";
+        displayname = "$STR_TSP_FLASHBANG_CTS_99_BANG";
+        descriptionShort = "$STR_TSP_FLASHBANG_THE_FORBIDDEN_BANGER";
         displayNameShort = "99-Bang";
     };
     class tsp_flashbang_m84: tsp_flashbang_fakels {
 		flashbang = "sleep 1.5; [_this#0, _this#1] spawn tsp_fnc_flashbang";
-        displayname = "M84 Stun Grenade";
-        descriptionShort = "The M84 is the currently-issued stun grenade of the United States Armed Forces.";
+        displayname = "$STR_TSP_FLASHBANG_M84_STUN_GRENADE";
+        descriptionShort = "$STR_TSP_FLASHBANG_THE_M84_IS_THE_CURRENTLY_ISSUED_STUN_GRENADE_OF_THE_UNITED_STATES_ARMED_FORCES";
         displayNameShort = "M84";
         model = "tsp_flashbang\m84.p3d";
         picture = "\tsp_flashbang\gui\m84.paa";
@@ -61,8 +61,8 @@ class CfgMagazines {
     };
     class tsp_flashbang_m84s: tsp_flashbang_fakels {
 		flashbang = "sleep 0.8; [_this#0, _this#1] spawn tsp_fnc_flashbang";
-        displayname = "M84 Stun Grenade (Short Fuse)";
-        descriptionShort = "Custom M84 with shorter fuse.";
+        displayname = "$STR_TSP_FLASHBANG_M84_STUN_GRENADE_SHORT_FUSE";
+        descriptionShort = "$STR_TSP_FLASHBANG_CUSTOM_M84_WITH_SHORTER_FUSE";
         displayNameShort = "M84S";
         model = "tsp_flashbang\m84s.p3d";
         picture = "\tsp_flashbang\gui\m84s.paa";

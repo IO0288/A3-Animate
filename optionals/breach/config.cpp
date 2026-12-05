@@ -14,7 +14,7 @@ class Extended_PreInit_EventHandlers {class tsp_breach_cba {init = "[] call comp
 class Extended_PostInit_EventHandlers {class tsp_breach_init {init = "['CBA_settingsInitialized', {[] spawn compileScript ['\tsp_breach\init.sqf']}] call CBA_fnc_addEventHandler;";};};
 
 //-- FAKE WALL
-class CfgVehicles {class Items_base_F; class tsp_breach_wall: Items_base_F {scope = 2; displayName = "Fake Wall"; model = "tsp_breach\wall.p3d";};};
+class CfgVehicles {class Items_base_F; class tsp_breach_wall: Items_base_F {scope = 2; displayName = "$STR_TSP_BREACH_FAKE_WALL"; model = "tsp_breach\wall.p3d";};};
 
 //-- ITEMS
 class CfgWeapons {
@@ -22,13 +22,13 @@ class CfgWeapons {
 	class CBA_MiscItem_ItemInfo;
 	class tsp_paperclip: CBA_MiscItem {
 		scope = 2;
-		displayName = "Paperclip";
+		displayName = "$STR_TSP_BREACH_PAPERCLIP";
 		picture = "\tsp_breach\gui\paperclip.paa";
 		model = "tsp_breach\paperclip.p3d";
 		class ItemInfo: CBA_MiscItem_ItemInfo {mass = 0.1; type = 302;};
     };
 	class tsp_lockpick: tsp_paperclip {
-		displayName = "Lock Pick Kit";
+		displayName = "$STR_TSP_BREACH_LOCK_PICK_KIT";
 		picture = "\tsp_breach\gui\lockpick.paa";
 		model = "tsp_breach\lockpick.p3d";
 		class ItemInfo: ItemInfo {mass = 1;};

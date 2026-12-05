@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_stick">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_STICK_LARGE_BREACHING_CHARGE_INTENDED_FOR_DOORS_USED_FOR_REGULAR_MILITARY_REINFORCED_DOORS">
+                <Original>Large breaching charge intended for doors, used for regular/military/reinforced doors.</Original>
+                <English>Large breaching charge intended for doors, used for regular/military/reinforced doors.</English>
+                <Chinesesimp>用于破门的大型装药，适用于普通门、军用门和加固门。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_STICK_STICK_CHARGE">
+                <Original>Stick Charge</Original>
+                <English>Stick Charge</English>
+                <Chinesesimp>杆式破门装药</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

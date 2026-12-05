@@ -80,20 +80,20 @@ tsp_fnc_breach_interact = {  //-- Add ACE actions
 		([_house, _name] call tsp_fnc_breach_data) params ["_id","_house","_door","_pos","_animName","_animPhase","_locked","_triggerName","_triggerPos","_handleName","_handlePos","_hingeName","_hingePos"];
 		_helper = "ACE_LogicDummy" createVehicleLocal [0,0,0]; tsp_breach_allActionsHelpers pushBack _helper;  //-- Create helper object, ace_marker_flags_red // ACE_LogicDummy // Sign_Arrow_F
 		_helper setPosASL ([_actionPos, _handlePos] select (_handlePos distance _actionPos < 1));
-		[_helper, 0, [], ["door", "Door", "", {true}, {true}, {}, [], {[0,0,0]}, 2, [false,false,false,false,true]] call ace_interact_menu_fnc_createAction] call ace_interact_menu_fnc_addActionToObject;  //-- Add main action to "_helper"
+		[_helper, 0, [], ["door", (localize "STR_TSP_BREACH_DOOR"), "", {true}, {true}, {}, [], {[0,0,0]}, 2, [false,false,false,false,true]] call ace_interact_menu_fnc_createAction] call ace_interact_menu_fnc_addActionToObject;  //-- Add main action to "_helper"
 		_helper setVariable ["data", [_house, _name] call tsp_fnc_breach_data];
 		{
 			_x params ["_name", "_image", "_code", "_condition"]; [(str _code) trim ["{}",0], (str _condition) trim ["{}", 0]] params ["_code", "_condition"];
 			_params = "_data = (_this#0) getVariable 'data'; _data params ['_id','_house','_door','_pos','_animName','_animPhase','_locked','_triggerName','_triggerPos','_handleName','_handlePos','_hingeName','_hingePos'];";
 			[_helper, 0, ["door"], [_id, _name, _image, compile (_params + _code), compile (_params + _condition), {}, _helper, [0,0,0], 2.5] call ace_interact_menu_fnc_createAction] call ace_interact_menu_fnc_addActionToObject;
 		} forEach [
-			["Open","\tsp_breach\gui\open.paa",{[_data,1] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_animPhase < 0.9 && _locked != 1}],
-			["Close","\tsp_breach\gui\close.paa",{[_data,0] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_animPhase > 0.1 && _locked != 1}],
-			["Knock","\tsp_breach\gui\knock.paa",{playSound3D ["tsp_breach\snd\knock.ogg", objNull, false, _pos, 5, 1, 10]; [playa, "", "tsp_breach_knock", "tsp_common_stop", true, true, true] spawn tsp_fnc_gesture_play},{_animPhase == 0}],
-			["Unlock","\tsp_breach\gui\unlock.paa",{[_data,-1,0] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_locked == 1 && _animPhase == 0 && (([eyePos playa, playa] call tsp_fnc_outsideness) < ([eyePos playa vectorAdd (vectorDir playa vectorMultiply 2), playa] call tsp_fnc_outsideness))}], 
-			["Lock","\tsp_breach\gui\lock.paa",{[_data,-1,1] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_locked == 0 && _animPhase == 0}], 
-			["Use Paperclip","\tsp_breach\gui\paperclip.paa",{[playa,_data,0.75,"tsp_paperclip",tsp_cba_breach_paperclip] spawn tsp_fnc_breach_pick},{_locked == 1 && _animPhase == 0 && "tsp_paperclip" in (items playa) && !(_house getVariable ["breach_blacklist_pick", false])}], 
-			["Use Lockpick","\tsp_breach\gui\lockpick.paa",{[playa,_data,0,"tsp_lockpick",tsp_cba_breach_lockpick] spawn tsp_fnc_breach_pick},{_locked == 1 && _animPhase == 0 && "tsp_lockpick" in (items playa) && !(_house getVariable ["breach_blacklist_pick", false])}]
+			[(localize "STR_TSP_BREACH_OPEN"),"\tsp_breach\gui\open.paa",{[_data,1] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_animPhase < 0.9 && _locked != 1}],
+			[(localize "STR_TSP_BREACH_CLOSE"),"\tsp_breach\gui\close.paa",{[_data,0] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_animPhase > 0.1 && _locked != 1}],
+			[(localize "STR_TSP_BREACH_KNOCK"),"\tsp_breach\gui\knock.paa",{playSound3D ["tsp_breach\snd\knock.ogg", objNull, false, _pos, 5, 1, 10]; [playa, "", "tsp_breach_knock", "tsp_common_stop", true, true, true] spawn tsp_fnc_gesture_play},{_animPhase == 0}],
+			[(localize "STR_TSP_BREACH_UNLOCK"),"\tsp_breach\gui\unlock.paa",{[_data,-1,0] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_locked == 1 && _animPhase == 0 && (([eyePos playa, playa] call tsp_fnc_outsideness) < ([eyePos playa vectorAdd (vectorDir playa vectorMultiply 2), playa] call tsp_fnc_outsideness))}],
+			[(localize "STR_TSP_BREACH_LOCK"),"\tsp_breach\gui\lock.paa",{[_data,-1,1] call tsp_fnc_breach_adjust; if !(isNil 'tsp_fnc_animate_door') then {[playa] call tsp_fnc_animate_door};},{_locked == 0 && _animPhase == 0}],
+			[(localize "STR_TSP_BREACH_USE_PAPERCLIP"),"\tsp_breach\gui\paperclip.paa",{[playa,_data,0.75,"tsp_paperclip",tsp_cba_breach_paperclip] spawn tsp_fnc_breach_pick},{_locked == 1 && _animPhase == 0 && "tsp_paperclip" in (items playa) && !(_house getVariable ["breach_blacklist_pick", false])}],
+			[(localize "STR_TSP_BREACH_USE_LOCKPICK"),"\tsp_breach\gui\lockpick.paa",{[playa,_data,0,"tsp_lockpick",tsp_cba_breach_lockpick] spawn tsp_fnc_breach_pick},{_locked == 1 && _animPhase == 0 && "tsp_lockpick" in (items playa) && !(_house getVariable ["breach_blacklist_pick", false])}]
 		];
 	} forEach ([getPosASL _unit] call tsp_fnc_breach_doors);
 };
@@ -194,8 +194,8 @@ tsp_fnc_breach_pick = {
 	if (random 1 <= _deleteChance) then {_unit removeItem _item};      //-- Delete item
 	[tsp_cba_breach_picking_time, [_unit, _data, _effectiveness], {  //-- ACE progress bar
 		(_this#0) params ["_unit", "_data", "_effectiveness"]; _unit switchMove "AmovPknlMstpSnonWnonDnon";
-		if (random 1 <= _effectiveness) then {[_data, -1, 0] call tsp_fnc_breach_adjust; ["Picking", "Success"] spawn tsp_fnc_hint} else {["Picking", "Failed"] spawn tsp_fnc_hint};	
-	}, {player switchMove "AmovPknlMstpSnonWnonDnon";}, "Picking...", {if !("fixing" in animationState player) then {player disableAI "ANIM"; player playMoveNow "Acts_CarFixingWheel"}; true}] call ace_common_fnc_progressBar;
+		if (random 1 <= _effectiveness) then {[_data, -1, 0] call tsp_fnc_breach_adjust; [(localize "STR_TSP_BREACH_PICKING"), (localize "STR_TSP_BREACH_SUCCESS")] spawn tsp_fnc_hint} else {[(localize "STR_TSP_BREACH_PICKING"), (localize "STR_TSP_BREACH_FAILED")] spawn tsp_fnc_hint};
+	}, {player switchMove "AmovPknlMstpSnonWnonDnon";}, (localize "STR_TSP_BREACH_PICKING_2"), {if !("fixing" in animationState player) then {player disableAI "ANIM"; player playMoveNow "Acts_CarFixingWheel"}; true}] call ace_common_fnc_progressBar;
 };
 
 tsp_fnc_breach_gun = {

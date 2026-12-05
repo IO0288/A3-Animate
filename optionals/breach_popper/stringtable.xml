@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_popper">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_POPPER_LOCK_POPPER">
+                <Original>Lock Popper</Original>
+                <English>Lock Popper</English>
+                <Chinesesimp>门锁爆破装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_POPPER_LOCK_POPPER_AUTO_FUSE">
+                <Original>Lock Popper (Auto-Fuse)</Original>
+                <English>Lock Popper (Auto-Fuse)</English>
+                <Chinesesimp>门锁爆破装药（自动引信）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_POPPER_SMALL_CHARGE_USED_FOR_REGULAR_MILITARY_DOORS">
+                <Original>Small charge used for regular/military doors.</Original>
+                <English>Small charge used for regular/military doors.</English>
+                <Chinesesimp>用于普通门和军用门的小型装药。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

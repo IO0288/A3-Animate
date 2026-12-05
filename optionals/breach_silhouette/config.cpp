@@ -12,7 +12,7 @@ class Extended_PostInit_EventHandlers {class tsp_breach_silhouette {init = "['CB
 class CfgMagazines {
     class SLAMDirectionalMine_Wire_Mag;
     class tsp_breach_silhouette_mag: SLAMDirectionalMine_Wire_Mag {
-        displayName = "Silhouette Charge"; picture = "\tsp_breach_silhouette\gui\ui.paa"; descriptionShort = "Works on walls and doors.";
+        displayName = "$STR_TSP_BREACH_SILHOUETTE_SILHOUETTE_CHARGE"; picture = "\tsp_breach_silhouette\gui\ui.paa"; descriptionShort = "$STR_TSP_BREACH_SILHOUETTE_WORKS_ON_WALLS_AND_DOORS";
         scope = 2; scopeArsenal = 2;
 		class ACE_Triggers {SupportedTriggers[] = {"Timer", "Command", "MK16_Transmitter", "Shock30", "Shock15", "Shock5"};class Shock30 {FuseTime = 3;}; class Shock15 {FuseTime = 3;}; class Shock5 {FuseTime = 3;};};
     };
@@ -35,8 +35,8 @@ class CfgVehicles {
         class EventHandlers {init = "[_this#0,-1,[1,1,1,1,1],1,1,0,0.25] spawn tsp_fnc_breach_explosive";};
     };
 	class Items_base_F; 
-    class tsp_breach_silhouette_twig: Items_base_F {scope = 2; displayName = "Twig"; model = "tsp_breach_silhouette\twig.p3d";};
-    class tsp_breach_silhouette_stick: tsp_breach_silhouette_twig {displayName = "Stick"; model = "tsp_breach_silhouette\stick.p3d";};
+    class tsp_breach_silhouette_twig: Items_base_F {scope = 2; displayName = "$STR_TSP_BREACH_SILHOUETTE_TWIG"; model = "tsp_breach_silhouette\twig.p3d";};
+    class tsp_breach_silhouette_stick: tsp_breach_silhouette_twig {displayName = "$STR_TSP_BREACH_SILHOUETTE_STICK"; model = "tsp_breach_silhouette\stick.p3d";};
 };
 
 class CfgWeapons {

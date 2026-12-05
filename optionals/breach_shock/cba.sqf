@@ -1,3 +1,3 @@
 private _defaults = configFile >> "CfgTspBreachDefaults";
-["tsp_cba_breach_fuse", "SLIDER", ["Shock Tube Fuse Time", "Time between burn end and detronation."], ["TSP Breach", "Explosives"],getArray (_defaults >> "tsp_cba_breach_fuse"), true] call CBA_fnc_addSetting;
-["tsp_cba_breach_shock", "SLIDER", ["Shock Tube Wire Delete Time", "Time to delete wire for shock tube."], ["TSP Breach", "Explosives"],getArray (_defaults >> "tsp_cba_breach_shock"), true] call CBA_fnc_addSetting;
+["tsp_cba_breach_fuse", "SLIDER", [(localize "STR_TSP_BREACH_SHOCK_SHOCK_TUBE_FUSE_TIME"), (localize "STR_TSP_BREACH_SHOCK_TIME_BETWEEN_BURN_END_AND_DETRONATION")], [(localize "STR_TSP_BREACH_SHOCK_TSP_BREACH"), (localize "STR_TSP_BREACH_SHOCK_EXPLOSIVES")],getArray (_defaults >> "tsp_cba_breach_fuse"), true] call CBA_fnc_addSetting;
+["tsp_cba_breach_shock", "SLIDER", [(localize "STR_TSP_BREACH_SHOCK_SHOCK_TUBE_WIRE_DELETE_TIME"), (localize "STR_TSP_BREACH_SHOCK_TIME_TO_DELETE_WIRE_FOR_SHOCK_TUBE")], [(localize "STR_TSP_BREACH_SHOCK_TSP_BREACH"), (localize "STR_TSP_BREACH_SHOCK_EXPLOSIVES")],getArray (_defaults >> "tsp_cba_breach_shock"), true] call CBA_fnc_addSetting;

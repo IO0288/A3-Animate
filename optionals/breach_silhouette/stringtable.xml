@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_silhouette">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_SILHOUETTE_SILHOUETTE_CHARGE">
+                <Original>Silhouette Charge</Original>
+                <English>Silhouette Charge</English>
+                <Chinesesimp>轮廓式装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SILHOUETTE_STICK">
+                <Original>Stick</Original>
+                <English>Stick</English>
+                <Chinesesimp>木棍</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SILHOUETTE_TWIG">
+                <Original>Twig</Original>
+                <English>Twig</English>
+                <Chinesesimp>细树枝</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SILHOUETTE_WORKS_ON_WALLS_AND_DOORS">
+                <Original>Works on walls and doors.</Original>
+                <English>Works on walls and doors.</English>
+                <Chinesesimp>适用于墙体和门。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

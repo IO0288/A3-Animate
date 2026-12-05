@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_dip">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_DIP_BREACHING_CHARGE_MADE_OUT_OF_A_ZYN_CAN_SPEARMINT_FLAVOURED">
+                <Original>Breaching charge made out of a Zyn can, Spearmint flavoured.</Original>
+                <English>Breaching charge made out of a Zyn can, Spearmint flavoured.</English>
+                <Chinesesimp>使用 Zyn 薄荷味烟草盒制作的破门装药。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DIP_DIP_CHARGE">
+                <Original>Dip Charge</Original>
+                <English>Dip Charge</English>
+                <Chinesesimp>烟草盒破门装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DIP_DIP_CHARGE_AUTO_FUSE">
+                <Original>Dip Charge (Auto-Fuse)</Original>
+                <English>Dip Charge (Auto-Fuse)</English>
+                <Chinesesimp>烟草盒破门装药（自动引信）</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

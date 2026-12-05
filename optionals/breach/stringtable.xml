@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_AMMO_MULTIPLIER">
+                <Original>Ammo Multiplier</Original>
+                <English>Ammo Multiplier</English>
+                <Chinesesimp>弹药效能倍率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ARRAY_CONTAINING_AMMO_THAT_SHOULD_BE_EFFECTIVE_AT_OPENING_DOORS_LIKE_SHOTGUN_SHELLS">
+                <Original>Array containing ammo that should be effective at opening doors, like shotgun shells.</Original>
+                <English>Array containing ammo that should be effective at opening doors, like shotgun shells.</English>
+                <Chinesesimp>可有效破门的弹药类名数组，例如霰弹。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ARRAY_CONTAINING_HOUSE_CLASSNAMES_THAT_SHOULD_BE_CONSIDERED_WHEN_AS_MILITARY_DOORS">
+                <Original>Array containing house classnames that should be considered when as military doors.</Original>
+                <English>Array containing house classnames that should be considered when as military doors.</English>
+                <Chinesesimp>按军用门处理的建筑类名数组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ARRAY_CONTAINING_HOUSE_CLASSNAMES_THAT_SHOULD_BE_CONSIDERED_WHEN_AS_REINFORCED_DOORS">
+                <Original>Array containing house classnames that should be considered when as reinforced doors.</Original>
+                <English>Array containing house classnames that should be considered when as reinforced doors.</English>
+                <Chinesesimp>按加固门处理的建筑类名数组。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ARRAY_CONTAINING_MAIN_MODEL_AND_DESTRUCT_MODEL_FOR_COOLER_LOOKING_BREACHES_P3D_TYPE_WRECK">
+                <Original>Array containing main model and destruct model for cooler looking breaches. [p3d,type,wreck]</Original>
+                <English>Array containing main model and destruct model for cooler looking breaches. [p3d,type,wreck]</English>
+                <Chinesesimp>用于破墙效果的原始模型和破坏模型数组：[p3d,type,wreck]。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ARRAY_OF_HOUSES_THAT_SHOULD_NOT_BE_LOCKED_RANDOMLY_USE_THIS_SETVARIABLE_BREACH_BLACKLIST_T">
+                <Original>Array of houses that should not be locked randomly. Use this setVariable ['breach_blacklist',true] for specific buildings.</Original>
+                <English>Array of houses that should not be locked randomly. Use this setVariable ['breach_blacklist',true] for specific buildings.</English>
+                <Chinesesimp>不参与随机上锁的建筑类名数组。可对指定建筑使用 this setVariable ['breach_blacklist',true]。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_AUTO_FUSE_TIME">
+                <Original>Auto Fuse Time</Original>
+                <English>Auto Fuse Time</English>
+                <Chinesesimp>自动引信时间</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_AUTO_LOCKING">
+                <Original>Auto Locking</Original>
+                <English>Auto Locking</English>
+                <Chinesesimp>自动上锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_BALLISTIC">
+                <Original>Ballistic</Original>
+                <English>Ballistic</English>
+                <Chinesesimp>枪械破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_BREACHING_AMMO">
+                <Original>Breaching Ammo</Original>
+                <English>Breaching Ammo</English>
+                <Chinesesimp>破门弹药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_BREAK_LOCKS">
+                <Original>Break Locks</Original>
+                <English>Break Locks</English>
+                <Chinesesimp>破坏门锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_CHANCES_OF_PICKING_DOORS_GLASS_CIVIL_MILITARY_REINFORCED">
+                <Original>Chances of picking doors. [Glass, Civil, Military, Reinforced]</Original>
+                <English>Chances of picking doors. [Glass, Civil, Military, Reinforced]</English>
+                <Chinesesimp>各类门的开锁概率：[玻璃门、民用门、军用门、加固门]。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_CHANCE_DOOR_WILL_BE_SELECTED_TO_BE_LOCKED">
+                <Original>Chance door will be selected to be locked.</Original>
+                <English>Chance door will be selected to be locked.</English>
+                <Chinesesimp>门被选中进行上锁的概率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_CHANCE_HOUSE_WILL_BE_SELECTED_TO_BE_LOCKED">
+                <Original>Chance house will be selected to be locked.</Original>
+                <English>Chance house will be selected to be locked.</English>
+                <Chinesesimp>建筑被选中进行上锁的概率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_CLASSIFICATION">
+                <Original>Classification</Original>
+                <English>Classification</English>
+                <Chinesesimp>分类</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_CLOSE">
+                <Original>Close</Original>
+                <English>Close</English>
+                <Chinesesimp>关门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DISABLE_VANILLA_INTERACTION">
+                <Original>Disable Vanilla Interaction</Original>
+                <English>Disable Vanilla Interaction</English>
+                <Chinesesimp>禁用原版交互</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DISTANCE_FROM_EXPLOSIVE_TO_SEND_PEOPLE_FLYING">
+                <Original>Distance from explosive to send people flying.</Original>
+                <English>Distance from explosive to send people flying.</English>
+                <Chinesesimp>爆炸物击飞人员的作用距离。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DOOR">
+                <Original>Door</Original>
+                <English>Door</English>
+                <Chinesesimp>门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_DURATION_OF_PICKING_DOORS_THERE_IS_SOME_RANDOMNESS">
+                <Original>Duration of picking doors. There is some randomness.</Original>
+                <English>Duration of picking doors. There is some randomness.</English>
+                <Chinesesimp>开锁所需时间，实际耗时存在随机变化。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EFFECTIVENESS_OF_NON_BREACHING_AMMO_MULTIPLIER">
+                <Original>Effectiveness of non-breaching ammo multiplier.</Original>
+                <English>Effectiveness of non-breaching ammo multiplier.</English>
+                <Chinesesimp>非破门弹药的破门效能倍率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_ACE_INTERACTION">
+                <Original>Enable ACE Interaction</Original>
+                <English>Enable ACE Interaction</English>
+                <Chinesesimp>启用 ACE 交互</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_BREACHING">
+                <Original>Enable Breaching</Original>
+                <English>Enable Breaching</English>
+                <Chinesesimp>启用破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_DISABLE_ACE_INTERACTION_ON_DOORS">
+                <Original>Enable/disable ACE interaction on doors.</Original>
+                <English>Enable/disable ACE interaction on doors.</English>
+                <Chinesesimp>启用或禁用门上的 ACE 交互。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_DISABLE_DOOR_WALL_BREACHING">
+                <Original>Enable/disable door/wall breaching.</Original>
+                <English>Enable/disable door/wall breaching.</English>
+                <Chinesesimp>启用或禁用破门及破墙功能。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_DISABLE_LOCK_BREAKING_ON_BREACH">
+                <Original>Enable/disable lock breaking on breach.</Original>
+                <English>Enable/disable lock breaking on breach.</English>
+                <Chinesesimp>启用或禁用破门时破坏门锁。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_ENABLE_DISABLE_VANILLA_SCROLL_WHEEL_INTERACTION_ON_DOORS">
+                <Original>Enable/disable vanilla scroll wheel interaction on doors.</Original>
+                <English>Enable/disable vanilla scroll wheel interaction on doors.</English>
+                <Chinesesimp>启用或禁用门上的原版滚轮菜单交互。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EXPLOSIVES">
+                <Original>Explosives</Original>
+                <English>Explosives</English>
+                <Chinesesimp>爆炸物</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EXPLOSIVES_WILL_STUN_ENEMIES_LIKE_A_FLASHBANG">
+                <Original>Explosives will stun enemies like a flashbang.</Original>
+                <English>Explosives will stun enemies like a flashbang.</English>
+                <Chinesesimp>爆炸物会像闪光弹一样震慑敌人。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EXPLOSIVE_RAGDOLL_DISTANCE">
+                <Original>Explosive Ragdoll Distance</Original>
+                <English>Explosive Ragdoll Distance</English>
+                <Chinesesimp>爆炸击飞距离</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EXPLOSIVE_RAGDOLL_FORCE">
+                <Original>Explosive Ragdoll Force</Original>
+                <English>Explosive Ragdoll Force</English>
+                <Chinesesimp>爆炸击飞力度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_EXPLOSIVE_STUN">
+                <Original>Explosive Stun</Original>
+                <English>Explosive Stun</English>
+                <Chinesesimp>爆炸震慑</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_FAILED">
+                <Original>Failed</Original>
+                <English>Failed</English>
+                <Chinesesimp>失败</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_FAKE_WALL">
+                <Original>Fake Wall</Original>
+                <English>Fake Wall</English>
+                <Chinesesimp>模拟墙体</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_FORCE_TO_SEND_PEOPLE_FLYING">
+                <Original>Force to send people flying.</Original>
+                <English>Force to send people flying.</English>
+                <Chinesesimp>将人员击飞的力度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_INTERACTION">
+                <Original>Interaction</Original>
+                <English>Interaction</English>
+                <Chinesesimp>交互</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_KNOCK">
+                <Original>Knock</Original>
+                <English>Knock</English>
+                <Chinesesimp>敲门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK">
+                <Original>Lock</Original>
+                <English>Lock</English>
+                <Chinesesimp>上锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCKPICK_CHANCES">
+                <Original>Lockpick Chances</Original>
+                <English>Lockpick Chances</English>
+                <Chinesesimp>开锁工具开锁概率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK_BLACKLIST">
+                <Original>Lock Blacklist</Original>
+                <English>Lock Blacklist</English>
+                <Chinesesimp>上锁黑名单</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK_CHANCE_DOOR">
+                <Original>Lock Chance (Door)</Original>
+                <English>Lock Chance (Door)</English>
+                <Chinesesimp>上锁概率（门）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK_CHANCE_HOUSE">
+                <Original>Lock Chance (House)</Original>
+                <English>Lock Chance (House)</English>
+                <Chinesesimp>上锁概率（建筑）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK_PICKING">
+                <Original>Lock Picking</Original>
+                <English>Lock Picking</English>
+                <Chinesesimp>开锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LOCK_PICK_KIT">
+                <Original>Lock Pick Kit</Original>
+                <English>Lock Pick Kit</English>
+                <Chinesesimp>开锁工具组</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_MILITARY_CLASSNAMES">
+                <Original>Military Classnames</Original>
+                <English>Military Classnames</English>
+                <Chinesesimp>军用建筑类名</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_OPEN">
+                <Original>Open</Original>
+                <English>Open</English>
+                <Chinesesimp>开门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PAPERCLIP">
+                <Original>Paperclip</Original>
+                <English>Paperclip</English>
+                <Chinesesimp>回形针</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PAPERCLIP_CHANCES">
+                <Original>Paperclip Chances</Original>
+                <English>Paperclip Chances</English>
+                <Chinesesimp>回形针开锁概率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PICKING">
+                <Original>Picking</Original>
+                <English>Picking</English>
+                <Chinesesimp>开锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PICKING_2">
+                <Original>Picking...</Original>
+                <English>Picking...</English>
+                <Chinesesimp>正在开锁……</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PICKING_DURATION">
+                <Original>Picking Duration</Original>
+                <English>Picking Duration</English>
+                <Chinesesimp>开锁耗时</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_REINFORCED_CLASSNAMES">
+                <Original>Reinforced Classnames</Original>
+                <English>Reinforced Classnames</English>
+                <Chinesesimp>加固建筑类名</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SUCCESS">
+                <Original>Success</Original>
+                <English>Success</English>
+                <Chinesesimp>成功</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_TIME_TO_DETONATION_FOR_AUTO_FUSE">
+                <Original>Time to detonation for auto fuse</Original>
+                <English>Time to detonation for auto fuse</English>
+                <Chinesesimp>自动引信的起爆延时。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_TSP_BREACH">
+                <Original>TSP Breach</Original>
+                <English>TSP Breach</English>
+                <Chinesesimp>TSP 破门</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_UNLOCK">
+                <Original>Unlock</Original>
+                <English>Unlock</English>
+                <Chinesesimp>解锁</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_USE_LOCKPICK">
+                <Original>Use Lockpick</Original>
+                <English>Use Lockpick</English>
+                <Chinesesimp>使用开锁工具</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_USE_PAPERCLIP">
+                <Original>Use Paperclip</Original>
+                <English>Use Paperclip</English>
+                <Chinesesimp>使用回形针</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_VANILLA_DOOR_ACTIONS_ARE_DISABLED">
+                <Original>Vanilla Door Actions are Disabled</Original>
+                <English>Vanilla Door Actions are Disabled</English>
+                <Chinesesimp>原版门交互已禁用</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_WALL_DESTRUCTION_CLASSNAMES">
+                <Original>Wall Destruction Classnames</Original>
+                <English>Wall Destruction Classnames</English>
+                <Chinesesimp>墙体破坏类名</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

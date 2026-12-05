@@ -9,12 +9,12 @@ class CfgPatches {
 class CfgMagazines {
     class SLAMDirectionalMine_Wire_Mag;
     class tsp_breach_popper_mag: SLAMDirectionalMine_Wire_Mag {
-        displayName = "Lock Popper"; picture = "\tsp_breach_popper\gui\ui.paa"; descriptionShort = "Small charge used for regular/military doors.";
+        displayName = "$STR_TSP_BREACH_POPPER_LOCK_POPPER"; picture = "\tsp_breach_popper\gui\ui.paa"; descriptionShort = "$STR_TSP_BREACH_POPPER_SMALL_CHARGE_USED_FOR_REGULAR_MILITARY_DOORS";
         model = "tsp_breach_popper\popper_mag.p3d"; ammo = "tsp_breach_popper_ammo"; mass = 10; ace_explosives_setupObject = "tsp_breach_popper_place"; ace_explosives_isSticky = 1;
         scope = 2; scopeArsenal = 2;
 		class ACE_Triggers {SupportedTriggers[] = {"Timer", "Command", "MK16_Transmitter"};};
     };
-    class tsp_breach_popper_auto_mag: tsp_breach_popper_mag {displayName = "Lock Popper (Auto-Fuse)"; ace_explosives_setupObject = "tsp_breach_popper_auto_place"; class ACE_Triggers {SupportedTriggers[] = {"Timer"};};};
+    class tsp_breach_popper_auto_mag: tsp_breach_popper_mag {displayName = "$STR_TSP_BREACH_POPPER_LOCK_POPPER_AUTO_FUSE"; ace_explosives_setupObject = "tsp_breach_popper_auto_place"; class ACE_Triggers {SupportedTriggers[] = {"Timer"};};};
 };
 
 class CfgAmmo {

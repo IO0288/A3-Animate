@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_linear">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_LINEAR_LINEAR_CHARGE">
+                <Original>Linear Charge</Original>
+                <English>Linear Charge</English>
+                <Chinesesimp>线性破门装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LINEAR_LINEAR_CHARGE_AUTO_FUSE">
+                <Original>Linear Charge (Auto-Fuse)</Original>
+                <English>Linear Charge (Auto-Fuse)</English>
+                <Chinesesimp>线性破门装药（自动引信）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_LINEAR_LINEAR_STYLE_BREACHING_CHARGE_USED_FOR_REGULAR_MILITARY_REINFORCED_DOORS">
+                <Original>Linear style breaching charge, used for regular/military/reinforced doors.</Original>
+                <English>Linear style breaching charge, used for regular/military/reinforced doors.</English>
+                <Chinesesimp>线性破门装药，用于普通门、军用门和加固门。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

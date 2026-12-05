@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_package">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_PACKAGE_PACKAGED_CHARGE">
+                <Original>Packaged Charge</Original>
+                <English>Packaged Charge</English>
+                <Chinesesimp>包裹式装药</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_PACKAGE_PACKAGE_STYLE_BREACHING_CHARGE_USED_FOR_WALLS_AND_REINFORCED_DOORS_HAS_A_HIGH_POTENTIAL_TO">
+                <Original>package style breaching charge, used for walls and reinforced doors. Has a high potential to be lethal.</Original>
+                <English>package style breaching charge, used for walls and reinforced doors. Has a high potential to be lethal.</English>
+                <Chinesesimp>包裹式破门装药，用于墙体和加固门，具有较高致命风险。</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

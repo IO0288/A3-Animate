@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="flashbang">
+        <Container name="UI">
+            <Key ID="STR_TSP_FLASHBANG_BRIGHTNESS">
+                <Original>Brightness</Original>
+                <English>Brightness</English>
+                <Chinesesimp>亮度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANCE_UNIT_WILL_FIRE_WEAPON_WHILE_FLASHED">
+                <Original>Chance unit will fire weapon while flashed.</Original>
+                <English>Chance unit will fire weapon while flashed.</English>
+                <Chinesesimp>单位受到闪光弹影响时开火的概率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANCE_UNIT_WILL_SURRENDER_ON_FLASHBANG">
+                <Original>Chance unit will surrender on flashbang.</Original>
+                <English>Chance unit will surrender on flashbang.</English>
+                <Chinesesimp>单位受到闪光弹影响后投降的概率。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANGE_BRIGHTNESS_OF_ALL_FLASHBANGS">
+                <Original>Change brightness of all flashbangs.</Original>
+                <English>Change brightness of all flashbangs.</English>
+                <Chinesesimp>调整所有闪光弹的亮度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANGE_DISTANCE_OF_ALL_FLASHBANGS">
+                <Original>Change distance of all flashbangs.</Original>
+                <English>Change distance of all flashbangs.</English>
+                <Chinesesimp>调整所有闪光弹的作用距离。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANGE_INTENSITY_OF_ALL_FLASHBANGS">
+                <Original>Change intensity of all flashbangs.</Original>
+                <English>Change intensity of all flashbangs.</English>
+                <Chinesesimp>调整所有闪光弹的效果强度。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CHANGE_VOLUME_OF_ALL_FLASHBANGS">
+                <Original>Change volume of all flashbangs.</Original>
+                <English>Change volume of all flashbangs.</English>
+                <Chinesesimp>调整所有闪光弹的音量。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CTS_2_BANG">
+                <Original>CTS 2-Bang</Original>
+                <English>CTS 2-Bang</English>
+                <Chinesesimp>CTS 2-Bang</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CTS_99_BANG">
+                <Original>CTS 99-Bang</Original>
+                <English>CTS 99-Bang</English>
+                <Chinesesimp>CTS 99-Bang</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CTS_9_BANG">
+                <Original>CTS 9-Bang</Original>
+                <English>CTS 9-Bang</English>
+                <Chinesesimp>CTS 9-Bang</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_CUSTOM_M84_WITH_SHORTER_FUSE">
+                <Original>Custom M84 with shorter fuse.</Original>
+                <English>Custom M84 with shorter fuse.</English>
+                <Chinesesimp>采用短引信的定制 M84。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_DECREASED_EFFECTS">
+                <Original>Decreased Effects</Original>
+                <English>Decreased Effects</English>
+                <Chinesesimp>友军效果减弱</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_DECREASE_FLASHBANG_EFFECTS_FOR_FRIENDLY_UNITS">
+                <Original>Decrease flashbang effects for friendly units.</Original>
+                <English>Decrease flashbang effects for friendly units.</English>
+                <Chinesesimp>减弱闪光弹对友军的影响。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_DISTANCE">
+                <Original>Distance</Original>
+                <English>Distance</English>
+                <Chinesesimp>作用距离</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_DISABLE_FLASHBANG_MUZZLE_FLASH">
+                <Original>Enable/disable flashbang muzzle flash.</Original>
+                <English>Enable/disable flashbang muzzle flash.</English>
+                <Chinesesimp>启用或禁用闪光弹的闪光效果。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_DISABLE_FLASHBANG_SMOKE">
+                <Original>Enable/disable flashbang smoke.</Original>
+                <English>Enable/disable flashbang smoke.</English>
+                <Chinesesimp>启用或禁用闪光弹烟雾。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_DISABLE_FLASHBANG_SPARKS">
+                <Original>Enable/disable flashbang sparks.</Original>
+                <English>Enable/disable flashbang sparks.</English>
+                <Chinesesimp>启用或禁用闪光弹火花。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_FLASH">
+                <Original>Enable Flash</Original>
+                <English>Enable Flash</English>
+                <Chinesesimp>启用闪光</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_SMOKE">
+                <Original>Enable Smoke</Original>
+                <English>Enable Smoke</English>
+                <Chinesesimp>启用烟雾</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_ENABLE_SPARKS">
+                <Original>Enable Sparks</Original>
+                <English>Enable Sparks</English>
+                <Chinesesimp>启用火花</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_FAKEL_S_STUN_GRENADE">
+                <Original>Fakel-S Stun Grenade</Original>
+                <English>Fakel-S Stun Grenade</English>
+                <Chinesesimp>Fakel-S 震撼弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_INTENSITY">
+                <Original>Intensity</Original>
+                <English>Intensity</English>
+                <Chinesesimp>强度</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_M84_STUN_GRENADE">
+                <Original>M84 Stun Grenade</Original>
+                <English>M84 Stun Grenade</English>
+                <Chinesesimp>M84 震撼弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_M84_STUN_GRENADE_SHORT_FUSE">
+                <Original>M84 Stun Grenade (Short Fuse)</Original>
+                <English>M84 Stun Grenade (Short Fuse)</English>
+                <Chinesesimp>M84 震撼弹（短引信）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_SPRAY_CHANCE">
+                <Original>Spray Chance</Original>
+                <English>Spray Chance</English>
+                <Chinesesimp>胡乱开火概率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_SURRENDER_CHANCE">
+                <Original>Surrender Chance</Original>
+                <English>Surrender Chance</English>
+                <Chinesesimp>投降概率</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_THE_CTS_2_BANG_IS_A_FLASHBANG_THAT_WILL_GO_OFF_2_TIMES">
+                <Original>The CTS 2-Bang is a flashbang that will go off 2 times.</Original>
+                <English>The CTS 2-Bang is a flashbang that will go off 2 times.</English>
+                <Chinesesimp>CTS 2-Bang 闪光弹会连续爆响 2 次。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_THE_CTS_9_BANG_IS_A_FLASHBANG_THAT_WILL_GO_OFF_9_TIMES_GREATLY_IMPROVING_IT_S_EFFECTIVENES">
+                <Original>The CTS 9-Bang is a flashbang that will go off 9 times, greatly improving it's effectiveness.</Original>
+                <English>The CTS 9-Bang is a flashbang that will go off 9 times, greatly improving it's effectiveness.</English>
+                <Chinesesimp>CTS 9-Bang 闪光弹会连续爆响 9 次，显著增强震慑效果。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_THE_FAKEL_S_IS_A_RUSSIAN_FLASHBANG">
+                <Original>The Fakel-S is a Russian flashbang.</Original>
+                <English>The Fakel-S is a Russian flashbang.</English>
+                <Chinesesimp>Fakel-S 是一款俄制闪光弹。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_THE_FORBIDDEN_BANGER">
+                <Original>The forbidden banger.</Original>
+                <English>The forbidden banger.</English>
+                <Chinesesimp>禁忌的闪光弹。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_THE_M84_IS_THE_CURRENTLY_ISSUED_STUN_GRENADE_OF_THE_UNITED_STATES_ARMED_FORCES">
+                <Original>The M84 is the currently-issued stun grenade of the United States Armed Forces.</Original>
+                <English>The M84 is the currently-issued stun grenade of the United States Armed Forces.</English>
+                <Chinesesimp>M84 是美军现役制式震撼弹。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_TSP_BREACH_FLASHBANG">
+                <Original>TSP Breach - Flashbang</Original>
+                <English>TSP Breach - Flashbang</English>
+                <Chinesesimp>TSP 破门 - 闪光弹</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_FLASHBANG_VOLUME">
+                <Original>Volume</Original>
+                <English>Volume</English>
+                <Chinesesimp>音量</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>

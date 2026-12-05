@@ -25,7 +25,7 @@ class CfgNonAIVehicles {class RopeSegment; class shock_wire_segment: RopeSegment
 class CfgWeapons {
     class ACE_Clacker;
     class tsp_breach_shock: ACE_Clacker {
-        displayName = "Shock Tube";
+        displayName = "$STR_TSP_BREACH_SHOCK_SHOCK_TUBE";
         picture = "\tsp_breach_shock\gui\ui.paa";
         model = "\tsp_breach_shock\shock.p3d";
         ACE_Explosives_Range = 30;
@@ -35,18 +35,18 @@ class CfgWeapons {
 
 class ACE_Triggers {
     class Shock30 {
-        displayName = "Shock Tube (30M)";
+        displayName = "$STR_TSP_BREACH_SHOCK_SHOCK_TUBE_30M";
         isAttachable = 1;
         onPlace = "[_this#0, _this#1, _this#2, _this#3, _this#4, 30] spawn tsp_fnc_breach_shock_wire; _this call ace_explosives_fnc_AddClacker; false";
         picture = "\tsp_breach_shock\gui\ui.paa";
         requires[] = {"tsp_breach_shock"};
     };
     class Shock15: Shock30 {
-        displayName = "Shock Tube (15M)";
+        displayName = "$STR_TSP_BREACH_SHOCK_SHOCK_TUBE_15M";
         onPlace = "[_this#0, _this#1, _this#2, _this#3, _this#4, 15] spawn tsp_fnc_breach_shock_wire; _this call ace_explosives_fnc_AddClacker; false";
     };
     class Shock5: Shock30 {
-        displayName = "Shock Tube (5M)";
+        displayName = "$STR_TSP_BREACH_SHOCK_SHOCK_TUBE_5M";
         onPlace = "[_this#0, _this#1, _this#2, _this#3, _this#4, 6] spawn tsp_fnc_breach_shock_wire; _this call ace_explosives_fnc_AddClacker; false";
     };
 };

@@ -21,4 +21,4 @@ if (!hasInterface) exitWith {};
     params ["_type"];
     if (tsp_cba_breach && tsp_cba_breach_ace && _type == 0) then {[playa] call tsp_fnc_breach_interact};
 }] call CBA_fnc_addEventHandler;
-["if (tsp_cba_breach && ['door', _this#4] call BIS_fnc_inString && tsp_cba_breach_vanilla) then {hint 'Vanilla Door Actions are Disabled'; _returnVar = true};"] spawn tsp_fnc_scroll;
+[format ["if (tsp_cba_breach && ['door', _this#4] call BIS_fnc_inString && tsp_cba_breach_vanilla) then {hint localize '%1'; _returnVar = true};", "STR_TSP_BREACH_VANILLA_DOOR_ACTIONS_ARE_DISABLED"]] spawn tsp_fnc_scroll;

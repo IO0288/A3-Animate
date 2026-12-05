@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="TSP">
+    <Package name="breach_shock">
+        <Container name="UI">
+            <Key ID="STR_TSP_BREACH_SHOCK_EXPLOSIVES">
+                <Original>Explosives</Original>
+                <English>Explosives</English>
+                <Chinesesimp>爆炸物</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE">
+                <Original>Shock Tube</Original>
+                <English>Shock Tube</English>
+                <Chinesesimp>导爆管</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE_15M">
+                <Original>Shock Tube (15M)</Original>
+                <English>Shock Tube (15M)</English>
+                <Chinesesimp>导爆管（15 米）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE_30M">
+                <Original>Shock Tube (30M)</Original>
+                <English>Shock Tube (30M)</English>
+                <Chinesesimp>导爆管（30 米）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE_5M">
+                <Original>Shock Tube (5M)</Original>
+                <English>Shock Tube (5M)</English>
+                <Chinesesimp>导爆管（5 米）</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE_FUSE_TIME">
+                <Original>Shock Tube Fuse Time</Original>
+                <English>Shock Tube Fuse Time</English>
+                <Chinesesimp>导爆管引信时间</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_SHOCK_TUBE_WIRE_DELETE_TIME">
+                <Original>Shock Tube Wire Delete Time</Original>
+                <English>Shock Tube Wire Delete Time</English>
+                <Chinesesimp>导爆管清理时间</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_TIME_BETWEEN_BURN_END_AND_DETRONATION">
+                <Original>Time between burn end and detronation.</Original>
+                <English>Time between burn end and detronation.</English>
+                <Chinesesimp>燃烧结束至起爆之间的时间。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_TIME_TO_DELETE_WIRE_FOR_SHOCK_TUBE">
+                <Original>Time to delete wire for shock tube.</Original>
+                <English>Time to delete wire for shock tube.</English>
+                <Chinesesimp>清理导爆管线所需的时间。</Chinesesimp>
+            </Key>
+            <Key ID="STR_TSP_BREACH_SHOCK_TSP_BREACH">
+                <Original>TSP Breach</Original>
+                <English>TSP Breach</English>
+                <Chinesesimp>TSP 破门</Chinesesimp>
+            </Key>
+        </Container>
+    </Package>
+</Project>
