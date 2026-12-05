@@ -1,0 +1,72 @@
+name: HEMTT
+
+on:
+  push:
+    branches:
+      - main
+      - dev
+    tags:
+      - '**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup HEMTT
+        uses: arma-actions/hemtt@v1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        with:
+          version: 'v1.23.1'
+
+      - name: Build mod
+        if: github.event_name == 'workflow_dispatch' || github.ref_type == 'branch'
+        run: hemtt build
+
+      - name: Upload build
+        if: github.event_name == 'workflow_dispatch' || github.ref_type == 'branch'
+        uses: actions/upload-artifact@v6
+        with:
+          name: build
+          path: .hemttout/build/
+          include-hidden-files: true
+          if-no-files-found: error
+
+      - name: Build release
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        run: hemtt release
+
+      - name: Upload release package
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        uses: actions/upload-artifact@v6
+        with:
+          name: release
+          path: releases/*.zip
+          if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download release package
+        uses: actions/download-artifact@v7
+        with:
+          name: release
+          path: releases
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" releases/*.zip --verify-tag --generate-notes
